@@ -49,7 +49,7 @@ Two switches change that, because they have to rewrite the sound:
 
 | Switch | Use it when |
 |---|---|
-| Match loudness | One memo was recorded much closer or farther away than the other |
+| [Match loudness](/blog/normalize-audio-volume/) | One memo was recorded much closer or farther away than the other |
 | Smooth joins | You hear a click where one recording ends and the next begins |
 
 ## Is it free?
