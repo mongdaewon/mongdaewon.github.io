@@ -129,12 +129,13 @@
         if (window.gtag) gtag('event', 'cta_click', { cta: 'theme_' + next });
       });
     })();
-    /* List filter (partials/filter.html): hides rows whose text lacks any typed word. cta=list_filter fires once per page. */
+    /* List filter (partials/filter.html): hides rows whose text lacks any typed word, and an h2 right above a list
+       left empty (gallery groups). "Nothing matches" goes right under the title row. cta=list_filter fires once per page. */
     document.querySelectorAll('[data-filter]').forEach(function (box) {
       var rows = document.querySelectorAll(box.dataset.filter + ' > *'), sent = false,
-          none = document.createElement('p'), list = document.querySelector(box.dataset.filter);
+          none = document.createElement('p'), lists = document.querySelectorAll(box.dataset.filter);
       none.className = 'filter-none'; none.hidden = true; none.textContent = box.dataset.none;
-      list.parentNode.insertBefore(none, list);
+      box.parentNode.after(none);
       box.addEventListener('input', function () {
         var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
         rows.forEach(function (r) {
@@ -143,6 +144,10 @@
           if (!r.hidden) shown++;
         });
         none.hidden = shown > 0;
+        lists.forEach(function (l) {
+          var h = l.previousElementSibling;
+          if (h && h.tagName === 'H2') h.hidden = !l.querySelector(':scope > :not([hidden])');
+        });
         if (!sent && words.length && window.gtag) { sent = true; gtag('event', 'cta_click', { cta: 'list_filter' }); }
       });
     });
