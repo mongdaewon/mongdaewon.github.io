@@ -17,9 +17,9 @@ JoinSound measures how loud each part is on average, and how high its loudest pe
 
 - The quiet part is raised, by up to 18 dB. More than that would turn the room noise up as much as the voice.
 - The loud part can come down a little, so both meet in the middle instead of the quiet one being stretched past its limit.
-- Silent stretches are left alone, so hiss in the gaps isn't pumped up.
+- A part that is silent from start to end is left alone, so there is nothing to turn up but hiss.
 
-## How to even out the volume of two recordings
+## How to even out audio levels between two recordings
 
 1. Open JoinSound and tap **Choose Audio Files**. Pick both recordings from Files, or share them to JoinSound.
 2. Look at the waveforms in the list. A recording that is much quieter shows up almost flat.
@@ -43,9 +43,9 @@ Here is what that did to the two recordings in the screens above. Part 2 was 22 
 
 If the parts also have long pauses, you can [shorten the silences](/blog/remove-silence-from-audio/) before you save. Match loudness measures only the sound that is kept.
 
-## Can I make one recording louder?
+## How to make one recording louder
 
-Not on its own in JoinSound. The switch appears once there are two or more parts, because its job is to match them to each other.
+JoinSound doesn't do this for a single file on its own. The switch appears once there are two or more parts, because its job is to match them to each other.
 
 There is one case where that still helps: a single recording that gets quieter halfway, for example when the speaker turned away from the phone. Tap **Trim** (the scissors), split the recording into two parts where the volume drops, and Match loudness evens out the two halves.
 
@@ -65,7 +65,7 @@ Yes. Match loudness is free, with no ads and no sign-in.
 
 On iPhone, Plus is a weekly or yearly plan, or a one-time lifetime purchase.
 
-## Does it lower the quality?
+## Does normalizing audio affect quality?
 
 Barely. Without Match loudness, M4A files can be joined as they are, and the screen says **No re-encoding · original quality**. With it on, the sound has to be rewritten, so the file is encoded once more. For speech you won't hear the difference. Your original recordings are not changed: JoinSound saves a new file, and nothing is uploaded.
 
