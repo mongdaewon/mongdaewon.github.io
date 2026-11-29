@@ -152,7 +152,7 @@ git 히스토리에 영원히 남고 GitHub Pages 한도를 먹는다. 루트 �
 `mdjumpbar://add?k=&n=&u=` 로 Jumpbar 앱의 사이트 추가 폼이 채워진다.
 
 - 필드: `keyword`, `name`(+`name_ko`), `url`(검색어 자리는 `{query}`), `locale`(`"ko"` | `"en"`).
-  **설명 필드는 없다** — 66줄짜리 목록에 한 줄씩 붙으면 벽이 된다.
+  **설명 필드는 없다** — 100줄 넘는 목록에 한 줄씩 붙으면 벽이 된다.
 - 행은 `키워드 - 이름 - 호스트 - ＋` 한 줄(44px)이고, **호스트는 그 사이트로 나가는 링크**다.
   행에서 테두리·primary 색을 쓰는 건 `＋` 하나뿐이다 — 키워드에도 칩을 두르면 안 눌리는 게 버튼처럼 보인다.
   좁은 화면에서 자리가 모자라면 **호스트가 줄고 이름은 안 줄인다**(이름이 그 행의 정체다).
@@ -231,7 +231,8 @@ layouts/
     ├── dlfoot.html           # 「Get X / X 받기」 + 배지 (앱 상세·사용법 끝)
     ├── appcard.html          # 블로그 글 끝 앱 카드
     ├── storebadges.html      # 스토어 배지 (순서 강제, 위 규칙 참조)
-    └── galleryicon.html      # 3x3 아이콘 (갤러리 제목 + 앱 상세 링크 공용)
+    ├── galleryicon.html      # 3x3 아이콘 (갤러리 제목 + 앱 상세 링크 공용)
+    └── filter.html           # 목록 거르기 칸 (홈 앱·블로그 목록·갤러리 제목 줄 오른쪽, 폰은 제목 밑. 거르는 JS 는 baseof)
 
 layouts/robots.txt              # robots + sitemap 위치 (enableRobotsTXT = true)
 ```
