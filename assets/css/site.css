@@ -110,7 +110,8 @@ body > main { padding-block: 1rem 2rem; }
    line stays visible in dark (the old pico divider measured ~1.3:1 there and vanished). */
 .app-list { display: flex; flex-direction: column; }
 .app-row { display: flex; align-items: center; gap: .75rem; padding-block: .75rem; text-decoration: none; color: inherit; }
-.app-row + .app-row { border-top: 1px solid var(--rule); }
+/* :not([hidden]) so a filtered-out row doesn't leave a rule on top of the first visible one */
+.app-row:not([hidden]) ~ .app-row:not([hidden]) { border-top: 1px solid var(--rule); }
 .app-ico { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 11px; display: grid; place-items: center; font-size: var(--fs-2xl); object-fit: cover; border: 1px solid var(--rule); }
 .app-info { flex: 1; min-width: 0; }
 .app-info .name { display: block; font-weight: 700; }
@@ -229,6 +230,12 @@ svg.ico-grid { fill: currentColor; stroke: none; }
 .hub h2 { margin: 2rem 0 .25rem; }
 .sec-row { display: flex; align-items: baseline; gap: 1rem; }
 .sec-row a { margin-left: auto; font-size: var(--fs-sm); }
+/* list filter (partials/filter.html) - its own rule, not the row's display, has to win */
+.app-row[hidden], .post[hidden], .gal-row[hidden] { display: none; }
+.filter { width: 100%; max-width: 20rem; margin: 0 0 .5rem; padding: .5rem .75rem; font: inherit; font-size: var(--fs-base);
+          color: inherit; background: transparent; border: 1px solid var(--rule); border-radius: var(--r); }
+.filter:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.filter-none { margin: .5rem 0; color: var(--muted); font-size: var(--fs-sm); }
 
 /* footer */
 .site-footer { color: var(--muted); font-size: var(--fs-sm); padding-block: 2rem; border-top: 1px solid var(--rule); margin-top: 2rem; }
@@ -260,7 +267,7 @@ svg.ico-grid { fill: currentColor; stroke: none; }
 /* blog post lists - one look wherever posts are listed (partials/postlist.html) */
 .posts { display: flex; flex-direction: column; }
 .post { display: block; padding-block: 1rem; text-decoration: none; color: inherit; }
-.post + .post { border-top: 1px solid var(--rule); }
+.post:not([hidden]) ~ .post:not([hidden]) { border-top: 1px solid var(--rule); }
 .post-meta { display: block; font-size: var(--fs-sm); color: var(--muted); }
 .post-t { display: block; margin-top: .25rem; font-size: var(--fs-lg); font-weight: 700; line-height: 1.4; }
 .post:hover .post-t { color: var(--accent); }
