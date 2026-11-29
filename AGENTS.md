@@ -232,7 +232,7 @@ layouts/
     ├── appcard.html          # 블로그 글 끝 앱 카드
     ├── storebadges.html      # 스토어 배지 (순서 강제, 위 규칙 참조)
     ├── galleryicon.html      # 3x3 아이콘 (갤러리 제목 + 앱 상세 링크 공용)
-    └── filter.html           # 목록 거르기 칸 (홈 앱·블로그 목록·갤러리 제목 줄 오른쪽, 폰은 제목 밑. 거르는 JS 는 baseof)
+    └── filter.html           # 목록 거르기 칸 (홈 앱·블로그 목록·갤러리 제목 줄 오른쪽, 폰은 제목 밑. 거르는 JS 는 baseof, 첫 입력에 cta_click `list_filter` 한 번)
 
 layouts/robots.txt              # robots + sitemap 위치 (enableRobotsTXT = true)
 ```
