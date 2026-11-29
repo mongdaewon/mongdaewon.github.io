@@ -231,7 +231,7 @@ svg.ico-grid { fill: currentColor; stroke: none; }
 .sec-row { display: flex; align-items: baseline; gap: 1rem; }
 .sec-row a { margin-left: auto; font-size: var(--fs-sm); }
 /* list filter (partials/filter.html) - its own rule, not the row's display, has to win */
-.app-row[hidden], .post[hidden] { display: none; }
+.app-row[hidden], .post[hidden], .gal-row[hidden] { display: none; }
 .filter { width: 100%; max-width: 20rem; margin: 0 0 .5rem; padding: .5rem .75rem; font: inherit; font-size: var(--fs-base);
           color: inherit; background: transparent; border: 1px solid var(--rule); border-radius: var(--r); }
 .filter:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
