@@ -131,7 +131,10 @@
     })();
     /* List filter (partials/filter.html): hides rows whose text lacks any typed word. cta=list_filter fires once per page. */
     document.querySelectorAll('[data-filter]').forEach(function (box) {
-      var rows = document.querySelectorAll(box.dataset.filter + ' > *'), none = box.nextElementSibling, sent = false;
+      var rows = document.querySelectorAll(box.dataset.filter + ' > *'), sent = false,
+          none = document.createElement('p'), list = document.querySelector(box.dataset.filter);
+      none.className = 'filter-none'; none.hidden = true; none.textContent = box.dataset.none;
+      list.parentNode.insertBefore(none, list);
       box.addEventListener('input', function () {
         var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
         rows.forEach(function (r) {

@@ -1,7 +1,9 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
+  <div class="sec-row">
+    <h1>{{ .Title }}</h1>
+    {{ partial "filter.html" (dict "for" "main > .posts") }}
+  </div>
   {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
   {{ with .Content }}<div class="lede">{{ . }}</div>{{ end }}
-  {{ partial "filter.html" (dict "for" "main > .posts") }}
   {{ partial "postlist.html" (dict "pages" .Pages.ByDate.Reverse "desc" true "app" true) }}
 {{ end }}
