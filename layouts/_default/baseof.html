@@ -129,6 +129,20 @@
         if (window.gtag) gtag('event', 'cta_click', { cta: 'theme_' + next });
       });
     })();
+    /* List filter (partials/filter.html): hides rows whose text lacks any typed word. cta=list_filter fires once per page. */
+    document.querySelectorAll('[data-filter]').forEach(function (box) {
+      var rows = document.querySelector(box.dataset.filter).children, none = box.nextElementSibling, sent = false;
+      box.addEventListener('input', function () {
+        var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
+        Array.prototype.forEach.call(rows, function (r) {
+          var t = r.textContent.toLowerCase();
+          r.hidden = !words.every(function (w) { return t.indexOf(w) >= 0; });
+          if (!r.hidden) shown++;
+        });
+        none.hidden = shown > 0;
+        if (!sent && words.length && window.gtag) { sent = true; gtag('event', 'cta_click', { cta: 'list_filter' }); }
+      });
+    });
   </script>
 </body>
 </html>

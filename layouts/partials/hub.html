@@ -6,6 +6,7 @@
 <div class="hub">
   <section>
     <h2>{{ if $ko }}앱{{ else }}Apps{{ end }}</h2>
+    {{ partial "filter.html" (dict "for" ".hub .app-list") }}
     {{ partial "applist.html" . }}
   </section>
   <div>
