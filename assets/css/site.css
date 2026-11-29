@@ -232,7 +232,8 @@ svg.ico-grid { fill: currentColor; stroke: none; }
 .sec-row a { margin-left: auto; font-size: var(--fs-sm); }
 /* list filter (partials/filter.html) - its own rule, not the row's display, has to win */
 .app-row[hidden], .post[hidden], .gal-row[hidden] { display: none; }
-.filter { width: 100%; max-width: 20rem; margin: 0 0 .5rem; padding: .5rem .75rem; font: inherit; font-size: var(--fs-base);
+/* Right end of the title row, where "All posts" sits. On a phone it wraps under the title (see 520px). */
+.filter { margin-left: auto; width: 14rem; padding: .25rem .75rem; font: inherit; font-size: var(--fs-sm);
           color: inherit; background: transparent; border: 1px solid var(--rule); border-radius: var(--r); }
 .filter:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
 .filter-none { margin: .5rem 0; color: var(--muted); font-size: var(--fs-sm); }
@@ -249,6 +250,8 @@ svg.ico-grid { fill: currentColor; stroke: none; }
   .site-header { padding-block: .5rem 0; border-bottom: 1px solid var(--rule); }
   .tabs { order: 3; flex-basis: 100%; }
   .plat { display: none; }
+  .sec-row:has(.filter) { flex-wrap: wrap; row-gap: .25rem; }
+  .sec-row .filter { width: 100%; margin: 0 0 .75rem; padding-block: .5rem; font-size: var(--fs-base); }
   /* 배지 두 개(128px*2 + gap)와 라벨이 한 줄에 못 들어간다 - 라벨을 윗줄로 보내 배지를 나란히 둔다.
      상단 줄도 앱 목록처럼 왼쪽 정렬로 떨어뜨린다(margin-left:auto 는 넓은 화면 전용). */
   .dl-get { flex-basis: 100%; }

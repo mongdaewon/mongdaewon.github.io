@@ -3,9 +3,11 @@
   {{ $sites := index hugo.Data "jumpbar-gallery" "site" }}
 
   <p class="backlink"><a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a></p>
-  <h1 class="gal-title">{{ partial "galleryicon.html" . }}{{ .Title }}</h1>
+  <div class="sec-row">
+    <h1 class="gal-title">{{ partial "galleryicon.html" . }}{{ .Title }}</h1>
+    {{ partial "filter.html" (dict "for" ".gal-list") }}
+  </div>
   <div>{{ .Content }}</div>
-  {{ partial "filter.html" (dict "for" ".gal-list") }}
 
   {{/* Korean page leads with the Korean sites; the English page leads with the global ones. */}}
   {{ $groups := cond $ko (slice "ko" "en") (slice "en" "ko") }}

@@ -5,8 +5,10 @@
 <h1 class="home-lede">{{ site.Params.description }}</h1>
 <div class="hub">
   <section>
-    <h2>{{ if $ko }}앱{{ else }}Apps{{ end }}</h2>
-    {{ partial "filter.html" (dict "for" ".hub .app-list") }}
+    <div class="sec-row">
+      <h2>{{ if $ko }}앱{{ else }}Apps{{ end }}</h2>
+      {{ partial "filter.html" (dict "for" ".hub .app-list") }}
+    </div>
     {{ partial "applist.html" . }}
   </section>
   <div>
