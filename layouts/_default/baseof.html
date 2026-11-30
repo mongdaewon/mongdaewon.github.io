@@ -86,16 +86,13 @@
     </nav>
     <span class="hd-util">
       <span class="langs">
-        {{/* 짝이 없는 페이지(번역 없는 블로그 글·처리방침)도 다른 언어 홈으로 돌아갈 길을 남긴다. */}}
-        {{ if .IsTranslated }}
-          {{ range .AllTranslations }}
-            <a data-ev="lang_{{ .Language.Lang }}" href="{{ .RelPermalink }}"{{ if eq .Language.Lang $.Site.Language.Lang }} class="active"{{ end }}>{{ .Language.Params.displayName }}</a>
-          {{ end }}
-        {{ else }}
-          {{ range hugo.Sites }}
-            {{ $here := eq .Language.Lang $.Site.Language.Lang }}
-            <a data-ev="lang_{{ .Language.Lang }}" href="{{ if $here }}{{ $.RelPermalink }}{{ else }}{{ .Home.RelPermalink }}{{ end }}"{{ if $here }} class="active"{{ end }}>{{ .Language.Params.displayName }}</a>
-          {{ end }}
+        {{/* 언어마다 그 페이지의 번역으로, 번역이 없으면 그 언어 홈으로 보낸다 - 일부 언어만 짝이 있는 페이지
+             (en·ko 만 있는 앱에서 ja)도 모든 언어로 갈 길을 남긴다. */}}
+        {{ range hugo.Sites }}
+          {{ $lang := .Language.Lang }}
+          {{ $href := .Home.RelPermalink }}
+          {{ with where $.AllTranslations "Language.Lang" $lang }}{{ $href = (index . 0).RelPermalink }}{{ end }}
+          <a data-ev="lang_{{ $lang }}" href="{{ $href }}"{{ if eq $lang $.Site.Language.Lang }} class="active"{{ end }}>{{ .Language.Params.displayName }}</a>
         {{ end }}
       </span>
       <button class="theme-toggle" type="button" aria-label="Toggle theme">☾</button>

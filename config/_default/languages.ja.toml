@@ -1,0 +1,8 @@
+locale = "ja-JP"
+label = "日本語"
+weight = 3
+title = "Mongdaewon"
+
+[params]
+  displayName = "ja"
+  description = "毎日の暮らしに役立つアプリをつくっています。"
