@@ -1,5 +1,5 @@
 ---
 title: "アプリ"
-description: "Mongdaewon のアプリ"
+description: "Mongdaewonのアプリ"
 canonicalHome: true
 ---
