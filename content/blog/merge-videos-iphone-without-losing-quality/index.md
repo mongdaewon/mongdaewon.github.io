@@ -68,6 +68,20 @@ If one clip does not match the rest, JoinCut points out which video is forcing t
 <figure><img src="joincut-mismatch.jpg" alt="JoinCut list where the third clip is 1280x720 and marked with a warning, with a note offering to remove video 3 so the other two join at original quality" width="460" height="1000" loading="lazy"><figcaption>One clip that does not match: JoinCut names it and offers to drop it</figcaption></figure>
 </div>
 
+## How to merge dashcam videos into one
+
+A dashcam saves a drive as dozens of short clips, often one minute each. They come from the same camera with the same settings, so they match and can be joined without re-encoding. The hard part is the order: with 90 clips, you do not want to drag each one into place.
+
+1. Copy the clips into the Files app, for example from the dashcam's memory card with a card reader. In [JoinCut](/apps/joincut/), tap **Choose from Files** and select all the clips from one trip. Videos from Files come in sorted by file name, and dashcam file names start with the recording date and time, so the list is already in the order they were recorded.
+2. If the order still looks wrong, for example after adding more clips later, tap the sort button (the up and down arrows) at the top and choose **A → Z** under Name.
+
+<div class="shots">
+<figure><img src="joincut-files.jpg" alt="JoinCut start screen with Choose from Files marked 1 in red" width="600" height="623" loading="lazy"><figcaption>1. Choose from Files</figcaption></figure>
+<figure><img src="joincut-sort-name.jpg" alt="JoinCut sort menu over a list of dashcam clips, with A to Z under Name marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Sort button, then Name A → Z</figcaption></figure>
+</div>
+
+Then tap **Merge into one** as above. If your dashcam also records a rear camera, join the front and rear clips separately. If the rear camera records at a different resolution, mixing the two would force a re-encode. Joining more than two clips at once needs JoinCut Plus. It works the same on iPad.
+
 ## Keeping only part of a video
 
 The same applies when you do not want the whole clip. Split a video into sections, keep the ones worth keeping, and they are joined back into one video without re-encoding. The trimmer zooms in up to 8x, so a cut lands exactly where you meant it to. For a quick cut at the start or end only, Photos is enough: see [how to trim a video on iPhone](/blog/trim-video-iphone/).
