@@ -37,7 +37,7 @@ hugo --gc --minify
 - 영어: `_index.md` 또는 `index.md`
 - 한국어: `_index.ko.md` 또는 `index.ko.md`
 
-언어별 설정은 `config/_default/languages.*.toml`에서 관리. 헤더의 EN/KO 스위처는 `.AllTranslations`로 생성.
+언어별 설정은 `config/_default/languages.*.toml`에서 관리. 템플릿의 화면 문구(탭·버튼·날짜 형식)는 `i18n/<언어>.toml`의 `T "키"`로만 쓴다 - 템플릿에 `eq .Lang "ko"` 분기를 새로 두지 않는다(언어를 더할 때 그 파일 하나만 만들면 되게, 2026-11-30). 언어를 더하면 `hugo --printI18nWarnings`로 빠진 키를 본다. 예외는 한국 전용인 Jumpbar 갤러리·덱 페이지. 헤더의 EN/KO 스위처는 `.AllTranslations`로 생성.
 
 ### 콘텐츠 구조
 
@@ -182,7 +182,7 @@ git 히스토리에 영원히 남고 GitHub Pages 한도를 먹는다. 루트 �
 앱 외 자사 웹 도구·브라우저 확장은 `data/tools.toml`에서 관리하며, 홈의 "Tools" 섹션(`partials/toolslist.html`, 데스크톱은 오른쪽 칸·모바일은 아래)에 노출. 헤더의 Tools 탭은 홈의 `#tools`로 온다(도구 전용 페이지는 없다).
 
 - 필드: `slug`, `name`/`name_ko`, `desc`/`desc_ko`, `url`/`url_ko`, `kind`(`"web"` | `"chrome"`).
-- **base 필드는 영어, `_ko` 접미사가 한국어 override**(없으면 base로 fallback). `url_ko`도 동일 — 예: iTool은 en `https://itool.co.kr/en/`, ko `https://itool.co.kr`.
+- **base 필드는 영어, `_<언어>` 접미사(`_ko` 등)가 그 언어 override**(없으면 base로 fallback). `url_ko`도 동일 — 예: iTool은 en `https://itool.co.kr/en/`, ko `https://itool.co.kr`.
 - `kind`는 지금 사이트가 읽지 않는다. 도구 행은 앱 행과 같은 모양이고 행 전체가 새 탭 링크(↗)다. 크롬 웹스토어 배지는 2026-10-02 리디자인에서 뺐다.
 - 아이콘: `static/img/tools/<slug>.png`. (앱 아이콘과 동일하게 CSS 테두리로 크기 통일)
 - 현재: iTool(web) + 크롬 확장 4개(유튜브 자막 도우미·네이버 블로그 도구·Oh My Table·iTool Mouser).

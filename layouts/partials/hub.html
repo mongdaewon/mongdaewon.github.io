@@ -1,12 +1,11 @@
 {{- /* Home layout, shared by / and its /apps/ duplicate. The h1 is the one line of what we do;
        apps sit beside the latest posts and the tools. The posts block shows
        the posts of the current language and disappears when there are none. */ -}}
-{{ $ko := eq site.Language.Lang "ko" }}
 <h1 class="home-lede">{{ site.Params.description }}</h1>
 <div class="hub">
   <section>
     <div class="sec-row">
-      <h2>{{ if $ko }}앱{{ else }}Apps{{ end }}</h2>
+      <h2>{{ T "apps" }}</h2>
       {{ partial "filter.html" (dict "for" ".hub .app-list") }}
     </div>
     {{ partial "applist.html" . }}
@@ -15,8 +14,8 @@
     {{ with first 3 (where site.RegularPages "Section" "blog").ByDate.Reverse }}
       <section>
         <div class="sec-row">
-          <h2>{{ if $ko }}최근 글{{ else }}Latest posts{{ end }}</h2>
-          {{ with site.GetPage "/blog" }}<a data-ev="home_blog" href="{{ .RelPermalink }}">{{ if $ko }}전체 글{{ else }}All posts{{ end }}</a>{{ end }}
+          <h2>{{ T "latest_posts" }}</h2>
+          {{ with site.GetPage "/blog" }}<a data-ev="home_blog" href="{{ .RelPermalink }}">{{ T "all_posts" }}</a>{{ end }}
         </div>
         {{/* home_blog: the home page became a second way into the blog. Without its own event,
              nav_blog would look like blog visits dropped after the redesign. */}}

@@ -2,7 +2,7 @@
        Platform text says where an app runs without two black badges per row - those made the badges,
        not the app names, the loudest thing on the home page. Platforms come from the store fields only
        (apps.toml can't tell iPhone-only from iPhone+iPad, so it doesn't claim iPad). */ -}}
-{{ $ko := eq site.Language.Lang "ko" }}
+{{ $l := site.Language.Lang }}
 <div class="app-list">
   {{ range $a := hugo.Data.apps.app }}
     {{ if $a.hidden }}{{ continue }}{{ end }}
@@ -11,7 +11,7 @@
       {{ with $a.appstore }}{{ $plat = $plat | append "iPhone" }}{{ end }}
       {{ with $a.macappstore }}{{ $plat = $plat | append "Mac" }}{{ end }}
       {{ with $a.googleplay }}{{ $plat = $plat | append "Android" }}{{ end }}
-      {{ if and (not $plat) $a.comingsoon }}{{ $plat = $plat | append (cond $ko "곧 출시" "Coming soon") }}{{ end }}
+      {{ if and (not $plat) $a.comingsoon }}{{ $plat = $plat | append (T "coming_soon") }}{{ end }}
       <a class="app-row" href="{{ .RelPermalink }}">
         {{ with .Resources.GetMatch "icon.png" }}
           <img class="app-ico" src="{{ .RelPermalink }}" alt="" width="48" height="48">
@@ -19,7 +19,7 @@
           <span class="app-ico" style="background:{{ $a.color }}" aria-hidden="true">{{ $a.emoji }}</span>
         {{ end }}
         <span class="app-info">
-          <span class="name">{{ cond $ko ($a.name_ko | default $a.name) $a.name }}</span>
+          <span class="name">{{ index $a (printf "name_%s" $l) | default $a.name }}</span>
           <span class="desc">{{ .Params.summary }}</span>
         </span>
         <span class="plat">{{ delimit $plat " · " }}</span>

@@ -66,7 +66,6 @@
   {{ end }}
 </head>
 <body>
-  {{ $ko := eq .Site.Language.Lang "ko" }}
   {{/* Section tabs. Apps points at the home page, not /apps/: home IS the app list and /apps/ is a
        duplicate of it (canonicalHome). Tools is a section of the home page, so it's an anchor.
        Posts are written in English first; only some have a Korean version (index.ko.md). */}}
@@ -80,10 +79,10 @@
   {{/* aria-current: "page" only on the page the tab links to; "true" when we're somewhere inside its section. */}}
   <header class="site-header">
     <a class="brand" href="{{ .Site.Home.RelPermalink }}">mongdaewon</a>
-    <nav class="tabs" aria-label="{{ if $ko }}사이트{{ else }}Site{{ end }}">
-      <a href="{{ .Site.Home.RelPermalink }}"{{ if $appsOn }} class="on" aria-current="{{ cond .IsHome "page" "true" }}"{{ end }}>{{ if $ko }}앱{{ else }}Apps{{ end }}</a>
-      {{ with .Site.GetPage "/blog" }}<a data-ev="nav_blog" href="{{ .RelPermalink }}"{{ if $blogOn }} class="on" aria-current="{{ cond (eq $.RelPermalink .RelPermalink) "page" "true" }}"{{ end }}>{{ if $ko }}블로그{{ else }}Blog{{ end }}</a>{{ end }}
-      <a href="{{ .Site.Home.RelPermalink }}#tools"{{ if $toolsOn }} class="on" aria-current="true"{{ end }}>{{ if $ko }}도구{{ else }}Tools{{ end }}</a>
+    <nav class="tabs" aria-label="{{ T "nav_site" }}">
+      <a href="{{ .Site.Home.RelPermalink }}"{{ if $appsOn }} class="on" aria-current="{{ cond .IsHome "page" "true" }}"{{ end }}>{{ T "apps" }}</a>
+      {{ with .Site.GetPage "/blog" }}<a data-ev="nav_blog" href="{{ .RelPermalink }}"{{ if $blogOn }} class="on" aria-current="{{ cond (eq $.RelPermalink .RelPermalink) "page" "true" }}"{{ end }}>{{ T "blog" }}</a>{{ end }}
+      <a href="{{ .Site.Home.RelPermalink }}#tools"{{ if $toolsOn }} class="on" aria-current="true"{{ end }}>{{ T "tools" }}</a>
     </nav>
     <span class="hd-util">
       <span class="langs">
