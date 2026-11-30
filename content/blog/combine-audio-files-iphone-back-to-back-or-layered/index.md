@@ -58,7 +58,7 @@ Three switches cover what usually goes wrong when recordings are joined:
 
 | Problem | Switch | What it does |
 |---|---|---|
-| One file is much quieter | Match loudness | Evens out the volume between files |
+| One file is much quieter | Match loudness | Evens out the volume between files ([how it works](/blog/normalize-audio-volume/)) |
 | A click where files meet | Smooth joins | Adds a short fade at each join |
 | Long pauses | Shorten silences | Takes out long gaps. *Natural* leaves short pauses alone, *Tight* cuts closer |
 

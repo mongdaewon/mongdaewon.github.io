@@ -2,8 +2,6 @@
 
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
-- [ ] 오디오 볼륨 고르게 맞추기 글 (JoinSound) @11/29
-      normalize audio volume 140 · 27, make audio louder iphone 30 · 30. 볼륨 맞추기는 무료(AudioJoin 엔 없음).
 - [ ] 박스 호흡 vs 4-7-8 글 (Deep Breath) @12/1
       box breathing vs 4-7-8 590 · 27, 4-7-8 breathing timer 110 · 14, how to do 4-7-8 breathing 70 · 10(11/25 우버서제스트). box-breathing-app 글의 비교 표와 안 겹치게.
 - [ ] 경쟁 앱 비교 글 후보 고르기 @12/1
