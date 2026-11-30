@@ -247,6 +247,7 @@ layouts/robots.txt              # robots + sitemap 위치 (enableRobotsTXT = tru
 - `<link rel=canonical>`은 baseof에서 생성. front matter `canonicalHome: true`인 페이지(`content/apps/_index.md*`)는 홈을 가리켜 홈/`/apps/` 중복을 정리한다.
 - 언어 짝이 있는 페이지는 baseof 가 `hreflang`(있는 언어마다 + x-default=en)을 건다(canonicalHome 페이지는 빼고). 짝이 없는 언어로 가는 링크는 그 언어의 **홈**으로 간다.
 - 일본어(`/ja/`, 2026-11-30)는 앱 페이지·사용법·도움말까지 있고 블로그 글은 아직 없다(그래서 ja 에서는 블로그 탭이 안 보인다). 처리방침은 영어 단일.
+  일본어 표기: 영문·숫자와 일본어 사이에 공백을 두지 않는다(「Androidで使えます」, App Store 일본어 문구와 같게). 앱 이름 안 공백·인라인 코드·`**?** を`처럼 굵게가 기호로 끝나는 곳은 예외(빼면 굵게가 깨진다). 앱 버튼 이름은 앱 xcstrings 의 ja 값 그대로(Where Is My Cursor 「マウスハロー」 등).
 - 푸터는 신뢰 블록이다: 소개 한 줄(`footer_about`), 스토어에 낸 앱 수(apps.toml 에서 빌드 때 센다), App Store·Google Play 개발자 페이지(`params.toml`), 문의, 언어 링크. 클릭은 `footer_appstore`·`footer_googleplay` cta.
 - **한국어로만 된 앱**도 `name` 은 영어, 한글은 `name_ko` 다. 영어 본문 끝에 "The app is in Korean." 한 줄(ja 는 「アプリは韓国語のみです。」)을 둔다(척척장기·포기하면 안돼). 술술낱말은 한국어 학습자용으로 en·ja·zh-Hans·vi 화면을 지원해 그 줄 대신 지원 언어를 적는다.
 - 테마(라이트/다크) 토글은 헤더에 있으며 `data-theme` + `localStorage`로 유지. 미설정 시 `prefers-color-scheme` 따름.
