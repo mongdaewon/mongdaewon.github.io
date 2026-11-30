@@ -248,7 +248,7 @@ layouts/robots.txt              # robots + sitemap 위치 (enableRobotsTXT = tru
 - 언어 짝이 있는 페이지는 baseof 가 `hreflang`(있는 언어마다 + x-default=en)을 건다(canonicalHome 페이지는 빼고). 짝이 없는 언어로 가는 링크는 그 언어의 **홈**으로 간다.
 - 일본어(`/ja/`, 2026-11-30)는 앱 페이지·사용법·도움말까지 있고 블로그 글은 아직 없다(그래서 ja 에서는 블로그 탭이 안 보인다). 처리방침은 영어 단일.
 - 푸터는 신뢰 블록이다: 소개 한 줄(`footer_about`), 스토어에 낸 앱 수(apps.toml 에서 빌드 때 센다), App Store·Google Play 개발자 페이지(`params.toml`), 문의, 언어 링크. 클릭은 `footer_appstore`·`footer_googleplay` cta.
-- **한국어로만 된 앱**도 `name` 은 영어, 한글은 `name_ko` 다. 영어 본문 끝에 "The app is in Korean." 한 줄을 둔다(술술낱말·척척장기·포기하면 안돼).
+- **한국어로만 된 앱**도 `name` 은 영어, 한글은 `name_ko` 다. 영어 본문 끝에 "The app is in Korean." 한 줄(ja 는 「アプリは韓国語のみです。」)을 둔다(척척장기·포기하면 안돼). 술술낱말은 한국어 학습자용으로 en·ja·zh-Hans·vi 화면을 지원해 그 줄 대신 지원 언어를 적는다.
 - 테마(라이트/다크) 토글은 헤더에 있으며 `data-theme` + `localStorage`로 유지. 미설정 시 `prefers-color-scheme` 따름.
 - 앱 아이콘은 `.app-ico`에 CSS 테두리(`--rule`)로 박스 경계를 통일.
 - **⚠️ JSON-LD 함정:** `<script type="application/ld+json">` 안에서 `{{ $dict | jsonify }}`만 쓰면 Go html/template이 `<script>` 컨텍스트로 보고 JSON 문자열을 **JS 문자열로 한 번 더 인코딩**해(`>"{\"@context\"...` 이중 이스케이프 → 구글이 파싱 못 함). 반드시 **`jsonify | safeJS`**로 끝낼 것. 현재 `app/list.html`의 SoftwareApplication 스키마가 이 패턴. 새 스키마 추가 시 동일 적용. (수정 커밋 3e4e61e)
