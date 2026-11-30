@@ -2,6 +2,6 @@
        already sit on the app's icon row at the top; this is for the reader who got to the bottom.
        Context: app entry from app.html. */ -}}
 <div class="dl-foot">
-  <p class="dl-get">{{ if eq site.Language.Lang "ko" }}{{ .name }} 받기{{ else }}Get {{ .name }}{{ end }}</p>
+  <p class="dl-get">{{ T "get_app" (dict "name" .name) }}</p>
   <span class="dl-row">{{ partial "storebadges.html" . }}</span>
 </div>

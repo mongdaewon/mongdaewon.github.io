@@ -11,6 +11,6 @@
 {{- end -}}
 {{- $page := site.GetPage (printf "/apps/%s" $slug) -}}
 {{- if not $page -}}{{- errorf "app %q has no content/apps/%s page" $slug $slug -}}{{- end -}}
-{{- /* name is English (base); name_ko overrides it on the ko site, like tools.toml. */ -}}
-{{- if and (eq site.Language.Lang "ko") $a.name_ko -}}{{- $a = merge $a (dict "name" $a.name_ko) -}}{{- end -}}
+{{- /* name is English (base); name_<lang> overrides it on that language site, like tools.toml. */ -}}
+{{- with index $a (printf "name_%s" site.Language.Lang) -}}{{- $a = merge $a (dict "name" .) -}}{{- end -}}
 {{- return merge $a (dict "page" $page) -}}

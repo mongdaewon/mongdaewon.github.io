@@ -1,5 +1,4 @@
 {{ define "main" }}
-  {{ $ko := eq .Site.Language.Lang "ko" }}
   {{ $slug := path.Base .Path }}
   {{ $a := partial "app.html" $slug }}
 
@@ -25,7 +24,7 @@
   {{ with .Resources.GetMatch "icon.png" }}{{ $ld = merge $ld (dict "image" .Permalink) }}{{ end }}
   <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 
-  <p class="backlink"><a href="{{ .Site.Home.RelPermalink }}">← {{ if $ko }}앱 목록{{ else }}All apps{{ end }}</a></p>
+  <p class="backlink"><a href="{{ .Site.Home.RelPermalink }}">← {{ T "all_apps" }}</a></p>
 
   <div class="app-detail">
     <header class="app-head">
@@ -56,12 +55,12 @@
       {{ with $a.promo }}
         <video class="app-promo" src="{{ . }}" width="1080" height="1920"
                data-ev="promo_sound" data-app="{{ $a.name }}"
-               aria-label="{{ $a.name }} {{ if $ko }}홍보 영상{{ else }}promo video{{ end }}"
+               aria-label="{{ $a.name }} {{ T "promo_video" }}"
                autoplay muted loop playsinline controls></video>
       {{ else }}{{ with $demo }}
         <img class="app-demo" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
              loading="lazy" decoding="async"
-             alt="{{ if $ko }}사파리 주소창에 'yt coffee' 를 치면 유튜브 검색 결과로 바로 넘어가는 화면{{ else }}Typing 'yt coffee' in the Safari address bar and landing straight on YouTube search results{{ end }}">
+             alt="{{ T "jumpbar_demo_alt" }}">
       {{ end }}{{ end }}
     </div>
 
@@ -94,7 +93,7 @@
          검색으로 글에 들어온 사람은 글 끝에서 앱으로, 앱을 보러 온 사람은 여기서 글로 - 양쪽 길을 다 연다. */}}
     {{ with partial "appposts.html" $slug }}
       <section class="related">
-        <h2 class="sec-h">{{ if $ko }}{{ $a.name }} 글{{ else }}Posts about {{ $a.name }}{{ end }}</h2>
+        <h2 class="sec-h">{{ T "posts_about" (dict "name" $a.name) }}</h2>
         {{ partial "postlist.html" (dict "pages" . "desc" false "app" false) }}
       </section>
     {{ end }}
@@ -107,7 +106,7 @@
     {{ with .GetPage "privacy-policy" }}{{ $purl = .RelPermalink }}{{ end }}
     {{/* Support mailto with the app name prefilled in the subject, so replies land in context.
          querify encodes spaces as "+"; mailto clients want %20 (RFC 6068). */}}
-    {{ $subject := replace (querify "subject" (printf "[%s] %s" $a.name (cond $ko "문의" "Support"))) "+" "%20" }}
+    {{ $subject := replace (querify "subject" (printf "[%s] %s" $a.name (T "support_subject"))) "+" "%20" }}
     <div class="app-links">
       {{ if .Params.gallery }}{{ with .GetPage "gallery" }}
         <a class="tool-link" href="{{ .RelPermalink }}">
@@ -117,9 +116,9 @@
       {{ end }}{{ end }}
       <a class="tool-link" data-ev="support" data-app="{{ $a.name }}" href="{{ printf "mailto:%s?%s" site.Params.supportEmail $subject | safeURL }}">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        {{ if $ko }}문의·버그 신고{{ else }}Support &amp; Feedback{{ end }}
+        {{ T "support_feedback" }}
       </a>
-      <a class="quiet" href="{{ $purl }}">{{ if $ko }}개인정보 처리방침{{ else }}Privacy Policy{{ end }}</a>
+      <a class="quiet" href="{{ $purl }}">{{ T "privacy_policy" }}</a>
     </div>
   </div>
 {{ end }}

@@ -1,17 +1,17 @@
 {{- /* Tools: same row shape as the apps, smaller, and they leave the site (↗, new tab).
        id="tools" is the target of the header's Tools tab. */ -}}
-{{ $ko := eq site.Language.Lang "ko" }}
+{{ $l := site.Language.Lang }}
 <section id="tools">
-  <h2>{{ if $ko }}도구{{ else }}Tools{{ end }}</h2>
+  <h2>{{ T "tools" }}</h2>
   <div class="app-list">
     {{ range $t := hugo.Data.tools.tool }}
-      {{/* url is the English target; url_ko overrides it on the ko site (same rule as name/desc). */}}
-      {{ $url := cond $ko ($t.url_ko | default $t.url) $t.url }}
+      {{/* url is the English target; url_<lang> overrides it on that language site (same rule as name/desc). */}}
+      {{ $url := index $t (printf "url_%s" $l) | default $t.url }}
       <a class="app-row tool-row" href="{{ $url }}" target="_blank" rel="noopener">
         <img class="app-ico" src="{{ (printf "img/tools/%s.png" $t.slug) | relURL }}" alt="" width="32" height="32">
         <span class="app-info">
-          <span class="name">{{ if $ko }}{{ $t.name_ko | default $t.name }}{{ else }}{{ $t.name }}{{ end }} <span class="ext" aria-hidden="true">↗</span></span>
-          <span class="desc">{{ if $ko }}{{ $t.desc_ko | default $t.desc }}{{ else }}{{ $t.desc }}{{ end }}</span>
+          <span class="name">{{ index $t (printf "name_%s" $l) | default $t.name }} <span class="ext" aria-hidden="true">↗</span></span>
+          <span class="desc">{{ index $t (printf "desc_%s" $l) | default $t.desc }}</span>
         </span>
       </a>
     {{ end }}

@@ -1,5 +1,4 @@
 {{- /* Filter box for a list that is already on the page (app rows, post rows). Context: dict "for" <CSS selector of the list(s) - every match is filtered>.
        ponytail: matches the row text only (title, one-liner, platform), not post bodies. Move to Pagefind when posts pass ~100. */ -}}
-{{- $ko := eq site.Language.Lang "ko" -}}
 {{- /* Sits in the title row (.sec-row) beside the h1/h2, so it adds no layer of its own on a wide screen. */ -}}
-<input class="filter" type="search" data-filter="{{ .for }}" data-none="{{ cond $ko "맞는 항목이 없습니다." "Nothing matches." }}" placeholder="{{ cond $ko "찾기" "Filter" }}" aria-label="{{ cond $ko "목록에서 찾기" "Filter this list" }}" autocomplete="off">
+<input class="filter" type="search" data-filter="{{ .for }}" data-none="{{ T "filter_none" }}" placeholder="{{ T "filter_placeholder" }}" aria-label="{{ T "filter_label" }}" autocomplete="off">
