@@ -1,0 +1,11 @@
+{{- /* 언어마다 그 페이지의 번역으로, 번역이 없으면 그 언어 홈으로 - 일부 언어만 짝이 있는 페이지
+       (en·ko 만 있는 글에서 ja)도 모든 언어로 갈 길을 남긴다. 헤더 메뉴와 푸터가 같이 쓴다.
+       이름은 그 언어로 쓴 label(English·한국어·日本語) - 읽을 줄 아는 사람이 자기 말을 알아보게. */ -}}
+{{- $p := . -}}
+{{- range hugo.Sites -}}
+  {{- $lang := .Language.Lang -}}
+  {{- $href := .Home.RelPermalink -}}
+  {{- with where $p.AllTranslations "Language.Lang" $lang }}{{ $href = (index . 0).RelPermalink }}{{ end -}}
+  {{- $here := eq $lang $p.Site.Language.Lang }}
+  <a data-ev="lang_{{ $lang }}" href="{{ $href }}" hreflang="{{ $lang }}" lang="{{ $lang }}"{{ if $here }} class="active" aria-current="true"{{ end }}>{{ .Language.Label }}</a>
+{{- end -}}

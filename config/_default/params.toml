@@ -5,3 +5,7 @@
 # Inbound only: Cloudflare Email Routing forwards it to mongdaewon@naver.com, and replies go out from
 # that Naver address. Turning Email Routing off makes this address bounce.
 supportEmail = "support@mongdaewon.com"
+
+# Footer "all apps" links - the store developer pages (global form, no country code).
+appStoreDeveloper = "https://apps.apple.com/developer/id1882283495"
+googlePlayDeveloper = "https://play.google.com/store/apps/dev?id=4797056945320459906"
