@@ -36,7 +36,7 @@ Each file can be up to 200 MB. For a recording longer than about an hour, use a 
 ## How to convert a voice memo to MP3 with AudioJoin
 
 1. In Voice Memos, open the recording and tap the **Share** button. Pick **Add to AudioJoin**. If you don't see it, tap **More** at the end of the app row. Tap **Done** when it says the memo was added.
-2. Open AudioJoin. The memo is on the timeline. If you want to cut a false start or a long pause at the end, tap **Trim in Detail** first.
+2. Open AudioJoin. The memo is on the timeline. If you want to cut a false start or a long pause at the end, tap **Trim in Detail** first ([how to trim a voice memo](/blog/trim-voice-memo-iphone/)).
 3. Tap **Save** at the top right and choose **MP3** under Format. MP3 carries a Plus tag; on the free plan, M4A is the format you can save. Change the name if you like.
 4. Tap **Save** at the bottom. When the share sheet opens, tap **Save to Files**, or send the MP3 straight to a message or mail.
 
