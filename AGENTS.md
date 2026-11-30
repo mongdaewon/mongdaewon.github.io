@@ -37,7 +37,7 @@ hugo --gc --minify
 - 영어: `_index.md` 또는 `index.md`
 - 한국어: `_index.ko.md` 또는 `index.ko.md`
 
-언어별 설정은 `config/_default/languages.*.toml`에서 관리. 템플릿의 화면 문구(탭·버튼·날짜 형식)는 `i18n/<언어>.toml`의 `T "키"`로만 쓴다 - 템플릿에 `eq .Lang "ko"` 분기를 새로 두지 않는다(언어를 더할 때 그 파일 하나만 만들면 되게, 2026-11-30). 언어를 더하면 `hugo --printI18nWarnings`로 빠진 키를 본다. 예외는 한국 전용인 Jumpbar 갤러리·덱 페이지. 헤더의 EN/KO 스위처는 `.AllTranslations`로 생성.
+언어별 설정은 `config/_default/languages.*.toml`에서 관리. 템플릿의 화면 문구(탭·버튼·날짜 형식)는 `i18n/<언어>.toml`의 `T "키"`로만 쓴다 - 템플릿에 `eq .Lang "ko"` 분기를 새로 두지 않는다(언어를 더할 때 그 파일 하나만 만들면 되게, 2026-11-30). 언어를 더하면 `hugo --printI18nWarnings`로 빠진 키를 본다. 예외는 한국 전용인 Jumpbar 갤러리·덱 페이지. 언어 링크는 `partials/langlinks.html` 하나가 헤더 지구본 메뉴(`details.langs`)와 푸터에 같이 그린다 - 언어마다 그 페이지의 번역, 없으면 그 언어 홈으로 간다. 언어 이름은 `languages.*.toml`의 `label`.
 
 ### 콘텐츠 구조
 
@@ -245,8 +245,10 @@ layouts/robots.txt              # robots + sitemap 위치 (enableRobotsTXT = tru
 - **컨테이너 폭:** 헤더·본문·푸터 모두 70rem. 홈(과 `/apps/`)만 `main.wide`로 두 칸을 쓰고, 나머지 페이지는 그 안에서 46rem 을 **왼쪽 정렬**로 읽는다 — 홈↔상세를 오갈 때 브랜드가 옆으로 튀지 않게. 블로그 글 본문·제목·앱 카드는 42.5rem(18px 에서 한 줄 약 75자).
 - 리스트 행은 `--rule` 구분선으로 나눈다. 테마별로 정해 둬서 양쪽 다 ~1.6:1 로 보인다(예전 pico 구분선은 다크에서 ~1.3:1 로 사라졌다).
 - `<link rel=canonical>`은 baseof에서 생성. front matter `canonicalHome: true`인 페이지(`content/apps/_index.md*`)는 홈을 가리켜 홈/`/apps/` 중복을 정리한다.
-- en·ko 짝이 있는 페이지는 baseof 가 `hreflang`(en·ko·x-default=en)을 건다(canonicalHome 페이지는 빼고). 짝이 없는 페이지(번역 없는 블로그 글·처리방침)의 언어 스위처는 다른 언어의 **홈**으로 간다.
-- **한국어로만 된 앱**도 `name` 은 영어, 한글은 `name_ko` 다. 영어 본문 끝에 "The app is in Korean." 한 줄을 둔다(술술낱말·척척장기·포기하면 안돼).
+- 언어 짝이 있는 페이지는 baseof 가 `hreflang`(있는 언어마다 + x-default=en)을 건다(canonicalHome 페이지는 빼고). 짝이 없는 언어로 가는 링크는 그 언어의 **홈**으로 간다.
+- 일본어(`/ja/`, 2026-11-30)는 앱 페이지·사용법·도움말까지 있고 블로그 글은 아직 없다(그래서 ja 에서는 블로그 탭이 안 보인다). 처리방침은 영어 단일.
+- 푸터는 신뢰 블록이다: 소개 한 줄(`footer_about`), 스토어에 낸 앱 수(apps.toml 에서 빌드 때 센다), App Store·Google Play 개발자 페이지(`params.toml`), 문의, 언어 링크. 클릭은 `footer_appstore`·`footer_googleplay` cta.
+- **한국어로만 된 앱**도 `name` 은 영어, 한글은 `name_ko` 다. 영어 본문 끝에 "The app is in Korean." 한 줄(ja 는 「アプリは韓国語のみです。」)을 둔다(척척장기·포기하면 안돼). 술술낱말은 한국어 학습자용으로 en·ja·zh-Hans·vi 화면을 지원해 그 줄 대신 지원 언어를 적는다.
 - 테마(라이트/다크) 토글은 헤더에 있으며 `data-theme` + `localStorage`로 유지. 미설정 시 `prefers-color-scheme` 따름.
 - 앱 아이콘은 `.app-ico`에 CSS 테두리(`--rule`)로 박스 경계를 통일.
 - **⚠️ JSON-LD 함정:** `<script type="application/ld+json">` 안에서 `{{ $dict | jsonify }}`만 쓰면 Go html/template이 `<script>` 컨텍스트로 보고 JSON 문자열을 **JS 문자열로 한 번 더 인코딩**해(`>"{\"@context\"...` 이중 이스케이프 → 구글이 파싱 못 함). 반드시 **`jsonify | safeJS`**로 끝낼 것. 현재 `app/list.html`의 SoftwareApplication 스키마가 이 패턴. 새 스키마 추가 시 동일 적용. (수정 커밋 3e4e61e)
@@ -255,7 +257,7 @@ layouts/robots.txt              # robots + sitemap 위치 (enableRobotsTXT = tru
 
 - `hugo.toml` — baseURL, `timeZone = "Asia/Seoul"`, 다국어 기본, `enableRobotsTXT = true`, `disableKinds = ["taxonomy","term","RSS"]` (RSS·태그·JSON 미생성)
 - `languages.en.toml` / `languages.ko.toml` — 언어별 title·`description`(홈 h1)·`displayName`(언어 스위처) (`locale`/`label` 키 사용)
-- `params.toml` — `supportEmail` 하나. **템플릿이 쓰는** 연락 주소의 유일한 출처다(푸터·앱 상세 문의·갤러리). 처리방침·오픈소스 **본문**(`content/apps/*/privacy-policy`, `*/open-source`, 14곳)에는 주소가 글로 적혀 있어 따로다 — 주소를 바꿀 때 `rg -l '<옛 주소>' content/`로 같이 바꾼다. 스토어 심사가 보는 처리방침의 연락처가 사이트와 어긋나면 안 된다. 지금 값은 `support@mongdaewon.com`이고, Cloudflare Email Routing 이 `mongdaewon@naver.com`으로 넘긴다(받기만 — 답장은 네이버 주소로 나간다). **Email Routing 을 끄거나 MX 레코드를 지우면 이 주소가 반송된다**
+- `params.toml` — `supportEmail`과 푸터의 스토어 개발자 페이지(`appStoreDeveloper`·`googlePlayDeveloper`). **템플릿이 쓰는** 연락 주소의 유일한 출처다(푸터·앱 상세 문의·갤러리). 처리방침·오픈소스 **본문**(`content/apps/*/privacy-policy`, `*/open-source`, 14곳)에는 주소가 글로 적혀 있어 따로다 — 주소를 바꿀 때 `rg -l '<옛 주소>' content/`로 같이 바꾼다. 스토어 심사가 보는 처리방침의 연락처가 사이트와 어긋나면 안 된다. 지금 값은 `support@mongdaewon.com`이고, Cloudflare Email Routing 이 `mongdaewon@naver.com`으로 넘긴다(받기만 — 답장은 네이버 주소로 나간다). **Email Routing 을 끄거나 MX 레코드를 지우면 이 주소가 반송된다**
 - `markup.toml` — goldmark(`unsafe = true`)
 - **도메인·DNS·메일은 Cloudflare**(zone `cdd71e4a4f1dedc02e23fa66d052382e`). DNS 는 zone 범위 토큰 `CLOUDFLARE_DNS_TOKEN`(DNS Edit + Zone Read)으로 API 를 쓸 수 있다 — 이 토큰은 `/user/tokens/verify` 가 `1000 Invalid` 를 주는 게 정상이니 zone 엔드포인트로 확인한다. Email Routing·Registrar(갱신)는 이 토큰 권한 밖이라 대시보드에서 한다. 사이트용 A·AAAA·`www` CNAME 은 **DNS 전용(회색 구름)** 이어야 GitHub Pages 인증서가 갱신된다. Search Console 은 도메인 속성 `sc-domain:mongdaewon.com`(서비스 계정 소유자).
 - `static/` — 정적 파일, 빌드 시 사이트 루트로 복사: `app-ads.txt`, 파비콘(`favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `android-chrome-*.png`, `site.webmanifest` — favicon.io 패키지, head 링크는 baseof.html), `img/badges/`(스토어 배지), `img/tools/`(도구 아이콘), `googled24a750a4d1fac6e.html`(구글 서치콘솔 소유확인 — 지우면 인증이 풀린다)

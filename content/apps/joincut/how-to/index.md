@@ -30,6 +30,8 @@ JoinCut also points out which video is the one forcing a re-encode, so you can d
 
 Choose videos from Photos or from Files, or drag them in from Finder on a Mac or from Files on an iPad.
 
+On iPhone, iPad and Mac, videos from Files come in sorted by file name, so clips named by recording time, like dashcam clips, line up in the order they were recorded. Videos from Photos keep the order you picked them in. To reorder the whole list at once, tap the sort button (the up and down arrows) and sort by name, date created or length.
+
 You can also start from another app. On iPhone and iPad, share a video from the Files app and choose JoinCut. It takes one video at a time. On Android, share one or several videos to JoinCut.
 
 The first time you save, JoinCut asks where: Photos (the gallery on Android) or Files. Files lets you pick a folder each time. JoinCut remembers your choice, and you can change it in the **...** menu next to the save button. On a Mac, you always pick the folder. You can also export as a GIF.

@@ -85,19 +85,11 @@
       <a href="{{ .Site.Home.RelPermalink }}#tools"{{ if $toolsOn }} class="on" aria-current="true"{{ end }}>{{ T "tools" }}</a>
     </nav>
     <span class="hd-util">
-      <span class="langs">
-        {{/* 짝이 없는 페이지(번역 없는 블로그 글·처리방침)도 다른 언어 홈으로 돌아갈 길을 남긴다. */}}
-        {{ if .IsTranslated }}
-          {{ range .AllTranslations }}
-            <a data-ev="lang_{{ .Language.Lang }}" href="{{ .RelPermalink }}"{{ if eq .Language.Lang $.Site.Language.Lang }} class="active"{{ end }}>{{ .Language.Params.displayName }}</a>
-          {{ end }}
-        {{ else }}
-          {{ range hugo.Sites }}
-            {{ $here := eq .Language.Lang $.Site.Language.Lang }}
-            <a data-ev="lang_{{ .Language.Lang }}" href="{{ if $here }}{{ $.RelPermalink }}{{ else }}{{ .Home.RelPermalink }}{{ end }}"{{ if $here }} class="active"{{ end }}>{{ .Language.Params.displayName }}</a>
-          {{ end }}
-        {{ end }}
-      </span>
+      {{/* iTool 식 지구본 하나 - 언어가 늘어도 헤더 폭이 그대로다. details 라 JS 없이 열리고, 바깥 클릭·Esc 닫기만 아래 스크립트가 한다. */}}
+      <details class="langs">
+        <summary aria-label="{{ T "language" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></summary>
+        <div class="lang-menu">{{ partial "langlinks.html" . }}</div>
+      </details>
       <button class="theme-toggle" type="button" aria-label="Toggle theme">☾</button>
     </span>
   </header>
@@ -109,8 +101,27 @@
     {{ block "main" . }}{{ end }}
   </main>
 
+  {{/* 신뢰 블록(2026-11-30 시안 2): 누가 만드는지 한 줄, 스토어에 실제로 낸 앱 수, 스토어 개발자 페이지.
+       수는 apps.toml 에서 센다(숨긴 앱·스토어 링크 없는 앱 빼고) - 손으로 적은 숫자는 앱을 낼 때마다 낡는다. */}}
+  {{ $live := slice }}{{ $ios := 0 }}{{ $and := 0 }}
+  {{ range hugo.Data.apps.app }}{{ if and (not .hidden) (or .appstore .macappstore .googleplay) }}
+    {{ $live = $live | append . }}{{ if or .appstore .macappstore }}{{ $ios = add $ios 1 }}{{ end }}{{ if .googleplay }}{{ $and = add $and 1 }}{{ end }}
+  {{ end }}{{ end }}
   <footer class="site-footer">
-    © {{ now.Year }} Mongdaewon · <a data-ev="support" href="mailto:{{ site.Params.supportEmail }}">{{ site.Params.supportEmail }}</a>
+    <p class="ft-brand">mongdaewon</p>
+    <p>{{ T "footer_about" }}</p>
+    <dl class="ft-stats">
+      <div><dt>{{ T "apps" }}</dt><dd>{{ len $live }}</dd></div>
+      <div><dt>App Store</dt><dd>{{ $ios }}</dd></div>
+      <div><dt>Google Play</dt><dd>{{ $and }}</dd></div>
+    </dl>
+    <div class="ft-stores">
+      <a data-ev="footer_appstore" href="{{ site.Params.appStoreDeveloper }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C6.9 7.3 5.4 8.2 4.6 9.7c-1.7 2.9-.4 7.3 1.2 9.6.8 1.1 1.7 2.4 2.9 2.4s1.6-.8 3-.8 1.8.8 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.4-.9-2.4-4zM14.2 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>{{ T "footer_all_appstore" }}</a>
+      <a data-ev="footer_googleplay" href="{{ site.Params.googlePlayDeveloper }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .5.5.8.9.6L20 12.6c.4-.3.4-.9 0-1.2L4.9 2.6c-.4-.2-.9.1-.9.6z"/></svg>{{ T "footer_all_googleplay" }}</a>
+    </div>
+    <p>{{ T "footer_contact" }} <a data-ev="support" href="mailto:{{ site.Params.supportEmail }}">{{ site.Params.supportEmail }}</a></p>
+    <p class="ft-langs">{{ partial "langlinks.html" . }}</p>
+    <p>© {{ now.Year }} Mongdaewon</p>
   </footer>
 
   <script>
@@ -127,6 +138,13 @@
         paint();
         if (window.gtag) gtag('event', 'cta_click', { cta: 'theme_' + next });
       });
+    })();
+    /* 언어 메뉴(details): 바깥을 누르거나 Esc 면 닫는다. */
+    (function () {
+      var d = document.querySelector('details.langs');
+      if (!d) return;
+      document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
     })();
     /* List filter (partials/filter.html): hides rows whose text lacks any typed word, and an h2 right above a list
        left empty (gallery groups). "Nothing matches" goes right under the title row. cta=list_filter fires once per page. */
