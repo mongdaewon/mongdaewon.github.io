@@ -1,38 +1,39 @@
 ---
 title: "How to Trim a Voice Memo on iPhone"
-description: "How to trim a voice memo on iPhone in the Voice Memos app, for free, and what to do when the recording isn't a voice memo, needs a cut to a tenth of a second, or must keep the original."
+description: "How to trim a voice memo on iPhone in the Voice Memos app, for free, how to keep the original, and what to use when the file isn't a voice memo or the cut has to land to a tenth of a second."
 date: 2026-11-30
 app: audiojoin
 ---
 
-To trim a voice memo on iPhone, open the recording in Voice Memos, choose **Edit Recording**, tap the **Trim** button and drag the yellow handles around the part you want to keep. It is free and takes a few seconds. The catch is that saving replaces the original, so read the part about undo before you tap Save.
+To trim a voice memo on iPhone, open the recording in Voice Memos, tap **Edit Recording**, then **More** and **Trim**, and drag the yellow handles around the part you want to keep. It is free. When you finish, choose **Save as New Recording** if you want to keep the original too.
 
 ## How to trim a voice memo in the Voice Memos app
 
-1. Open **Voice Memos** and tap the recording.
-2. Tap **⋯** (More) and choose **Edit Recording**.
-3. Tap the **Trim** button (the square icon with corners, at the top right of the waveform).
-4. Drag the yellow handles at either end. Pinch the waveform to zoom in, and tap **Play** to hear the selection.
-5. Tap **Trim** to keep only the part between the handles, or **Delete** to remove that part and keep the rest.
-6. Tap **Save**, then **Done**.
+1. Open **Voice Memos** (in the Utilities folder) and tap the recording.
+2. Tap the **Edit Recording** button.
+3. Tap the **More** button, then the **Trim** button.
+4. Drag the yellow trim handles around the part you want to keep or delete. Pinch the waveform to zoom in, and tap **Play** to check.
+5. Tap **Trim** to keep the part between the handles and delete the rest, or **Delete** to delete the part between the handles.
+6. Tap **Done**, then **Done** again.
+7. Tap **Save Recording** to overwrite the original, or **Save as New Recording** to keep the original as it was.
 
-These are [Apple's steps](https://support.apple.com/guide/iphone/edit-or-delete-a-recording-iphc9bdaee83/ios) in short. **Delete** is how you cut a part out of the middle in Voice Memos: put the handles around the part you don't want and tap Delete instead of Trim.
+These are [Apple's steps](https://support.apple.com/guide/iphone/edit-or-delete-a-recording-iphc9bdaee83/ios) for iOS 27; the buttons can look different on older versions. **Delete** is how you cut a part out of the middle in Voice Memos: put the handles around the part you don't want and tap Delete instead of Trim.
 
 ## Can you undo trimming a voice memo?
 
-Not after you tap Save. The trimmed part is gone from the recording, and it does not go to Recently Deleted, which only keeps whole recordings. Before you trim a memo you care about, tap **⋯** and **Duplicate** first, then trim the copy.
+Not after **Save Recording**. That overwrites the original, and Apple's guide gives no way to bring the cut part back. **Recently Deleted** is for recordings you delete, not for parts you trim. That is why **Save as New Recording** is the safer choice for a memo you care about.
 
 ## When Voice Memos isn't enough
 
-Voice Memos only edits its own recordings. An MP3 from a download, an audio file someone sent you, or a call recording from another app can't be opened there. It also has no way to set a cut to a precise time.
+Voice Memos edits the recordings in its own list. For an MP3 from a download, an audio file someone sent you, or a recording from another app, you need another app.
 
 | | Voice Memos | AudioJoin |
 |---|---|---|
 | Trim the start and the end | ✓ | ✓ |
 | Cut a part out of the middle | ✓ | ✓ |
-| Original kept | Only if you duplicate first | ✓ always |
-| Other audio files (MP3, WAV, from Files) | ✗ | ✓ |
-| Zoom for a precise cut | Pinch | 1x, 2x, 4x, 8x, to 0.1 second |
+| Original kept | With Save as New Recording | ✓ always |
+| MP3, WAV and other files from Files | ✗ | ✓ |
+| Precise cut | Pinch to zoom | 1x to 8x zoom, times to 0.1 second |
 | Join with another recording | ✗ | ✓ |
 | Free | ✓ | ✓ trim, cut, save as M4A |
 
@@ -60,8 +61,8 @@ The voice memo itself is not changed. AudioJoin saves the trimmed recording as a
 
 To remove a cough, a phone ringing or a wrong sentence from the middle, split the recording around it and delete that piece.
 
-1. Drag the blue line to where the unwanted part starts, then tap **Split** under the clip.
-2. Drag the blue line to where it ends and tap **Split** again. If **Split** is gray, tap the piece under the line first.
+1. Tap the recording on the timeline where the unwanted part starts. The blue line jumps there. Tap **Split** under the clip.
+2. Tap the recording where the unwanted part ends and tap **Split** again.
 3. Tap the middle piece and tap **Delete**, then **Delete** again to confirm.
 
 <div class="shots">
