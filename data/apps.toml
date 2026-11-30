@@ -47,6 +47,7 @@
   name = "JoinEdit"
   emoji = "🎬"
   color = "#F4505A"
+  appstore = "https://apps.apple.com/app/id6839834482"
   googleplay = "https://play.google.com/store/apps/details?id=com.mongdaewon.joinedit"
 
 [[app]]
