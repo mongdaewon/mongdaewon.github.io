@@ -38,15 +38,7 @@ Not everyone finds holding the breath comfortable. Medical News Today advises pe
 
 ## Box breathing vs 4-7-8
 
-| | Box breathing | 4-7-8 |
-|---|---|---|
-| Breathe in | 4 s | 4 s |
-| Hold | 4 s | 7 s |
-| Breathe out | 4 s | 8 s |
-| Hold again | 4 s | none |
-| One round | 16 s | 19 s |
-
-Box breathing is even on every side, so it is easy to follow. 4-7-8 has a longer hold and a long exhale, and many people use it before sleep. Both are free in Deep Breath. Here is [how 4-7-8 breathing works](/apps/deep-breath/how-to/).
+4-7-8 breathes in for 4, holds for 7 and breathes out for 8, with no second hold. Many people use it to wind down before sleep, while box breathing is easy to keep up in a stressful moment. Both are free in Deep Breath. Here is [box breathing vs 4-7-8](/blog/box-breathing-vs-4-7-8/), side by side, with a 4-7-8 timer.
 
 ## What is free, and what is not
 
