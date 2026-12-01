@@ -1,5 +1,5 @@
 #!/bin/bash
-# 하루 한 편 블로그 새 글 초안을 headless Claude 로 쓰고 텔레그램으로 알린다. push(=배포)는 하지 않는다.
+# 월·수·금 한 편 블로그 새 글 초안을 headless Claude 로 쓰고 텔레그램으로 알린다. push(=배포)는 하지 않는다.
 # launchd(com.mongdaewon.daily-post)가 매시·로그인 때 부르고, 오늘 이미 끝났으면 바로 나간다 -
 # 잠자기·꺼짐·잠금으로 놓쳐도 깨어나 로그인된 첫 정시에 돈다. 실패하면 그날 한 번 더 시도한다.
 #   scripts/daily-post.sh          보통 실행
@@ -14,6 +14,7 @@ today=$(TZ=Asia/Seoul date +%F); hour=$(TZ=Asia/Seoul date +%-H)
 if [[ "${1:-}" != --force ]]; then
   [[ "$(cat "$S/done" 2>/dev/null)" == "$today" ]] && exit 0
   (( hour < 9 )) && exit 0                                   # 새벽에 잠깐 깬 맥에서는 안 돈다
+  [[ " 1 3 5 " == *" $(TZ=Asia/Seoul date +%u) "* ]] || exit 0   # 월·수·금만 - 글 27개 중 22개가 미색인이라 색인이 따라올 때까지 줄였다(2026-12-01)
   tries=$(rg -c "^$today$" "$S/tries" 2>/dev/null || echo 0)
   (( tries >= 2 )) && exit 0                                 # ponytail: 하루 2번 실패하면 내일로
 fi
