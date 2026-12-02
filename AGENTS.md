@@ -203,8 +203,9 @@ git 히스토리에 영원히 남고 GitHub Pages 한도를 먹는다. 루트 �
 - **배지는 설치를 결정하는 자리에만 둔다.** 앱 상세·사용법은 아이콘 줄 우측(모바일은 아이콘 아래 왼쪽 정렬) +
   본문 끝 `.dl-foot`(「받기」 + 배지, `partials/dlfoot.html`), 블로그 글은 끝의 앱 카드(`partials/appcard.html`).
   **홈·앱 목록 행에는 배지를 두지 않는다** — 행마다 검은 배지 두 개면 앱 이름보다 배지가 먼저 보인다(2026-10-02 A3).
-  목록 행은 플랫폼을 글자로(iPhone · Mac · Android, 스토어 필드에서만 판단 — iPad 는 apps.toml 이 몰라서 안 쓴다)
-  적고 행 전체가 상세로 가는 링크다. 배지를 새로 두는 곳은 `.dl-row`를 쓰고 폭은 `--dl-col`(128px) 한 값이다.
+  목록 행에는 플랫폼 글자도 두지 않는다 - 거의 모든 행에 「iPhone · Android」가 되풀이돼 잡음이었다(2026-12-02 사용자).
+  대신 앱 제목 줄 아래 칩(전체·iOS·Android·Mac, `hub.html`)이 목록을 거른다. 행의 `data-plat`은 스토어 필드에서만 정하고,
+  칩은 `data-plat`이 있는 행(앱)만 거른다(도구 행은 남는다). 칩 클릭은 `cta_click`(`app_plat_ios`·`app_plat_android`·`app_plat_mac`·`app_plat_all`). 행 전체가 상세로 가는 링크다. 배지를 새로 두는 곳은 `.dl-row`를 쓰고 폭은 `--dl-col`(128px) 한 값이다.
 - 이 순서는 `layouts/partials/storebadges.html` **단일 파샬**이 강제한다(렌더 순서: `appstore` → `macappstore` → `googleplay`). 배지를 새로 렌더하는 곳이 생기면 반드시 이 파샬을 재사용할 것 — 순서를 손으로 나열하지 말 것.
 - 배지 이미지(`static/img/badges/app-store.png`, `google-play.png`)는 **버튼만 있는 불투명 검은 사각형**(테두리·여백 없음, 동일 크기). 라운드(`border-radius`)·테두리(`border`)·간격(`gap`)은 전부 CSS가 담당하며, 다크모드에서는 테두리를 밝게 처리해 경계를 확보한다.
 

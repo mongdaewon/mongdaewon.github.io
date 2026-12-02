@@ -147,17 +147,29 @@
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
     })();
     /* List filter (partials/filter.html): hides rows whose text lacks any typed word, and an h2 right above a list
-       left empty (gallery groups). "Nothing matches" goes right under the title row. cta=list_filter fires once per page. */
+       left empty (gallery groups). "Nothing matches" goes right under the title row (under the chips if any).
+       cta=list_filter fires once per page. Platform chips (hub.html) set the list's data-plat and re-run the same
+       filter, so a row shows only if it matches both. */
     document.querySelectorAll('[data-filter]').forEach(function (box) {
       var rows = document.querySelectorAll(box.dataset.filter + ' > *'), sent = false,
-          none = document.createElement('p'), lists = document.querySelectorAll(box.dataset.filter);
+          none = document.createElement('p'), lists = document.querySelectorAll(box.dataset.filter),
+          chips = document.querySelector('[data-chips="' + box.dataset.filter + '"]');
       none.className = 'filter-none'; none.hidden = true; none.textContent = box.dataset.none;
-      box.parentNode.after(none);
+      (chips || box.parentNode).after(none);
+      if (chips) chips.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        chips.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        lists.forEach(function (l) { l.dataset.plat = b.dataset.plat; });
+        box.dispatchEvent(new Event('input'));
+        if (window.gtag) gtag('event', 'cta_click', { cta: 'app_plat_' + (b.dataset.plat || 'all') });
+      });
       box.addEventListener('input', function () {
         var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
         rows.forEach(function (r) {
-          var t = r.textContent.toLowerCase();
-          r.hidden = !words.every(function (w) { return t.indexOf(w) >= 0; });
+          var t = r.textContent.toLowerCase(), p = r.parentNode.dataset.plat;
+          r.hidden = !words.every(function (w) { return t.indexOf(w) >= 0; }) ||
+            (!!p && r.dataset.plat != null && (' ' + r.dataset.plat + ' ').indexOf(' ' + p + ' ') < 0);  // tool rows have no data-plat: chips leave them
           if (!r.hidden) shown++;
         });
         none.hidden = shown > 0;
