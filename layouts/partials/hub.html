@@ -8,6 +8,13 @@
       <h2>{{ T "apps" }}</h2>
       {{ partial "filter.html" (dict "for" ".hub .app-list") }}
     </div>
+    {{/* Platform chips: narrow the list to one store. Same list as the filter box, so both narrow together (baseof). */}}
+    <div class="chips" data-chips=".hub .app-list" role="group" aria-label="{{ T "platform" }}">
+      <button type="button" data-plat="" aria-pressed="true">{{ T "filter_all" }}</button>
+      <button type="button" data-plat="ios" aria-pressed="false">iOS</button>
+      <button type="button" data-plat="android" aria-pressed="false">Android</button>
+      <button type="button" data-plat="mac" aria-pressed="false">Mac</button>
+    </div>
     {{ partial "applist.html" . }}
   </section>
   <div>

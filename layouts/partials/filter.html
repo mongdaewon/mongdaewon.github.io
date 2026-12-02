@@ -1,4 +1,4 @@
 {{- /* Filter box for a list that is already on the page (app rows, post rows). Context: dict "for" <CSS selector of the list(s) - every match is filtered>.
-       ponytail: matches the row text only (title, one-liner, platform), not post bodies. Move to Pagefind when posts pass ~100. */ -}}
+       ponytail: matches the row text only (title, one-liner), not post bodies. Platform narrowing is the chips (hub.html). Move to Pagefind when posts pass ~100. */ -}}
 {{- /* Sits in the title row (.sec-row) beside the h1/h2, so it adds no layer of its own on a wide screen. */ -}}
 <input class="filter" type="search" data-filter="{{ .for }}" data-none="{{ T "filter_none" }}" placeholder="{{ T "filter_placeholder" }}" aria-label="{{ T "filter_label" }}" autocomplete="off">
