@@ -11,6 +11,7 @@
 // ?r=<~/repository 기준 경로>&id=<Paseo projectId>  예) ?r=mobile/ios/ios-joincut&id=prj_4e0c08ce4a73506b
 //   → 그 프로젝트의 Paseo 새 세션 화면. 링크는 ~/.agents/scripts/paseo-link.sh 로 만든다(id 를 찾고 없으면 등록한다).
 //   Paseo 는 projectId 가 없으면 dir 을 무시하고 마지막에 쓴 프로젝트를 연다(app hostProjectFromRoute, 2026-12-02) - id 는 꼭 실어야 한다.
+// ?w=<workspaceId>  예) ?w=wks_3daa82ac414647d6 → 이미 열린 그 세션(paseo-link.sh 가 열린 세션이 있으면 이 꼴을 준다)
 // ?p=<이름>  옛 형식, 아래 목록
 // 넘기는 곳은 이 맥 서버의 「새 세션 화면」 하나뿐이다(열기만 하고 실행은 사람이 누른다). 페어링 링크는 절대 넣지 않는다.
 var SERVER = "srv_697p6wAnbc-t", ROOT = "/Users/daewonbrothers/repository/";
@@ -29,7 +30,8 @@ function link(rel, id) {
 }
 var q = new URLSearchParams(location.search), p = q.get("p");
 var e = q.get("r") ? [q.get("r"), q.get("id")] : (p && Object.prototype.hasOwnProperty.call(P, p) ? P[p] : null);
-var u = e ? link(e[0], e[1]) : null;
+var w = q.get("w");
+var u = w ? (/^wks_[0-9a-f]{16}$/.test(w) ? "paseo://h/" + SERVER + "/workspace/" + w : null) : (e ? link(e[0], e[1]) : null);
 if (u) { var a = document.getElementById("go"); a.href = u; a.hidden = false; location.href = u; }
 </script>
 </body></html>
