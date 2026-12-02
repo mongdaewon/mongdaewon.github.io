@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Paseo</title>
+<style>body{font:16px -apple-system,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0}a{padding:14px 24px;border-radius:8px;background:#111;color:#fff;text-decoration:none}</style>
+</head><body>
+<a id="go" hidden>Paseo에서 열기</a>
+<script>
+// 원본. R2 에 올리는 이름은 pgo-1fc5d8bc54ef.html(scripts/daily-post.sh 의 PASEO_BTN). 고치면 sandbox 밖 /tmp 에서:
+// npx wrangler r2 object put mongdaewon-cdn/pgo-1fc5d8bc54ef.html --file paseo-go.html --content-type "text/html; charset=utf-8" --cache-control "public, max-age=300" --remote
+// 이름만 받고 링크는 이 목록에서만 고른다(임의 주소로 못 보냄). 페어링 링크는 절대 넣지 않는다.
+var L = {
+  mongdaewon: "paseo://new?serverId=srv_697p6wAnbc-t&dir=%2FUsers%2Fdaewonbrothers%2Frepository%2Fweb%2Fgithub-pages%2Fmongdaewon&name=mongdaewon"
+};
+var p = new URLSearchParams(location.search).get("p");
+var u = Object.prototype.hasOwnProperty.call(L, p) ? L[p] : null;
+if (u) { var a = document.getElementById("go"); a.href = u; a.hidden = false; location.href = u; }
+</script>
+</body></html>
