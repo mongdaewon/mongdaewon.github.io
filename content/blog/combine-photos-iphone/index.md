@@ -57,9 +57,9 @@ We make [JoinPhoto](/apps/joinphoto/) for this.
 
 To change the order, touch and hold a photo and drop it on another one to swap them, or tap **Shuffle**. **Ratio** sets a square, 4:5 or 9:16 frame for posting, and the **Text** tab adds a caption under each photo or a title on top.
 
-## Does combining photos lower the quality?
+## Does JoinPhoto keep the original resolution?
 
-Not in JoinPhoto. In 1 column, Side and grid layouts no photo is shrunk: smaller ones are enlarged to match the biggest. A very large result is scaled down to fit the size limit, and the app tells you when that happens. In 2 and 3 columns each photo gets half or a third of the width, so those are made smaller.
+Yes, in 1 column, Side and grid layouts. No photo is shrunk there: smaller ones are enlarged to match the biggest. A very large result is scaled down to fit the size limit, and the app tells you when that happens. In 2 and 3 columns each photo gets half or a third of the width, so those are made smaller.
 
 ## Is it free?
 
