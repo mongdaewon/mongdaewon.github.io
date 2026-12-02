@@ -21,7 +21,7 @@ fi
 echo "$today" >> "$S/tries"
 
 # 「Paseo 에서 열기」 버튼. 텔레그램은 paseo:// 를 버튼에 못 넣어서(Unsupported URL protocol) https 중계 페이지를 거친다.
-# 페이지는 p 이름을 자기 안 목록의 링크로만 바꾼다(원본 tools/automation, 2026-12-02 폰에서 새 세션 열림 확인).
+# 페이지는 ?r=(~/repository 기준 경로)·?p=(옛 이름)를 그 폴더의 새 세션 화면 링크로만 바꾼다(원본 tools/automation, 2026-12-02 폰에서 새 세션 열림 확인).
 PASEO_BTN='{"inline_keyboard":[[{"text":"Paseo에서 mongdaewon 열기","url":"https://cdn.mongdaewon.com/pgo-1fc5d8bc54ef.html?p=mongdaewon"}]]}'
 tg() {  # 텔레그램 한 통(키체인 retro-telegram, 개인 자동화와 같은 봇). $2 = reply_markup(선택)
   curl -s -o /dev/null "https://api.telegram.org/bot$(security find-generic-password -s retro-telegram -a token -w)/sendMessage" \
