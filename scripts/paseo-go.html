@@ -12,7 +12,11 @@
 // ?p=<이름>                   예) ?p=mongdaewon (옛 형식, 아래 목록)
 // 넘기는 곳은 이 맥 서버의 「새 세션 화면」 하나뿐이다(열기만 하고 실행은 사람이 누른다). 페어링 링크는 절대 넣지 않는다.
 var SERVER = "srv_697p6wAnbc-t", ROOT = "/Users/daewonbrothers/repository/";
-var P = { mongdaewon: "web/github-pages/mongdaewon" };
+var P = {  // 옛 ?p= 이름. 새로 쓰는 곳은 ?r= 를 쓴다
+  mongdaewon: "web/github-pages/mongdaewon",
+  soulmatt: "marketing/blog.naver.com.soulmatt",              // soulmatt scripts/daily-drafts.sh
+  "naver-mongdaewon": "marketing/blog.naver.com.mongdaewon"   // 그 레포 scripts/daily-draft.sh
+};
 function link(rel) {
   // 영문·숫자·. _ - 로 된 폴더 이름을 / 로 이은 것만. 빈 칸·. ·.. 폴더는 막는다(~/repository 밖으로 못 나가게).
   if (!/^[A-Za-z0-9._-]+(\/[A-Za-z0-9._-]+)*$/.test(rel)) return null;
