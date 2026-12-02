@@ -8,25 +8,28 @@
 // 원본. R2 에 올리는 이름은 pgo-1fc5d8bc54ef.html. 고치면 sandbox 밖 /tmp 에서:
 // npx wrangler r2 object put mongdaewon-cdn/pgo-1fc5d8bc54ef.html --file paseo-go.html --content-type "text/html; charset=utf-8" --cache-control "public, max-age=300" --remote
 //
-// ?r=<~/repository 기준 경로>  예) ?r=web/github-pages/mongdaewon  → 그 폴더의 Paseo 새 세션 화면
-// ?p=<이름>                   예) ?p=mongdaewon (옛 형식, 아래 목록)
+// ?r=<~/repository 기준 경로>&id=<Paseo projectId>  예) ?r=mobile/ios/ios-joincut&id=prj_4e0c08ce4a73506b
+//   → 그 프로젝트의 Paseo 새 세션 화면. 링크는 ~/.agents/scripts/paseo-link.sh 로 만든다(id 를 찾고 없으면 등록한다).
+//   Paseo 는 projectId 가 없으면 dir 을 무시하고 마지막에 쓴 프로젝트를 연다(app hostProjectFromRoute, 2026-12-02) - id 는 꼭 실어야 한다.
+// ?p=<이름>  옛 형식, 아래 목록
 // 넘기는 곳은 이 맥 서버의 「새 세션 화면」 하나뿐이다(열기만 하고 실행은 사람이 누른다). 페어링 링크는 절대 넣지 않는다.
 var SERVER = "srv_697p6wAnbc-t", ROOT = "/Users/daewonbrothers/repository/";
-var P = {  // 옛 ?p= 이름. 새로 쓰는 곳은 ?r= 를 쓴다
-  mongdaewon: "web/github-pages/mongdaewon",
-  soulmatt: "marketing/blog.naver.com.soulmatt",              // soulmatt scripts/daily-drafts.sh
-  "naver-mongdaewon": "marketing/blog.naver.com.mongdaewon"   // 그 레포 scripts/daily-draft.sh
+var P = {  // 옛 ?p= 이름: [경로, projectId]
+  mongdaewon: ["web/github-pages/mongdaewon", "prj_91feddfd113ee10a"],
+  soulmatt: ["marketing/blog.naver.com.soulmatt", "prj_7c4d987e6541f6cf"],              // soulmatt scripts/daily-drafts.sh
+  "naver-mongdaewon": ["marketing/blog.naver.com.mongdaewon", "prj_8d20ba482bb8c2d5"]   // 그 레포 scripts/daily-draft.sh
 };
-function link(rel) {
+function link(rel, id) {
   // 영문·숫자·. _ - 로 된 폴더 이름을 / 로 이은 것만. 빈 칸·. ·.. 폴더는 막는다(~/repository 밖으로 못 나가게).
   if (!/^[A-Za-z0-9._-]+(\/[A-Za-z0-9._-]+)*$/.test(rel)) return null;
   if (rel.split("/").some(function (s) { return s === "." || s === ".."; })) return null;
-  var name = rel.split("/").pop();
-  return "paseo://new?serverId=" + SERVER + "&dir=" + encodeURIComponent(ROOT + rel) + "&name=" + encodeURIComponent(name);
+  if (!/^prj_[0-9a-f]{16}$/.test(id || "")) return null;
+  return "paseo://new?serverId=" + SERVER + "&dir=" + encodeURIComponent(ROOT + rel) +
+    "&name=" + encodeURIComponent(rel.split("/").pop()) + "&projectId=" + id;
 }
-var q = new URLSearchParams(location.search), p = q.get("p"), r = q.get("r");
-var rel = r || (p && Object.prototype.hasOwnProperty.call(P, p) ? P[p] : null);
-var u = rel ? link(rel) : null;
+var q = new URLSearchParams(location.search), p = q.get("p");
+var e = q.get("r") ? [q.get("r"), q.get("id")] : (p && Object.prototype.hasOwnProperty.call(P, p) ? P[p] : null);
+var u = e ? link(e[0], e[1]) : null;
 if (u) { var a = document.getElementById("go"); a.href = u; a.hidden = false; location.href = u; }
 </script>
 </body></html>
