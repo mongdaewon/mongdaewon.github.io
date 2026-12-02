@@ -20,9 +20,13 @@ if [[ "${1:-}" != --force ]]; then
 fi
 echo "$today" >> "$S/tries"
 
-tg() {  # 텔레그램 한 통(키체인 retro-telegram, 개인 자동화와 같은 봇)
+# 「Paseo 에서 열기」 버튼. 텔레그램은 paseo:// 를 버튼에 못 넣어서(Unsupported URL protocol) https 중계 페이지를 거친다.
+# 페이지는 p 이름을 자기 안 목록의 링크로만 바꾼다(원본 tools/automation, 2026-12-02 폰에서 새 세션 열림 확인).
+PASEO_BTN='{"inline_keyboard":[[{"text":"Paseo에서 mongdaewon 열기","url":"https://cdn.mongdaewon.com/pgo-1fc5d8bc54ef.html?p=mongdaewon"}]]}'
+tg() {  # 텔레그램 한 통(키체인 retro-telegram, 개인 자동화와 같은 봇). $2 = reply_markup(선택)
   curl -s -o /dev/null "https://api.telegram.org/bot$(security find-generic-password -s retro-telegram -a token -w)/sendMessage" \
-    --data-urlencode "chat_id=$(security find-generic-password -s retro-telegram -a chat -w)" --data-urlencode "text=$1"
+    --data-urlencode "chat_id=$(security find-generic-password -s retro-telegram -a chat -w)" --data-urlencode "text=$1" \
+    ${2:+--data-urlencode "reply_markup=$2"}
 }
 
 git -C "$R" fetch -q origin main
@@ -54,7 +58,7 @@ if (( rc == 0 )) && [[ -n "$(git -C "$W" log origin/main..HEAD --oneline)" ]]; t
   tg "📝 블로그 초안 (post/$today)
 $out
 
-배포: Claude 세션에서 「오늘 글 배포」"
+배포: Claude 세션에서 「오늘 글 배포」" "$PASEO_BTN"
 else
   tg "블로그 초안 실패 (exit $rc, 시도 $(rg -c "^$today$" "$S/tries")/2). 로그: $log
 $(tail -c 600 <<<"$out")"
