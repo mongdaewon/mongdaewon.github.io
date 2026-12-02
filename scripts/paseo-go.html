@@ -5,14 +5,24 @@
 </head><body>
 <a id="go" hidden>Paseo에서 열기</a>
 <script>
-// 원본. R2 에 올리는 이름은 pgo-1fc5d8bc54ef.html(scripts/daily-post.sh 의 PASEO_BTN). 고치면 sandbox 밖 /tmp 에서:
+// 원본. R2 에 올리는 이름은 pgo-1fc5d8bc54ef.html. 고치면 sandbox 밖 /tmp 에서:
 // npx wrangler r2 object put mongdaewon-cdn/pgo-1fc5d8bc54ef.html --file paseo-go.html --content-type "text/html; charset=utf-8" --cache-control "public, max-age=300" --remote
-// 이름만 받고 링크는 이 목록에서만 고른다(임의 주소로 못 보냄). 페어링 링크는 절대 넣지 않는다.
-var L = {
-  mongdaewon: "paseo://new?serverId=srv_697p6wAnbc-t&dir=%2FUsers%2Fdaewonbrothers%2Frepository%2Fweb%2Fgithub-pages%2Fmongdaewon&name=mongdaewon"
-};
-var p = new URLSearchParams(location.search).get("p");
-var u = Object.prototype.hasOwnProperty.call(L, p) ? L[p] : null;
+//
+// ?r=<~/repository 기준 경로>  예) ?r=web/github-pages/mongdaewon  → 그 폴더의 Paseo 새 세션 화면
+// ?p=<이름>                   예) ?p=mongdaewon (옛 형식, 아래 목록)
+// 넘기는 곳은 이 맥 서버의 「새 세션 화면」 하나뿐이다(열기만 하고 실행은 사람이 누른다). 페어링 링크는 절대 넣지 않는다.
+var SERVER = "srv_697p6wAnbc-t", ROOT = "/Users/daewonbrothers/repository/";
+var P = { mongdaewon: "web/github-pages/mongdaewon" };
+function link(rel) {
+  // 영문·숫자·. _ - 로 된 폴더 이름을 / 로 이은 것만. 빈 칸·. ·.. 폴더는 막는다(~/repository 밖으로 못 나가게).
+  if (!/^[A-Za-z0-9._-]+(\/[A-Za-z0-9._-]+)*$/.test(rel)) return null;
+  if (rel.split("/").some(function (s) { return s === "." || s === ".."; })) return null;
+  var name = rel.split("/").pop();
+  return "paseo://new?serverId=" + SERVER + "&dir=" + encodeURIComponent(ROOT + rel) + "&name=" + encodeURIComponent(name);
+}
+var q = new URLSearchParams(location.search), p = q.get("p"), r = q.get("r");
+var rel = r || (p && Object.prototype.hasOwnProperty.call(P, p) ? P[p] : null);
+var u = rel ? link(rel) : null;
 if (u) { var a = document.getElementById("go"); a.href = u; a.hidden = false; location.href = u; }
 </script>
 </body></html>
