@@ -3,6 +3,8 @@
 ## Paseo 중계 페이지
 - [ ] paseo-go.html 목록에 soulmatt 추가
   - 12/2 soulmatt 세션 요청: `soulmatt: "paseo://new?serverId=srv_697p6wAnbc-t&dir=%2FUsers%2Fdaewonbrothers%2Frepository%2Fmarketing%2Fblog.naver.com.soulmatt&name=soulmatt"` 한 줄 넣고 다시 올리기. soulmatt `scripts/daily-drafts.sh` 의 텔레그램 버튼이 `?p=soulmatt` 로 부른다
+- [ ] paseo-go.html 목록에 naver-mongdaewon 추가
+  - 12/2 네이버 몽대원 블로그 세션 요청: `"naver-mongdaewon": "paseo://new?serverId=srv_697p6wAnbc-t&dir=%2FUsers%2Fdaewonbrothers%2Frepository%2Fmarketing%2Fblog.naver.com.mongdaewon&name=naver-mongdaewon"` 한 줄 넣고 다시 올리기. 그 레포 `scripts/daily-draft.sh` 의 텔레그램 버튼이 `?p=naver-mongdaewon` 으로 부른다
 
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
