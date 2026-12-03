@@ -7,6 +7,8 @@ app: joinpdf
 
 To make a PDF from photos on iPhone, select them in Photos, tap **Share**, then **Print**, and share the preview as a PDF. It is free and built in. Here are the steps, and what to use when the pages need the same size or a different order.
 
+Want the photos joined into one picture instead of pages? See [how to combine photos on iPhone into one picture](/blog/combine-photos-iphone/).
+
 ## How to make a PDF from photos without an app
 
 There is no button called "Save as PDF" in Photos. The way in is the Print menu.
