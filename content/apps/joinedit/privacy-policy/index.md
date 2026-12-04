@@ -70,7 +70,7 @@ JoinEdit does not display any advertisements. We do not use any advertising SDKs
 
 JoinEdit offers JoinEdit Plus. Free saves videos up to 1 minute long and keeps 1 project; Plus removes both limits.
 
-Plus is a 1-week or 1-year auto-renewing subscription or a one-time lifetime purchase. You can cancel a subscription at any time in your Google Play or App Store account settings.
+Plus is a 1-year auto-renewing subscription or a one-time lifetime purchase. You can cancel a subscription at any time in your Google Play or App Store account settings.
 
 Purchases are handled entirely by Google (Google Play) or Apple (App Store). We never see or store your payment details. The app only receives, and keeps on your device, whether your purchase or subscription is active.
 
