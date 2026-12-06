@@ -55,3 +55,7 @@ No. Plus stays on until the end of the period you already paid for. After that, 
 ### Do I need to cancel a lifetime purchase?
 
 No. A lifetime purchase is a one-time payment, so you are never charged again and there is nothing to cancel. To get a refund, ask Apple or Google the same way as above.
+
+### Can I move Plus from Android to iPhone, or the other way?
+
+No. Purchases are kept separately by the App Store and Google Play, so they do not carry over between platforms. With the same Apple account you can restore Plus on any iPhone or iPad, and with the same Google account on any Android phone, using **Restore purchase**.
