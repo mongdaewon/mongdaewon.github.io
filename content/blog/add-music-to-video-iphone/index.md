@@ -28,7 +28,7 @@ We make [JoinEdit](/apps/joinedit/) for this. Open your video in it, then:
 
 If the song is longer than the video, it stops at the end of the video and fades out over the last 2 seconds. If it is shorter, it starts again from the top until the video ends. The video's own sound stays and plays under the music.
 
-To shorten the song or start it later, drag the yellow handles at either end of the music bar. **Cut front** and **Cut back** cut it at the playhead.
+To shorten the song or start it later, drag the yellow handles at either end of the music bar. **Cut front** and **Cut back** cut it at the playhead. Titles and captions go on the same way: see [how to add text to a video on iPhone](/blog/add-text-to-video-iphone/).
 
 ## How to add your own song or audio file
 
