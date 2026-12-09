@@ -9,8 +9,8 @@
 #   scripts/daily-post.sh --prompt [--force]   --force 는 오늘 이미 했어도 다시
 set -uo pipefail
 export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/local/bin:$PATH"
-R=/Users/daewonbrothers/repository/web/github-pages/mongdaewon
-W=/Users/daewonbrothers/repository/web/github-pages/mongdaewon-daily   # 초안용 worktree(메인 체크아웃을 안 건드린다)
+R=$HOME/repository/web/github-pages/mongdaewon
+W=$HOME/repository/web/github-pages/mongdaewon-daily   # 초안용 worktree(메인 체크아웃을 안 건드린다)
 S=$HOME/.cache/mongdaewon-daily-post; mkdir -p "$S"
 today=$(TZ=Asia/Seoul date +%F)
 report=$S/$today-report.txt
