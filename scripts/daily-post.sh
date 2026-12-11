@@ -65,6 +65,7 @@ drafts=$(git -C "$R" for-each-ref --no-merged origin/main --format='%(refname:sh
 cat <<EOF
 오늘($today) mongdaewon.com 블로그 새 글 한 편의 초안을 worktree $W (브랜치 post/$today, origin/main 기준)에 만든다.
 사람은 지금 없다. 묻지 말고 끝까지 하고, 막히면 거기까지 커밋한 뒤 무엇이 막혔는지 보고한다. git push·머지·main 체크아웃은 하지 않는다(push 가 곧 배포다).
+서브에이전트(작성·검수)는 백그라운드로 띄우지 말고 결과를 받을 때까지 같은 턴에서 기다린다(Claude 는 run_in_background: false). 이 세션은 턴이 끝나면 닫힌 것으로 처리돼, "끝나면 이어서 하겠다"며 턴을 끝내면 거기서 멈춘다(2026-12-11 몽대원·솔맷 초안이 이렇게 멈췄다).
 
 1. 주제: TODO.md 「블로그 새 글」 절에서 @M/D 가 오늘 이하인 항목 중 가장 이른 것 하나.
    이미 초안 브랜치가 있는 주제는 건너뛴다:
