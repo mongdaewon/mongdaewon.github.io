@@ -35,6 +35,8 @@ We make [Ivy To Do](/apps/ivy-todo/), a daily to-do list for iPhone. Its widget 
 <figure><img src="ivy-widget-step5-done.jpg" alt="The new Ivy To Do widget on the Home Screen in edit mode, with the check mark button at the top right marked 5, Done" width="600" height="623" loading="lazy"><figcaption>5. Tap Done</figcaption></figure>
 </div>
 
+The same steps put other things on your Home Screen too, like [a QR code you show at the gym or checkout](/blog/save-qr-code-iphone/).
+
 ## Which size should I pick?
 
 | Size | What it shows |
