@@ -33,7 +33,7 @@ We make [JoinEdit](/apps/joinedit/) for this. Open your video in it, move the ti
 
 To move the text, drag the yellow handle under it, or pinch it with two fingers to resize and rotate. The slider on the left changes the text size while you type.
 
-To add more text later in the video, move the timeline to that moment and tap **Text** again. Each piece gets its own bar, so one line can say "Day 1" and the next "Sunset" a few seconds later. To play a song under the text, see [how to add music to a video on iPhone](/blog/add-music-to-video-iphone/).
+To add more text later in the video, move the timeline to that moment and tap **Text** again. Each piece gets its own bar, so one line can say "Day 1" and the next "Sunset" a few seconds later. To play a song under the text, see [how to add music to a video on iPhone](/blog/add-music-to-video-iphone/). To cover a face or a name instead, see [how to blur a video on iPhone](/blog/blur-video-iphone/).
 
 ## How to add text to a video in iMovie
 
