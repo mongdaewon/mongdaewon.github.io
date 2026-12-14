@@ -1,10 +1,10 @@
 ---
-title: "How to Merge Audio Files Into One: Back to Back or Layered?"
-description: "To merge audio files into one, first pick the job: one recording after another, or one sound layered over another, like a voice over music. How to do both on iPhone, iPad or Android, MP3 files included, without uploading anything."
+title: "How to Combine Audio Files on iPhone: Back to Back or Layered"
+description: "How to combine audio files on iPhone into one: put songs or recordings one after another, or layer a voice over music so both play at the same time. Works on iPad and Android too, MP3 included, without uploading anything."
 date: 2026-10-20
 ---
 
-To merge audio files into one on your phone, first decide which kind of merge you need. There are two, and they are not the same job.
+To combine audio files on iPhone, first decide which kind of merge you need: one after another, or layered so both play at the same time. They are not the same job.
 
 <div class="lanes">
 <div class="lane-box">
