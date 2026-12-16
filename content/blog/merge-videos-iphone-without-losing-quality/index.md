@@ -62,11 +62,7 @@ Clips shot on the same iPhone with the same camera setting almost always match. 
 
 Formats that match are joined losslessly, and saving takes seconds. Joining two videos and saving them is free, with no ads and no watermark. JoinCut Plus joins three or more videos at once.
 
-If one clip does not match the rest, JoinCut points out which video is forcing the re-encode. You can drop that one with a tap and keep the rest lossless, or let it re-encode if you need that clip in the video.
-
-<div class="shots one">
-<figure><img src="joincut-mismatch.jpg" alt="JoinCut list where the third clip is 1280x720 and marked with a warning, with a note offering to remove video 3 so the other two join at original quality" width="460" height="1000" loading="lazy"><figcaption>One clip that does not match: JoinCut names it and offers to drop it</figcaption></figure>
-</div>
+If one clip does not match the rest, JoinCut marks it with a warning sign and usually converts only that clip to match the largest video. The others keep their original quality. If you don't need that clip, remove it from the list and the whole join stays lossless.
 
 ## How to merge dashcam videos into one
 
@@ -90,6 +86,6 @@ The same applies when you do not want the whole clip. Split a video into section
 <figure><img src="joincut-parts.jpg" alt="JoinCut trimmer with one video split into three parts, zoom options 1x to 8x above the strip and a card for each part below" width="460" height="1000" loading="lazy"><figcaption>One video split into three parts, joined back without re-encoding</figcaption></figure>
 </div>
 
-If you only need the sound, you can [extract the audio from a video](/blog/extract-audio-from-video-iphone/) instead. To share the joined clip as an animation, you can also [turn a video into a GIF](/blog/video-to-gif-iphone/).
+If you only need the sound, you can [extract the audio from a video](/blog/extract-audio-from-video-iphone/) instead. To share the joined clip as an animation, you can also [turn a video into a GIF](/blog/video-to-gif-iphone/). On an Android phone, see [how to combine videos on Android](/blog/combine-videos-android/).
 
 That is the whole idea: leave the original frames alone, and only stitch.
