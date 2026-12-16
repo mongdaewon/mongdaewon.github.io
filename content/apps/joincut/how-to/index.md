@@ -22,9 +22,9 @@ The touch trimmer zooms from 1x to 8x with a minimap, so you can land the cut ex
 
 ## Join several whole videos
 
-Pick several videos instead of one and they are joined back to back, in the order you picked them. Formats that match are joined losslessly; when they differ, JoinCut re-encodes.
+Pick several videos instead of one and they are joined back to back, in the order you picked them. Formats that match are joined losslessly. When one differs, JoinCut usually converts only that video to match the largest one, and the rest keep their original quality.
 
-JoinCut also points out which video is the one forcing a re-encode, so you can drop it with a tap.
+A warning sign marks the videos that will be converted, and the line above the buttons says how many there are, so you can remove one before you save.
 
 ## Bring videos in and save them out
 

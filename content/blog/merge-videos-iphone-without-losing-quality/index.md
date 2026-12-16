@@ -62,11 +62,7 @@ Clips shot on the same iPhone with the same camera setting almost always match. 
 
 Formats that match are joined losslessly, and saving takes seconds. Joining two videos and saving them is free, with no ads and no watermark. JoinCut Plus joins three or more videos at once.
 
-If one clip does not match the rest, JoinCut points out which video is forcing the re-encode. You can drop that one with a tap and keep the rest lossless, or let it re-encode if you need that clip in the video.
-
-<div class="shots one">
-<figure><img src="joincut-mismatch.jpg" alt="JoinCut list where the third clip is 1280x720 and marked with a warning, with a note offering to remove video 3 so the other two join at original quality" width="460" height="1000" loading="lazy"><figcaption>One clip that does not match: JoinCut names it and offers to drop it</figcaption></figure>
-</div>
+If one clip does not match the rest, JoinCut marks it with a warning sign and usually converts only that clip to match the largest video. The others keep their original quality. If you don't need that clip, remove it from the list and the whole join stays lossless.
 
 ## How to merge dashcam videos into one
 
