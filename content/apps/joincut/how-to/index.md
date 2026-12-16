@@ -18,7 +18,7 @@ Drag sections to reorder them, and add or remove them at any time. To move a who
 
 ## Fine-tune each cut
 
-The touch trimmer zooms from 1x to 8x with a minimap, so you can land the cut exactly where you want. Undo and redo any edit, up to 30 steps back.
+The touch trimmer zooms in and comes with a minimap, so you can land the cut exactly where you want. Undo and redo any edit, up to 30 steps back.
 
 ## Join several whole videos
 
