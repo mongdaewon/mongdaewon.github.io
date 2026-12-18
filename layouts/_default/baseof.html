@@ -124,7 +124,32 @@
     <p>© {{ now.Year }} Mongdaewon</p>
   </footer>
 
+  <dialog class="zoom"><div class="zoom-track"></div><button class="zoom-x" aria-label="{{ T "zoom_close" }}">×</button><button class="zoom-prev" aria-label="{{ T "zoom_prev" }}">‹</button><button class="zoom-next" aria-label="{{ T "zoom_next" }}">›</button></dialog>
+
   <script>
+    /* 캡처 크게 보기: .shots 그림을 누르면 이 페이지의 그림 전부를 한 장씩 좌우로 넘겨 본다.
+       넘기기는 스크롤 스냅이라 폰은 손가락으로, 데스크톱은 ‹ › 와 방향키로. 바깥(그림 밖)을 누르거나 Esc 면 닫힌다. cta=shot_zoom 은 페이지당 한 번. */
+    (function () {
+      var imgs = [].slice.call(document.querySelectorAll('.shots img')), dlg = document.querySelector('dialog.zoom');
+      if (!imgs.length) return;
+      var track = dlg.querySelector('.zoom-track'), sent = false;
+      imgs.forEach(function (im, i) {
+        var f = document.createElement('figure'), big = new Image(), cap = im.closest('figure') && im.closest('figure').querySelector('figcaption');
+        big.src = im.src; big.alt = im.alt; big.loading = 'lazy'; f.appendChild(big);
+        if (cap) { var c = document.createElement('figcaption'); c.textContent = cap.textContent; f.appendChild(c); }
+        track.appendChild(f);
+        im.addEventListener('click', function () {
+          dlg.showModal(); track.scrollLeft = i * track.clientWidth;
+          if (!sent && window.gtag) { sent = true; gtag('event', 'cta_click', { cta: 'shot_zoom' }); }
+        });
+      });
+      function go(d) { track.scrollBy({ left: d * track.clientWidth, behavior: 'smooth' }); }
+      dlg.querySelector('.zoom-x').addEventListener('click', function () { dlg.close(); });
+      dlg.querySelector('.zoom-prev').addEventListener('click', function () { go(-1); });
+      dlg.querySelector('.zoom-next').addEventListener('click', function () { go(1); });
+      dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') go(-1); if (e.key === 'ArrowRight') go(1); });
+      track.addEventListener('click', function (e) { if (e.target.tagName !== 'IMG') dlg.close(); });
+    })();
     (function () {
       var root = document.documentElement, btn = document.querySelector('.theme-toggle');
       function sysDark() { return window.matchMedia('(prefers-color-scheme: dark)').matches; }

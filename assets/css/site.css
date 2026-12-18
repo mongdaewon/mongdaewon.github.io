@@ -383,6 +383,22 @@ body > main > :is(.post-head, .prose), .prose ~ :is(.appcard, .related) { max-wi
 .shots img { border: 1px solid var(--rule); border-radius: 12px; }
 .shots figcaption { margin-top: .5rem; font-size: var(--fs-sm); color: var(--muted); text-align: center; }
 .shots.one figure { flex: 0 0 calc(50% - .5rem); }
+.shots img { cursor: zoom-in; }
+/* 크게 보기(baseof 의 dialog.zoom). 바탕은 테마와 상관없이 검정 - 사진 보기 관례라 토큰 예외다. */
+.zoom { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #000; color: #fff; }
+.zoom::backdrop { background: #000; }
+html:has(.zoom[open]) { overflow: hidden; }
+.zoom-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior: contain; }
+.zoom-track::-webkit-scrollbar { display: none; }
+.zoom-track figure { flex: 0 0 100%; box-sizing: border-box; margin: 0; padding: 64px 16px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; scroll-snap-align: center; scroll-snap-stop: always; }
+.zoom-track img { max-width: 100%; max-height: calc(100% - 48px); object-fit: contain; border-radius: var(--r); }
+.zoom-track figcaption { font-size: var(--fs-base); text-align: center; }
+.zoom button { position: fixed; width: 44px; height: 44px; border: 0; border-radius: var(--r); background: rgba(255,255,255,.16); color: #fff; font-size: var(--fs-2xl); line-height: 1; cursor: pointer; }
+.zoom-x { top: 12px; right: 12px; }
+.zoom-prev, .zoom-next { top: 50%; translate: 0 -50%; }
+.zoom-prev { left: 12px; }
+.zoom-next { right: 12px; }
+@media (hover: none) { .zoom-prev, .zoom-next { display: none; } }
 
 /* Blog tables: a tinted header row so a comparison reads at a glance. */
 .prose table { font-size: var(--fs-base); margin: 1.5rem 0; }
