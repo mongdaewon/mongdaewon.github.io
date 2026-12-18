@@ -17,9 +17,9 @@
 
 ## JoinCut 사용법을 캡처 설명서로 (2026-12-18 사용자, 시범)
 레시피 절마다 단계별 앱 화면 + 빨간 박스·번호(일본 설명서 느낌), en·ko·ja. 한 달 뒤 월간 리뷰에서 recipe_step·store 클릭을 보고 다른 앱으로 넓힐지 정한다.
-- [ ] 촬영 스크립트 `scripts/howto-shots/joincut.sh` (ios-joincut 데모 장면 + AXe, 언어별 라벨로 좌표)
-- [ ] 장면별 표시 정의·annotate 로 그리기 (ja 는 히라기노 글꼴)
-- [ ] 9개 절 본문에 figure 넣기 (en·ko·ja, 단계 번호 = 그림 번호)
+- [x] 촬영 스크립트 `scripts/howto-shots/joincut.sh` (ios-joincut 데모 장면 + AXe, 언어별 라벨로 좌표)
+- [x] 장면별 표시 정의·annotate 로 그리기 (ja 는 히라기노 글꼴)
+- [x] 9개 절 본문에 figure 넣기 (en·ko·ja, 단계 번호 = 그림 번호)
 - [ ] 빌드·화면(폰 폭·다크) 확인, 리뷰, 배포 확인
 
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)

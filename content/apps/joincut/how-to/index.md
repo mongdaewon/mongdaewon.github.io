@@ -40,61 +40,114 @@ recipes:
 
 ## Cut out the middle of a video {#cut-middle}
 
-1. Tap **Choose from Photos** and pick the video, then tap **Trim** (the scissors) next to it.
-2. Drag the yellow handles around the first part you want to keep.
-3. Tap **Add segment**, set the handles around the part after the bit you want to drop, and tap the check mark.
-4. Tap **Merge into one**. The two parts are joined and the middle is gone.
+1. Tap **Choose from Photos** and pick the video.
+2. Tap **Trim** (the scissors) next to it.
+3. Drag the yellow handles around the first part you want to keep.
+4. Tap **Add segment** and set the handles around the part after the bit you want to drop.
+5. Tap the check mark.
+6. Tap **Merge into one**. The two parts are joined and the middle is gone.
+
+<div class="shots">
+<figure><img src="jc-choose-photos.jpg" alt="JoinCut start screen with Choose from Photos marked 1 in red" width="600" height="623" loading="lazy"><figcaption>1. Choose from Photos</figcaption></figure>
+<figure><img src="jc-trim.jpg" alt="Video list with the Trim scissors button marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Trim (the scissors)</figcaption></figure>
+</div>
+
+<div class="shots">
+<figure><img src="jc-handles.jpg" alt="Trim screen with the yellow handles of the first part marked 3 in red" width="600" height="623" loading="lazy"><figcaption>3. Drag the yellow handles</figcaption></figure>
+<figure><img src="jc-add-segment.jpg" alt="Trim screen with Add segment marked 4 and the second part boxed in red" width="600" height="623" loading="lazy"><figcaption>4. Add segment, set part 2</figcaption></figure>
+</div>
+
+<div class="shots">
+<figure><img src="jc-done.jpg" alt="Trim screen with the check mark button at the top right marked 5 in red" width="600" height="623" loading="lazy"><figcaption>5. Tap the check mark</figcaption></figure>
+<figure><img src="jc-merge-cut.jpg" alt="Video list with Merge into one marked 6 in red" width="600" height="623" loading="lazy"><figcaption>6. Merge into one</figcaption></figure>
+</div>
 
 For a cut at the start or end only, the Photos app is enough. See [how to trim a video on iPhone](/blog/trim-video-iphone/).
 
 ## Keep only the parts you want {#keep-parts}
 
-Do the same as above, but tap **Add segment** once for every part you want to keep. The parts you chose are joined, in the order you set, into one clean video.
+1. Tap **Choose from Photos**, pick the video, and tap **Trim** (the scissors) next to it.
+2. Set the first part with the yellow handles, then tap **Add segment** once for every other part you want to keep.
+3. Tap the check mark, then **Merge into one**. The parts you chose are joined, in order, into one video.
+
+<div class="shots one">
+<figure><img src="jc-parts-3.jpg" alt="Trim screen with the three part cards boxed and marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. One part for each piece you keep</figcaption></figure>
+</div>
 
 - Drag a part's card to change the order. Add or remove parts at any time.
 - To move a whole part without changing its length, press and hold it on the minimap and drag.
 - Zoom the strip in when a cut has to land on a precise moment. Undo and redo go back up to 30 steps.
+- Free keeps up to 2 parts per video. More parts come with JoinCut Plus.
 
 ## Join whole videos into one {#merge-whole}
 
 1. Tap **Choose from Photos** and pick the videos in the order you want them. They are numbered as you pick.
-2. To change the order, touch and hold a video and drag it.
+2. To change the order, touch and hold the lines (≡) next to a video and drag it.
 3. Check for the green line **No re-encoding · original quality**, then tap **Merge into one**.
 
-Step-by-step with pictures: [how to combine videos on iPhone without losing quality](/blog/merge-videos-iphone-without-losing-quality/), or [on Android](/blog/combine-videos-android/).
+<div class="shots">
+<figure><img src="jc-reorder.jpg" alt="Video list with the drag lines of a video marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Hold the lines and drag</figcaption></figure>
+<figure><img src="jc-merge-whole.jpg" alt="Video list with Merge into one marked 3 in red" width="600" height="623" loading="lazy"><figcaption>3. Merge into one</figcaption></figure>
+</div>
+
+Free joins 2 videos at a time. Step-by-step with more pictures: [how to combine videos on iPhone without losing quality](/blog/merge-videos-iphone-without-losing-quality/), or [on Android](/blog/combine-videos-android/).
 
 ## Join parts of several videos {#parts-from-several}
 
-1. Pick all the videos, as above.
-2. Tap **Trim** next to each video and keep only the part you want from it. Use **Add segment** to keep more than one part.
+1. Tap **Choose from Photos** and pick all the videos.
+2. Tap **Trim** next to each video and keep only the part you want from it. The number under the scissors shows how many parts you kept.
 3. Tap **Merge into one**. Only the parts you kept are joined, in the order of the list.
+
+<div class="shots one">
+<figure><img src="jc-trim-each.jpg" alt="Video list of two videos with both Trim buttons marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Trim each video</figcaption></figure>
+</div>
 
 ## Merge dozens of dashcam clips in order {#dashcam}
 
 1. Copy the clips into the Files app, then tap **Choose from Files** and select all the clips from one trip.
-2. Videos from Files come in sorted by file name. Dashcam file names start with the recording time, so the list is already in the order they were recorded. If it is not, tap the sort button (the up and down arrows) and sort by name.
+2. Videos from Files come in sorted by file name. Dashcam file names start with the recording time, so the list is already in the order they were recorded. If it is not, tap **Sort** (the up and down arrows) and choose **A → Z** under **Name**.
 3. Tap **Merge into one**.
 
-Clips from Photos keep the order you picked them in. The sort button also sorts by date created or length. More in [how to merge dashcam videos into one](/blog/merge-videos-iphone-without-losing-quality/).
+<div class="shots">
+<figure><img src="jc-choose-files.jpg" alt="JoinCut start screen with Choose from Files marked 1 in red" width="600" height="623" loading="lazy"><figcaption>1. Choose from Files</figcaption></figure>
+<figure><img src="jc-sort.jpg" alt="Video list of five dashcam clips with the Sort button marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Sort</figcaption></figure>
+</div>
+
+Clips from Photos keep the order you picked them in. **Sort** also sorts by date created or length.
 
 ## Join videos in different formats {#mixed-formats}
 
 Videos whose formats match are joined losslessly. When one differs, JoinCut usually converts only that video to match the largest one, and the rest keep their original quality.
 
-A warning sign marks each video that will be converted, and the line above the buttons says how many there are. Remove one before you save if you would rather keep everything untouched.
+A warning sign marks each video that will be converted, and the line above the buttons says how many match. Remove the odd one before you save if you would rather keep everything untouched.
+
+<div class="shots one">
+<figure><img src="jc-mixed.jpg" alt="The line Only 1 matched, the rest keep original quality boxed in red above the Merge into one button" width="600" height="623" loading="lazy"><figcaption>The line says how many match</figcaption></figure>
+</div>
 
 ## Save each part as its own file {#save-separately}
 
-1. Set the parts you want with **Trim** and **Add segment**.
-2. Tap **...** next to **Merge into one** and choose **Save separately**. Each part is saved as its own video.
+1. Set the parts you want with **Trim** and **Add segment**, then tap the check mark.
+2. Tap **...** next to **Merge into one**.
+3. Choose **Save separately**. Each part is saved as its own video.
+
+<div class="shots">
+<figure><img src="jc-more.jpg" alt="Video list with the ... button next to Merge into one marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Tap ...</figcaption></figure>
+<figure><img src="jc-save-separately.jpg" alt="Open menu with Save separately marked 3 in red" width="600" height="623" loading="lazy"><figcaption>3. Save separately</figcaption></figure>
+</div>
 
 Saving parts separately comes with JoinCut Plus.
 
 ## Turn a video into a GIF {#gif}
 
-1. Pick the video and keep the part you want, as above.
+1. Tap **Choose from Photos**, pick the video, and keep the part you want with **Trim**.
 2. Tap **...** next to **Merge into one** and choose **Export GIF**.
-3. Pick a size and a speed, then save the GIF.
+3. Pick a size and a speed, then tap **Save GIF**.
+
+<div class="shots">
+<figure><img src="jc-export-gif.jpg" alt="Open menu with Export GIF marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Export GIF</figcaption></figure>
+<figure><img src="jc-gif-save.jpg" alt="GIF options with Save GIF marked 3 in red" width="600" height="623" loading="lazy"><figcaption>3. Save GIF</figcaption></figure>
+</div>
 
 Free GIFs carry a small watermark. See [how to turn a video into a GIF on iPhone](/blog/video-to-gif-iphone/).
 
@@ -103,6 +156,11 @@ Free GIFs carry a small watermark. See [how to turn a video into a GIF on iPhone
 MKV files open as well, not just MP4 and MOV. Pick one in the Files app the same way, and nothing is re-encoded.
 
 There is a rule. The video has to be H.264 or HEVC, and the audio has to be AAC, AC-3 or MP3. A file outside that rule is not opened at all, and JoinCut tells you which part to change. If only the audio is the problem, convert just the audio to AAC and leave the picture untouched. AVI is not supported. More in [how to play MKV files on iPhone](/blog/open-mkv-files-on-iphone/).
+
+<div class="shots">
+<figure><img src="jc-mkv.jpg" alt="Video list with an MKV file opened, boxed in red" width="600" height="623" loading="lazy"><figcaption>An H.264 MKV opens like any video</figcaption></figure>
+<figure><img src="jc-mkv-refused.jpg" alt="Files that couldn't be loaded sheet with the VP9 codec and the H.264 or HEVC hint boxed in red" width="600" height="623" loading="lazy"><figcaption>A file outside the rule shows what to change</figcaption></figure>
+</div>
 
 ## Bring videos in and save them out
 
