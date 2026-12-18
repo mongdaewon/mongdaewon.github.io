@@ -82,7 +82,7 @@ Put the shortcut on the Action button, a widget, Siri, or an automation. Your si
 
 Tap the eyes icon next to **Built-in keywords** and turn off the ones you don't need. Turned off ones leave the list and stop working in the address bar. To drop a single site, open it and tap **Stop using this one**.
 
-The starter set follows your language and your region, because those are not the same thing. Wikipedia opens in your language and Amazon opens in your country's store. A Korean-language device also gets Naver and Namuwiki, and the Korea region adds Coupang. Other regions add their own, such as Rakuten in Japan, Kleinanzeigen in Germany and Flipkart in India.
+The starter set follows your language and your region, because those are not the same thing. Wikipedia opens in your language and Amazon opens in your country's store. A Korean-language device also gets Naver and Namuwiki, a Japanese-language one gets Yahoo Chiebukuro, and the Korea region adds Coupang. Other regions add their own, such as Rakuten in Japan, Kleinanzeigen in Germany and Flipkart in India.
 
 ## Free and Plus
 

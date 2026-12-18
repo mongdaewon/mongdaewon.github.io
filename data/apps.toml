@@ -70,6 +70,7 @@
 [[app]]
   slug = "joinpdf"
   name = "JoinPDF"
+  name_ko = "조인PDF"
   emoji = "📄"
   color = "#BF2F28"
   appstore = "https://apps.apple.com/app/id6832261500"
