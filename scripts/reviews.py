@@ -10,7 +10,8 @@
 
 App Store 는 ASC API(앱마다 최근 20개), Play 는 개발자 API(최근 7일)와 hub 스크래핑(kr·us·jp)을 합친다.
 키가 이 맥에만 있어 CI 빌드에서는 못 돈다 - 로컬에서 돌려 toml 을 커밋한다.
-받기에 실패한 곳은 「리뷰 없음」이 아니라 실패로 찍고 끝 코드 1 로 끝난다.
+ASC·Play API 받기 실패는 「리뷰 없음」이 아니라 실패로 찍고 끝 코드 1 로 끝난다.
+hub 는 0개일 때도 success=false 라 둘을 못 가른다 - 그 앱·나라는 「모름」으로 따로 찍는다(끝 코드는 0).
 """
 import json, re, sys, tomllib, urllib.parse, urllib.request
 from pathlib import Path
