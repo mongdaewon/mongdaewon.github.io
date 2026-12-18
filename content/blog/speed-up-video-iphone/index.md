@@ -1,11 +1,11 @@
 ---
 title: "How to Speed Up a Video on iPhone (All of It or Just One Part)"
-description: "How to speed up a video on iPhone: the Photos app has no speed-up button for regular videos, so open the video in an editor like JoinEdit, tap the clip, tap Speed and pick 1.5x to 4x. The pitch of the sound stays the same. Free for videos up to 1 minute."
+description: "How to speed up a video on iPhone or from your camera roll: open it in an editor like JoinEdit, tap the clip, tap Speed and pick 1.5x to 4x. The pitch of the sound stays the same. Free for videos up to 1 minute."
 date: 2026-12-18
 app: joinedit
 ---
 
-To speed up a video on iPhone, open it in a video editor such as JoinEdit or iMovie, tap the clip, tap **Speed** and pick how fast it should play, then export. The Photos app can't do it for a regular video: its speed setting only shows up on videos recorded at more than 30 frames per second, and Apple describes it for slowing them down.
+To speed up a video on iPhone, open it in a video editor such as JoinEdit or iMovie, tap the clip, tap **Speed** and pick how fast it should play, then export. The Photos app is not built for this: it only offers a playback speed setting on videos shot at more than 30 frames per second, and Apple describes it for slowing them down.
 
 ## How to speed up a video on iPhone with JoinEdit
 
@@ -46,7 +46,7 @@ This is how you speed up the boring middle of a long video and leave the start a
 
 ## Can you speed up a video in the iPhone Photos app?
 
-Not a regular one. When you tap **Edit** on a video in Photos (iOS 18 or later), the playback speed menu only shows up if the video was recorded at more than 30 frames per second, such as a slow-motion video. Apple's guide describes it as a way to slow those videos down. Most videos from the Camera app are recorded at 30 frames per second, so they don't get it.
+Not reliably. In Photos (iOS 18 or later), Apple's guide says the playback speed setting appears when you edit a video shot at more than 30 frames per second, such as a slow-motion video, and it describes the setting for slowing those videos down. A video recorded at 30 frames per second or less doesn't get the menu. So to speed up a video from your camera roll, open it in an editor app instead.
 
 iMovie, Apple's free editor, can speed up any clip: tap the clip, tap the speed button and drag the slider to the right. It also keeps the pitch by default and lets you split a clip to speed up one part. It takes more steps to start a project and export it.
 
