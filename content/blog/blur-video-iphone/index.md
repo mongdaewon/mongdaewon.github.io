@@ -53,4 +53,4 @@ At a low strength, a blur can still let people make out large text. For phone nu
 
 Hiding parts of a video is free in JoinEdit, with no ads and no watermark. Free saves videos up to 1 minute long. A longer video asks whether to export the first minute only or get JoinEdit Plus, a yearly plan or a one-time lifetime purchase, to save the whole video.
 
-JoinEdit is on iPhone and Android, and the same editor can [add text to a video](/blog/add-text-to-video-iphone/) or [add music to a video](/blog/add-music-to-video-iphone/) before you export. Need to cut the video first? See [how to trim a video on iPhone](/blog/trim-video-iphone/).
+JoinEdit is on iPhone and Android, and the same editor can [add text to a video](/blog/add-text-to-video-iphone/) or [add music to a video](/blog/add-music-to-video-iphone/) before you export. Need to cut the video first? See [how to trim a video on iPhone](/blog/trim-video-iphone/). To make a slow part play faster, see [how to speed up a video on iPhone](/blog/speed-up-video-iphone/).
