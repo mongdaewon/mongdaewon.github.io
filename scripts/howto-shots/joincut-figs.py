@@ -85,7 +85,7 @@ def F(lang):
         ("jc-mkv", "mkv", union(f("mkv", "1", typ="StaticText"), f("mkv", "Drag", typ="Image"), f("mkv", "H.264")), "", T("MKV opens as is", "MKV도 그대로 열림", "MKVもそのまま開く"), []),
     ]
 
-NEAR = {"jc-choose-files": "bottom", "jc-more": "top", "jc-save-separately": "top", "jc-export-gif": "top", "jc-gif-save": "top", "jc-mkv": "top", "jc-parts-3": "bottom"}
+NEAR = {"jc-choose-files": "bottom", "jc-more": "top", "jc-save-separately": "top", "jc-export-gif": "top", "jc-gif-save": "top", "jc-mkv": "top", "jc-parts-3": "bottom", "jc-add-segment": "bottom"}
 AX = {"jc-save-separately": -30}  # 화살표를 박스 오른쪽 끝에서 30pt 안쪽으로(메뉴 윗 항목 글자를 피한다)
 
 def draw(lang):
