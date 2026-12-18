@@ -14,16 +14,9 @@
   - [x] 새 사용법 페이지: JoinEdit(사진으로 영상 1,600) · JoinPhoto(나란히 880) · JoinPDF · JoinSound
   - [x] 있던 사용법을 허브로: AudioJoin · RecNow · Where Is My Cursor · WidPass · Ivy To Do · Deep Breath · Jumpbar
   - [x] 빌드(0.163.2)·화면 확인 · 코드/UI 리뷰 반영
-- [ ] 배속 글 머지되면 JoinEdit 허브 speed 카드에 글 연결
-      `content/apps/joinedit/how-to/index.md` recipes 의 speed 에 `post: /blog/speed-up-video-iphone` (글이 main 에 없으면 빌드가 멈춘다).
 
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
-- [ ] 아이폰 영상 배속 글 쓰기 (speed-up-video-iphone, JoinEdit) @12/18
-      how to speed up a video on iphone 18100 · sd 32 (12/16 우버서제스트 미국). 소제목 후보: part of a video · without changing pitch · photos / camera roll. slow down(8100)은 한 문장만, 따로 쓸 글감.
-      앱: 클립 누름 → Speed, 0.5~4×, 소리 높낮이 유지, 일부만은 Split 뒤 그 조각에. 무료는 배속한 결과 길이로 1분까지. Android 도 같다.
-      사진 앱은 Apple 문서(support.apple.com/104968)에 "30fps 넘게 찍은 영상을 느리게"만 있다 - 빠르게 된다는 글도 있으니 시뮬레이터로 보고 쓴다. iMovie 최대 배속은 공식 수치를 못 찾았다.
-      캡처는 ios-joinedit 의 번역 수정(`fix/missing-translations`)이 든 빌드로. 출시판(20261130.1.0)은 속도 시트 일부가 한국어로 나오니 그 수정이 출시됐는지 보고에 적는다.
 - [ ] 경쟁 앱 비교 글 후보 고르기 @12/1
       앱마다 스토어 상위 경쟁 앱을 받아 보고, 우리가 확연히 나은 점(무손실·무료 범위·업로드 없음·광고 없음 등)이 앱 레포로 확인되는 것만 남긴다.
       `<경쟁앱> alternative`·`<경쟁앱> vs`·`best <분류> app` 을 /google-keyword 로 재고 의도가 기존 글과 겹치면 기존 글 표에 넣는다.

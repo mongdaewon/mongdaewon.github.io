@@ -27,6 +27,7 @@ recipes:
   - id: speed
     title: "Speed up or slow down a clip"
     desc: "0.5x to 4x, voices keep their pitch."
+    post: /blog/speed-up-video-iphone
   - id: aspect-ratio
     title: "Resize a video for Shorts, Reels or YouTube"
     desc: "9:16, 1:1 or 16:9."
