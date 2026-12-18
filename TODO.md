@@ -1,20 +1,5 @@
 # TODO
 
-## 사용법 레시피 허브 + 앱 페이지 리뷰 (2026-12-18 사용자)
-키워드 글만 내지 말고, 앱으로 할 수 있는 일(레시피)을 사용법 페이지 목록으로 두고 검색량 있는 것만 블로그 글로.
-시안 3(도식 썸네일)·5(리뷰) 확정. JoinCut 으로 틀을 굳힌 뒤 다른 앱에 복사.
-- [x] JoinCut 사용법 페이지를 레시피 허브로 (en·ko·ja)
-      front matter `recipes`(id·제목·설명·post) → howto 레이아웃이 도식 썸네일 카드로 그림. 글이 그 언어에 없으면 페이지 안 절로.
-- [x] 레시피 도식 SVG 9장 (`assets/recipes/joincut/`, 글자 없이)
-- [x] 앱 페이지 스토어 리뷰 칸 + 리뷰 받아 오는 스크립트
-      `data/reviews.toml`(고른 4~5점, 번역 포함) + `scripts/reviews.py`(ASC·Play·hub 로 새 리뷰 후보 출력). 4~5점 3개 이상인 앱만.
-- [x] 빌드·화면(데스크톱·폰 폭, 라이트·다크) 확인
-- [x] 나머지 앱 허브 (2026-12-18 사용자 "할 수 있는 건 다", 브랜치 feat/recipe-hubs)
-      할 일 4개 미만인 앱은 허브 없이 둔다. 앱마다 en·ko·ja, 버튼 이름은 앱 문자열 그대로, 도식은 assets/recipes/<slug>/.
-  - [x] 새 사용법 페이지: JoinEdit(사진으로 영상 1,600) · JoinPhoto(나란히 880) · JoinPDF · JoinSound
-  - [x] 있던 사용법을 허브로: AudioJoin · RecNow · Where Is My Cursor · WidPass · Ivy To Do · Deep Breath · Jumpbar
-  - [x] 빌드(0.163.2)·화면 확인 · 코드/UI 리뷰 반영
-
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
 - [ ] 경쟁 앱 비교 글 후보 고르기 @12/1
