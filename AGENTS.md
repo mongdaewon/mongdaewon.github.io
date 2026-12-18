@@ -62,6 +62,7 @@ content/
 - `post`(블로그 경로)는 영어 글이 없으면 빌드가 멈추고, 그 언어 번역이 없으면 카드가 같은 페이지의 `## 제목 {#id}` 절로 간다. 그래서 **id 는 세 언어 본문에 다 같은 앵커로 둔다.** 클릭은 `cta_click`(`recipe_post`·`recipe_step` + `cta_app`).
 - 레시피는 앱으로 할 수 있는 일 전부, 블로그 글은 그중 검색량 있는 것만(`/google-keyword`). 검색량 0인 레시피는 페이지 절로 끝낸다.
 - **캡처 설명서**(2026-12-18 사용자, JoinCut 시범): 레시피 절마다 단계 화면 + 빨간 박스·번호. `scripts/howto-shots/joincut.sh [en ko ja]`(sandbox 밖)가 앱을 빌드해 공용 시뮬레이터에서 데모 장면(`-demoScene` 등)을 찍고 라벨·좌표 JSON 을 `build/howto-shots/` 에 남기고, `uv run scripts/howto-shots/joincut-figs.py` 가 앱 xcstrings 의 그 언어 라벨로 표시할 곳을 찾아 `jc-*.jpg`(ko·ja 는 `.ko`·`.ja`)를 그린다. 앱 화면이 바뀌면 둘을 다시 돌리면 된다. 그림 번호 = 본문 단계 번호. 화살표가 다른 버튼 글자를 가로지르면 `NEAR`(말풍선을 표시 곳 바로 옆에)·`AX`(화살표 x)로 피한다. 다른 앱으로 넓힐지는 월간 웹 리뷰의 `recipe_step`·스토어 클릭을 보고 정한다.
+- **캡처 크게 보기**(2026-12-18 사용자): `.shots` 그림을 누르면 `baseof.html` 의 `dialog.zoom` 이 그 페이지 그림 전부를 전체 화면으로 띄우고 좌우로 넘긴다(블로그 글도 같다). 바탕은 사진 보기 관례로 검정(색 토큰 예외). 측정은 `cta_click` `shot_zoom`(열기)·`shot_swipe`(다른 그림으로 넘김), 각각 페이지당 한 번.
 
 **스토어 리뷰 칸(선택):** `data/reviews.toml`에 고른 리뷰가 **3개 이상**인 앱만 앱 페이지에 「써 본 사람들」이 뜬다(`partials/reviews.html`). 4~5점만, 원문은 고치지 않고, 작성자 이름은 옮기지 않고, 칭찬만 잘라 붙이지 않는다(비판이 섞인 리뷰는 통째로 넣거나 뺀다). 페이지 언어와 원문 언어가 다르면 `text_<언어>` 번역을 크게, 원문을 작게 보인다. 평균 별점·개수·리뷰 JSON-LD 는 넣지 않는다(구글 자사 리뷰 구조화 데이터 정책). 새 후보는 `scripts/reviews.py [slug]`(ASC·Play API 키가 이 맥에만 있어 sandbox 밖 로컬 실행, 받아서 커밋 - 빌드 때 받지 않는다)가 toml 에 없는 id 만 찍는다. Play API 는 최근 7일, hub 는 0개와 실패를 구분 못 해 「모름」으로 찍힌다.
 

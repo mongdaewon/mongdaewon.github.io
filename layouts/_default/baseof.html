@@ -128,20 +128,23 @@
 
   <script>
     /* 캡처 크게 보기: .shots 그림을 누르면 이 페이지의 그림 전부를 한 장씩 좌우로 넘겨 본다.
-       넘기기는 스크롤 스냅이라 폰은 손가락으로, 데스크톱은 ‹ › 와 방향키로. 바깥(그림 밖)을 누르거나 Esc 면 닫힌다. cta=shot_zoom 은 페이지당 한 번. */
+       넘기기는 스크롤 스냅이라 폰은 손가락으로, 데스크톱은 ‹ › 와 방향키로. 바깥(그림 밖)을 누르거나 Esc 면 닫힌다. cta=shot_zoom(열기)·shot_swipe(연 그림에서 다른 그림으로 넘김)은 페이지당 한 번씩. */
     (function () {
       var imgs = [].slice.call(document.querySelectorAll('.shots img')), dlg = document.querySelector('dialog.zoom');
       if (!imgs.length) return;
-      var track = dlg.querySelector('.zoom-track'), sent = false;
+      var track = dlg.querySelector('.zoom-track'), sent = false, swiped = false, start = 0;
       imgs.forEach(function (im, i) {
         var f = document.createElement('figure'), big = new Image(), cap = im.closest('figure') && im.closest('figure').querySelector('figcaption');
         big.src = im.src; big.alt = im.alt; big.loading = 'lazy'; f.appendChild(big);
         if (cap) { var c = document.createElement('figcaption'); c.textContent = cap.textContent; f.appendChild(c); }
         track.appendChild(f);
         im.addEventListener('click', function () {
-          dlg.showModal(); track.scrollLeft = i * track.clientWidth;
+          dlg.showModal(); start = i; track.scrollLeft = i * track.clientWidth;
           if (!sent && window.gtag) { sent = true; gtag('event', 'cta_click', { cta: 'shot_zoom' }); }
         });
+      });
+      track.addEventListener('scroll', function () {
+        if (!swiped && dlg.open && Math.round(track.scrollLeft / track.clientWidth) !== start && window.gtag) { swiped = true; gtag('event', 'cta_click', { cta: 'shot_swipe' }); }
       });
       function go(d) { track.scrollBy({ left: d * track.clientWidth, behavior: 'smooth' }); }
       dlg.querySelector('.zoom-x').addEventListener('click', function () { dlg.close(); });
