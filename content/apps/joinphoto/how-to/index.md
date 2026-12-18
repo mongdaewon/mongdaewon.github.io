@@ -80,10 +80,10 @@ In a grid, captions always sit on the photo. The subtitle layout has no captions
 ## Fit a ratio for Instagram {#ratio}
 
 1. In the **Layout** tab, find the **Ratio** row.
-2. Pick **Original**, **1:1** or **4:5**. In grid layouts you can also pick **3:4** and **9:16**.
+2. Pick **Original**, **1:1** or **4:5**. Grid layouts offer **1:1**, **4:5**, **3:4** and **9:16**.
 3. Not sure which one? Tap **?** (**Which ratio?**) to see where each ratio fits, such as an Instagram post or a story.
 
-Changing the layout returns to the original ratio.
+Each layout remembers its own ratio.
 
 ## Save at an exact size in pixels {#exact-size}
 

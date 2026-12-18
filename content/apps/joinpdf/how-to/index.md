@@ -41,7 +41,7 @@ recipes:
 
 1. Tap **Choose PDF or files** and select all the PDFs you want to join.
 2. Every page of every file appears on one board, in order.
-3. To change the order, touch and hold a page and drag it. To move a whole file, switch to **Files** at the top and drag its **≡**. **Sort** puts the files in name order.
+3. To change the order, touch and hold a page and drag it. To move a whole file, switch to **Files** at the top and drag its **≡**. **Sort** orders the files by name or by date taken.
 4. Tap **Save**, then **Save to Files** or **Share…**.
 
 Step-by-step with pictures: [how to combine PDF files on iPhone](/blog/combine-pdf-files-iphone/), or [on Android](/blog/combine-pdf-files-android/).
@@ -87,7 +87,8 @@ Photos in the PDF, including scans, get smaller, while text and lines stay sharp
 ## Save some pages as a new PDF {#extract}
 
 1. Tap the pages you want to keep.
-2. Tap **Extract**. Only the selected pages are saved, as a new PDF.
+2. Tap **Extract**. Only the selected pages become a new PDF.
+3. Tap **Save to Files** or **Share…**.
 
 The original file is not changed.
 
