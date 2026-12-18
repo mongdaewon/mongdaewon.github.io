@@ -37,7 +37,7 @@ done
 [ -f "$DOCS/howto-small.MOV" ] || ffmpeg -nostdin -loglevel error -y -t 4 -i "$VIDEOS/B.MOV" -vf scale=-2:720 -c:v libx264 -c:a aac "$DOCS/howto-small.MOV"
 [ -f "$DOCS/howto-h264.mkv" ] || ffmpeg -nostdin -loglevel error -y -i "$DOCS/howto-small.MOV" -c copy "$DOCS/howto-h264.mkv"   # H.264+AAC 라 열린다
 # VP9·Opus - 앱이 열지 않는 조합이라 안내 시트가 뜬다
-[ -f "$DOCS/howto-vp9.mkv" ] || ffmpeg -nostdin -loglevel error -y -t 3 -i "$DOCS/howto-small.MOV" -c:v libvpx-vp9 -b:v 1M -c:a libopus "$DOCS/howto-vp9.mkv"
+[ -f "$DOCS/howto-vp9-aac.mkv" ] || ffmpeg -nostdin -loglevel error -y -t 3 -i "$DOCS/howto-small.MOV" -c:v libvpx-vp9 -b:v 1M -c:a aac "$DOCS/howto-vp9-aac.mkv"
 
 n=0; total=${#LANGS[@]}
 for lang in "${LANGS[@]}"; do

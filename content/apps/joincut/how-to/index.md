@@ -110,7 +110,7 @@ Free joins 2 videos at a time. Step-by-step with more pictures: [how to combine 
 
 <div class="shots">
 <figure><img src="jc-choose-files.jpg" alt="JoinCut start screen with Choose from Files marked 1 in red" width="600" height="623" loading="lazy"><figcaption>1. Choose from Files</figcaption></figure>
-<figure><img src="jc-sort.jpg" alt="Video list of five dashcam clips with the Sort button marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Sort</figcaption></figure>
+<figure><img src="jc-sort.jpg" alt="Video list with the Sort button marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Sort</figcaption></figure>
 </div>
 
 Clips from Photos keep the order you picked them in. **Sort** also sorts by date created or length.
@@ -119,10 +119,10 @@ Clips from Photos keep the order you picked them in. **Sort** also sorts by date
 
 Videos whose formats match are joined losslessly. When one differs, JoinCut usually converts only that video to match the largest one, and the rest keep their original quality.
 
-A warning sign marks each video that will be converted, and the line above the buttons says how many match. Remove the odd one before you save if you would rather keep everything untouched.
+A warning sign marks each video that will be converted, and the line above the buttons says how many get converted. Remove the odd one before you save if you would rather keep everything untouched.
 
 <div class="shots one">
-<figure><img src="jc-mixed.jpg" alt="The line Only 1 matched, the rest keep original quality boxed in red above the Merge into one button" width="600" height="623" loading="lazy"><figcaption>The line says how many match</figcaption></figure>
+<figure><img src="jc-mixed.jpg" alt="The line Only 1 matched, the rest keep original quality boxed in red above the Merge into one button" width="600" height="623" loading="lazy"><figcaption>The line says how many get converted</figcaption></figure>
 </div>
 
 ## Save each part as its own file {#save-separately}
@@ -155,7 +155,7 @@ Free GIFs carry a small watermark. See [how to turn a video into a GIF on iPhone
 
 MKV files open as well, not just MP4 and MOV. Pick one in the Files app the same way, and nothing is re-encoded.
 
-There is a rule. The video has to be H.264 or HEVC, and the audio has to be AAC, AC-3 or MP3. A file outside that rule is not opened at all, and JoinCut tells you which part to change. If only the audio is the problem, convert just the audio to AAC and leave the picture untouched. AVI is not supported. More in [how to play MKV files on iPhone](/blog/open-mkv-files-on-iphone/).
+There is a rule. The video has to be H.264 or HEVC, and the audio has to be AAC, AC-3, E-AC-3 or MP3. A file outside that rule is not opened at all, and JoinCut tells you which part to change. If only the audio is the problem, convert just the audio to AAC and leave the picture untouched. AVI is not supported. More in [how to play MKV files on iPhone](/blog/open-mkv-files-on-iphone/).
 
 <div class="shots">
 <figure><img src="jc-mkv.jpg" alt="Video list with an MKV file opened, boxed in red" width="600" height="623" loading="lazy"><figcaption>An H.264 MKV opens like any video</figcaption></figure>

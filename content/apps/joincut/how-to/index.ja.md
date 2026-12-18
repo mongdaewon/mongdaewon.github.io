@@ -110,7 +110,7 @@ recipes:
 
 <div class="shots">
 <figure><img src="jc-choose-files.ja.jpg" alt="JoinCutの最初の画面。ファイルから選択に赤い1番" width="600" height="623" loading="lazy"><figcaption>1. ファイルから選択</figcaption></figure>
-<figure><img src="jc-sort.ja.jpg" alt="ドラレコ動画5本の一覧。並べ替えボタンに赤い2番" width="600" height="623" loading="lazy"><figcaption>2. 並べ替え</figcaption></figure>
+<figure><img src="jc-sort.ja.jpg" alt="動画の一覧。並べ替えボタンに赤い2番" width="600" height="623" loading="lazy"><figcaption>2. 並べ替え</figcaption></figure>
 </div>
 
 「写真」から選んだ動画は選んだ順のままです。**並べ替え**では作成日や長さの順にもできます。
@@ -119,10 +119,10 @@ recipes:
 
 形式が同じ動画どうしは無劣化でつながります。違う動画が混ざると、たいていはその動画だけを一番大きい動画に合わせて変換し、残りは元の画質のままです。
 
-変換する動画には警告マークが付き、ボタンの上の行に何本そろっているかが出ます。すべて元のままにしたいときは、保存する前に違う動画を外してください。
+変換する動画には警告マークが付き、ボタンの上の行に何本を変換して合わせるかが出ます。すべて元のままにしたいときは、保存する前に違う動画を外してください。
 
 <div class="shots one">
-<figure><img src="jc-mixed.ja.jpg" alt="1本につなげて保存ボタンの上の状態の行に赤い枠" width="600" height="623" loading="lazy"><figcaption>ボタンの上の行にそろった本数が出る</figcaption></figure>
+<figure><img src="jc-mixed.ja.jpg" alt="1本につなげて保存ボタンの上の状態の行に赤い枠" width="600" height="623" loading="lazy"><figcaption>ボタンの上の行に変換される本数が出る</figcaption></figure>
 </div>
 
 ## 区間ごとに個別保存する {#save-separately}
@@ -155,7 +155,7 @@ recipes:
 
 MP4やMOVだけでなく、MKVファイルも開けます。「ファイル」から同じように選ぶだけで、再エンコードはしません。
 
-条件があります。映像がH.264またはHEVC、音声がAAC・AC-3・MP3のいずれかであることです。条件に合わないファイルは開かず、どこを変えればよいかをJoinCutが案内します。音声だけが原因なら、映像はそのままで音声だけをAACに変換すれば開けます。AVIには対応していません。
+条件があります。映像がH.264またはHEVC、音声がAAC・AC-3・E-AC-3・MP3のいずれかであることです。条件に合わないファイルは開かず、どこを変えればよいかをJoinCutが案内します。音声だけが原因なら、映像はそのままで音声だけをAACに変換すれば開けます。AVIには対応していません。
 
 <div class="shots">
 <figure><img src="jc-mkv.ja.jpg" alt="MKVファイルが開いた動画の一覧に赤い枠" width="600" height="623" loading="lazy"><figcaption>H.264のMKVはそのまま開く</figcaption></figure>

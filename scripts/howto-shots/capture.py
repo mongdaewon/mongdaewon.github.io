@@ -33,7 +33,7 @@ SCENES = [
     ("dash",     ["-demoVideos", "20261201_081500.MOV,20261201_081600.MOV,20261201_081700.MOV,20261201_081800.MOV,20261201_081900.MOV"], 7, []),
     ("mixed",    ["-demoVideos", "A.MOV,howto-small.MOV,B.MOV"], 8, []),
     ("mkv",      ["-demoVideos", "howto-h264.mkv"], 8, []),
-    ("mkvbad",   ["-demoVideos", "howto-vp9.mkv,B.MOV"], 8, []),
+    ("mkvbad",   ["-demoVideos", "howto-vp9-aac.mkv,B.MOV"], 8, []),
 ]
 only = os.environ.get("SCENES", "").split()
 

@@ -110,7 +110,7 @@ recipes:
 
 <div class="shots">
 <figure><img src="jc-choose-files.ko.jpg" alt="JoinCut 시작 화면, 파일에서 선택에 빨간 1번 표시" width="600" height="623" loading="lazy"><figcaption>1. 파일에서 선택</figcaption></figure>
-<figure><img src="jc-sort.ko.jpg" alt="블랙박스 영상 다섯 개 목록, 정렬 버튼에 빨간 2번 표시" width="600" height="623" loading="lazy"><figcaption>2. 정렬</figcaption></figure>
+<figure><img src="jc-sort.ko.jpg" alt="영상 목록, 정렬 버튼에 빨간 2번 표시" width="600" height="623" loading="lazy"><figcaption>2. 정렬</figcaption></figure>
 </div>
 
 사진 앱에서 고른 영상은 고른 순서 그대로입니다. **정렬**로 만든 날짜나 길이 순으로도 줄 세울 수 있습니다.
@@ -119,10 +119,10 @@ recipes:
 
 형식이 같은 영상끼리는 무손실로 이어집니다. 다른 영상이 섞이면 대개 그 영상만 가장 큰 영상에 맞춰 변환하고, 나머지는 원본 화질 그대로 둡니다.
 
-변환할 영상에는 경고 표시가 붙고 버튼 위 줄에 몇 개가 맞는지 나옵니다. 모두 원본 그대로 두고 싶으면 저장하기 전에 다른 영상을 빼면 됩니다.
+변환할 영상에는 경고 표시가 붙고 버튼 위 줄에 몇 개를 변환해 맞추는지 나옵니다. 모두 원본 그대로 두고 싶으면 저장하기 전에 다른 영상을 빼면 됩니다.
 
 <div class="shots one">
-<figure><img src="jc-mixed.ko.jpg" alt="하나로 합쳐 저장 버튼 위 상태 줄에 빨간 박스" width="600" height="623" loading="lazy"><figcaption>버튼 위 줄에 맞는 영상 수가 나옴</figcaption></figure>
+<figure><img src="jc-mixed.ko.jpg" alt="하나로 합쳐 저장 버튼 위 상태 줄에 빨간 박스" width="600" height="623" loading="lazy"><figcaption>버튼 위 줄에 변환되는 영상 수가 나옴</figcaption></figure>
 </div>
 
 ## 구간별로 따로 저장 {#save-separately}
@@ -155,7 +155,7 @@ recipes:
 
 MP4·MOV뿐 아니라 MKV도 열립니다. 파일 앱에서 똑같이 고르면 되고, 다시 인코딩하지 않습니다.
 
-조건이 있습니다. 영상이 H.264 또는 HEVC, 소리가 AAC·AC-3·MP3여야 합니다. 여기서 벗어나는 파일은 아예 열지 않고, 무엇을 바꾸면 되는지 알려줍니다. 소리만 문제라면 영상은 그대로 두고 소리만 AAC로 바꾸면 됩니다. AVI는 지원하지 않습니다. 자세한 내용은 [아이폰에서 MKV 파일 재생하기](/ko/blog/open-mkv-files-on-iphone/)에 있습니다.
+조건이 있습니다. 영상이 H.264 또는 HEVC, 소리가 AAC·AC-3·E-AC-3·MP3여야 합니다. 여기서 벗어나는 파일은 아예 열지 않고, 무엇을 바꾸면 되는지 알려줍니다. 소리만 문제라면 영상은 그대로 두고 소리만 AAC로 바꾸면 됩니다. AVI는 지원하지 않습니다. 자세한 내용은 [아이폰에서 MKV 파일 재생하기](/ko/blog/open-mkv-files-on-iphone/)에 있습니다.
 
 <div class="shots">
 <figure><img src="jc-mkv.ko.jpg" alt="MKV 파일이 열린 영상 목록에 빨간 박스" width="600" height="623" loading="lazy"><figcaption>H.264 MKV는 그대로 열림</figcaption></figure>

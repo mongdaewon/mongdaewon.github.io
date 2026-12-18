@@ -66,22 +66,23 @@ def F(lang):
         ("jc-choose-files", "start", f("start", "Choose from Files"), "1", T("Choose from Files", "파일에서 선택", "ファイルから選択"), []),
         ("jc-trim", "listE", f("listE", "Trim", typ="Button"), "2", T("Trim (scissors)", "자르기(가위)", "トリミング（はさみ）"), []),
         ("jc-handles", "trim1", handles("trim1"), "3", T("Drag the yellow handles", "노란 손잡이를 끌기", "黄色いハンドルをドラッグ"), []),
+        # 「2번 구간」 말풍선은 띠 왼쪽(영상 프레임 위)에 - 아래에 두면 빈 구간 추가 카드를 2번 구간으로 읽는다
         ("jc-add-segment", "trim2b", f("trim2b", "Add segment", typ="Button"), "4", T("Add segment", "구간 추가", "区間を追加"),
-            [(handles("trim2b"), T("Part 2", "2번 구간", "2つ目の区間"))]),
+            [(handles("trim2b"), T("Part 2", "2번 구간", "2つ目の区間"), handles("trim2b")[0] - 50)]),
         ("jc-done", "trim2b", f("trim2b", "Done", typ="Button"), "5", T("Tap ✓", "✓ 누르기", "✓をタップ"), []),
         ("jc-merge-cut", "cut2", f("cut2", "Merge into one", typ="Button"), "6", T("Merge into one", "하나로 합쳐 저장", "1本につなげて保存"), []),
         ("jc-parts-3", "trim3", union(f("trim3", "1/3"), f("trim3", "Close", 3, typ="Button"), f("trim3", "00:02.50", 1)), "2", T("One part per piece", "남길 곳마다 구간 하나", "残す所ごとに区間を1つ"), []),
         ("jc-reorder", "list3", f("list3", "Drag", nth=1, typ="Image"), "2", T("Hold and drag", "꾹 눌러 끌기", "長押しでドラッグ"), []),
         ("jc-merge-whole", "list3", f("list3", "Merge into one", typ="Button"), "3", T("Merge into one", "하나로 합쳐 저장", "1本につなげて保存"), []),
-        ("jc-trim-each", "parts", union(f("parts", "Trim", 0, typ="Button"), f("parts", "Trim", 1, typ="Button")), "2", T("Trim each video", "영상마다 자르기", "動画ごとにトリミング"), []),
+        ("jc-trim-each", "list2", union(f("list2", "Trim", 0, typ="Button"), f("list2", "Trim", 1, typ="Button")), "2", T("Trim each video", "영상마다 자르기", "動画ごとにトリミング"), []),
         ("jc-sort", "dash", f("dash", "Sort", typ="Button"), "2", T("Sort", "정렬", "並べ替え"), []),
-        ("jc-mixed", "mixed", f("mixed", "Only %lld matched · the rest keep original quality"), "", T("How many match", "맞는 영상 수", "そろった本数"), []),
+        ("jc-mixed", "mixed", f("mixed", "Only %lld matched · the rest keep original quality"), "", T("How many get converted", "변환되는 영상 수", "変換される本数"), []),
         ("jc-more", "cut2", f("cut2", "More", typ="PopUpButton"), "2", T("Tap ...", "... 누르기", "…をタップ"), []),
         ("jc-save-separately", "more", f("more", "Save separately (%lld)"), "3", T("Save separately", "구간별로 따로 저장", "個別に保存"), []),
         ("jc-export-gif", "more", f("more", "Export GIF"), "2", T("Export GIF", "GIF 내보내기", "GIFを書き出す"), []),
         ("jc-gif-save", "gif", f("gif", "Save GIF", typ="Button"), "3", T("Save GIF", "GIF 저장", "GIFを保存"), []),
         ("jc-mkv-refused", "mkvbad", union(f("mkvbad", "VP9"), f("mkvbad", "Save it with H.264 or HEVC (H.265) video and AAC audio and it will load losslessly.")), "", T("Says what to change", "무엇을 바꿀지 알려 줌", "変える所を表示"), []),
-        ("jc-mkv", "mkv", union(f("mkv", "1", typ="StaticText"), f("mkv", "Drag", typ="Image")), "", T("MKV opens as is", "MKV도 그대로 열림", "MKVもそのまま開く"), []),
+        ("jc-mkv", "mkv", union(f("mkv", "1", typ="StaticText"), f("mkv", "Drag", typ="Image"), f("mkv", "H.264")), "", T("MKV opens as is", "MKV도 그대로 열림", "MKVもそのまま開く"), []),
     ]
 
 NEAR = {"jc-choose-files": "bottom", "jc-more": "top", "jc-save-separately": "top", "jc-export-gif": "top", "jc-gif-save": "top", "jc-mkv": "top", "jc-parts-3": "bottom"}
@@ -101,7 +102,7 @@ def draw(lang):
             y0 = int(box[1] - 50) if band == "top" else int(box[1] + box[3] + 50 - CROP)
             y0 = min(max(y0, 0), H - CROP)
         y1 = y0 + CROP
-        ex = [(r, t[lang], "below") for r, t in extras]
+        ex = [(e[0], e[1][lang], e[2] if len(e) > 2 else "below") for e in extras]
         out = DEST / (f"{name}.jpg" if lang == "en" else f"{name}.{lang}.jpg")
         tmp = RAW / lang / f"_{name}.png"
         A.annotate(str(RAW / lang / f"{scene}.png"), str(tmp), y0, y1, box, text[lang], num=num or None, band=band, extras=ex,
