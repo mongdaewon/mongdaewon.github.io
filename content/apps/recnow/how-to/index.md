@@ -1,34 +1,73 @@
 ---
 title: "How to Use RecNow"
-description: "Record your Android screen with system audio or your voice, start from the Quick Settings tile, and pause mid-recording."
+description: "Everything you can do with RecNow, one recipe at a time: screen record with internal audio or your voice, start from Quick Settings, pause and resume, record in 1080p, record longer than 10 minutes, and share or delete recordings."
 layout: "howto"
+recipes:
+  - id: sound
+    title: "Screen record with sound"
+    desc: "Internal audio, your voice, or both."
+    post: /blog/screen-record-with-sound-android
+  - id: quick-tile
+    title: "Start recording from Quick Settings"
+    desc: "One tap from the top of the screen, no app to open."
+  - id: pause
+    title: "Pause and resume a recording"
+    desc: "Keep one file instead of starting over."
+  - id: resolution
+    title: "Record in 1080p"
+    desc: "Pick 720p or 1080p, whichever your phone can encode."
+  - id: longer
+    title: "Record longer than 10 minutes"
+    desc: "One purchase removes the limit."
+  - id: share
+    title: "Share or delete a recording"
+    desc: "Play, share or clean up from the list."
 ---
 
-**RecNow - Screen Recorder**
+**RecNow - Screen Recorder** records your Android screen with no ads, no watermark and no account. Open it, press the red button, and you're recording. Pick what you want to do above, or read the steps below.
 
-Open it, press the red button, and you're recording. No account, no sign-up, no tutorial.
+## Screen record with sound {#sound}
 
-## Start a recording
+Sound is off until you choose it, so pick it before you start.
 
-Press the red button. Android shows a confirmation dialog for screen capture each time you start. That's the system asking, not the app.
+1. On the home screen, tap **System audio** for what the phone plays, **Microphone** for your voice, or both. You can also pick **Mic + System** under **Audio source** in **Settings**.
+2. Tap the red button (**Tap to record**).
+3. Android asks to let RecNow record audio. Allow it. Android asks even when you record system audio only.
+4. In Android's own screen capture dialog, confirm to start. Android shows it every time you start a recording.
 
-You can also start straight from the **Quick Settings tile** without opening the app. Turn on the optional 3-second countdown if you need a moment to get ready.
+A recording made without sound stays silent, and sound can't be added later. Step-by-step with pictures, and why a recording may have no sound: [how to screen record with sound on Android](/blog/screen-record-with-sound-android/).
 
-## Choose what sound to capture
+## Start recording from Quick Settings {#quick-tile}
 
-Record system audio from games and videos, your voice through the microphone, or both mixed together. Android asks for microphone permission for system audio too. Record with no sound and it is never requested.
+1. Swipe down from the top of the screen to open Quick Settings, then tap the edit button and add the **RecNow** tile.
+2. From then on, tap the tile (**Tap to record**) to start without opening the app.
+3. Tap it again (**Tap to stop**) to stop.
 
-## Pick a resolution
+Need a moment to get ready? Set **Countdown** to **3 seconds** in **Settings**.
 
-720p or 1080p. Only the resolutions your device can actually encode are offered, so you won't pick one that fails.
+## Pause and resume a recording {#pause}
 
-## Pause and come back
+While recording, tap **Pause** under the stop button, and **Resume** when you're ready. You get one file instead of several.
 
-Pause mid-recording and resume when you're ready, instead of stopping and starting a new file.
+If you allowed notifications, the recording notification has **Pause**, **Resume** and **Stop** too, so you don't have to go back to the app.
 
-## Manage your recordings
+## Record in 1080p {#resolution}
 
-Play, share, and delete from the recordings list in the app.
+Open **Settings** and pick 720p or 1080p under **Resolution**. RecNow offers only the resolutions your phone can actually encode, so you can't pick one that fails. 720p makes smaller files.
+
+## Record longer than 10 minutes {#longer}
+
+Free recordings stop at 10 minutes, and the video up to that point is saved. There is no limit on how many recordings you make.
+
+To record past 10 minutes, tap **Get Plus** in **Settings**. RecNow Plus is a one-time purchase, not a subscription, and **Restore purchase** brings it back on a new phone.
+
+## Share or delete a recording {#share}
+
+1. Tap **Recordings** at the top of the home screen.
+2. Tap a recording to play it, or use its **Share** and **Delete** buttons.
+3. To delete several at once, touch and hold one, select the others, and delete them together.
+
+Recordings are saved in the Movies/RecNow folder on your phone, so your gallery app sees them as well.
 
 ## Permissions it asks for
 
