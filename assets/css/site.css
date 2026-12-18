@@ -216,6 +216,17 @@ svg.ico-grid { fill: currentColor; stroke: none; }
 .howto-card .hc-t { display: block; font-weight: 700; }
 .howto-card:hover .hc-t { color: var(--accent); }
 .howto-card .hc-d { display: block; margin-top: .25rem; color: var(--muted); font-size: var(--fs-sm); }
+/* 앱 페이지 「써 본 사람들」(data/reviews.toml). 카드가 아니라 왼쪽 선 하나 - 아래 how-to 카드와 겹쳐 보이지 않게. */
+.reviews { margin: 0 0 2rem; }
+.rv-list { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.rv { padding-left: .75rem; border-left: 2px solid var(--rule); }
+.rv p { margin: 0; }
+.rv-meta { color: var(--muted); font-size: var(--fs-sm); }
+.rv-stars { color: var(--fg); letter-spacing: .05em; margin-right: .25rem; }
+.rv .rv-t, .rv .rv-orig { margin-top: .25rem; }
+.rv-tr { color: var(--muted); font-size: var(--fs-sm); }
+.rv-orig { color: var(--muted); font-size: var(--fs-sm); }
+@media (max-width: 40rem) { .rv-list { grid-template-columns: 1fr; } }
 /* 사용법 레시피 허브(2026-12-18): 하고 싶은 일마다 카드 하나. 도식은 글자 없는 인라인 SVG라
    언어를 안 타고, 선·글자 색은 토큰을 따라 다크에서도 보인다. 좁은 폭에선 그림 왼쪽·글 오른쪽 한 줄. */
 .rcp-ask { font-weight: 700; font-size: var(--fs-lg); margin: 0 0 .75rem; }
