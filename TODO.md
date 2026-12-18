@@ -14,6 +14,8 @@
   - [x] 새 사용법 페이지: JoinEdit(사진으로 영상 1,600) · JoinPhoto(나란히 880) · JoinPDF · JoinSound
   - [x] 있던 사용법을 허브로: AudioJoin · RecNow · Where Is My Cursor · WidPass · Ivy To Do · Deep Breath · Jumpbar
   - [x] 빌드(0.163.2)·화면 확인 · 코드/UI 리뷰 반영
+- [ ] 배속 글 머지되면 JoinEdit 허브 speed 카드에 글 연결
+      `content/apps/joinedit/how-to/index.md` recipes 의 speed 에 `post: /blog/speed-up-video-iphone` (글이 main 에 없으면 빌드가 멈춘다).
 
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
