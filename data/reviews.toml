@@ -1,0 +1,84 @@
+# 앱 페이지 「써 본 사람들」 칸. 스토어에 실제로 달린 4~5점 리뷰만 손으로 골라 옮긴다(문장 고치지 않음).
+# 한 앱에 3개 이상일 때만 그 앱 페이지에 뜬다(layouts/partials/reviews.html). 평균·개수·JSON-LD 는 넣지 않는다.
+# 새 후보는 scripts/reviews.py 가 이 파일에 없는 id 만 찍어 준다. 키·빌드 CI 와 무관하게 로컬에서 받아 커밋한다.
+#   id      스토어 리뷰 id(중복 확인용)   rating  별점(4·5만)   store   appstore | googleplay
+#   flag    App Store 나라 국기(Play 는 나라를 안 줘서 비운다)   lang    원문 언어
+#   title·text  원문 그대로   text_<언어>  페이지 언어가 원문과 다를 때 보일 번역(제목+본문을 한 문장으로)
+# 작성자 이름은 옮기지 않는다.
+
+[[review]]
+  app = "joincut"
+  id = "ios:00000194-54c0-8b03-7259-8f2000000000"
+  rating = 5
+  store = "appstore"
+  flag = "🇨🇳"
+  lang = "zh"
+  date = "2026-11-17"
+  title = "非常无敌好用的合并软件"
+  text = "体验很好 界面简洁好用 合并速度非常快 非常推荐！！！"
+  text_en = "An unbeatable merging app. Great experience, a clean and easy interface, and merging is really fast. Highly recommend!!!"
+  text_ko = "정말 최고로 쓰기 좋은 합치기 앱. 사용감이 좋고 화면이 깔끔해서 쓰기 쉬워요. 합치는 속도도 정말 빨라요. 강력 추천!!!"
+  text_ja = "最強に使いやすい結合アプリ。使い心地がよく、画面がシンプルで使いやすい。結合もとても速い。すごくおすすめ！！！"
+
+[[review]]
+  app = "joincut"
+  id = "ios:00000194-54c0-8b03-7017-ddae00000000"
+  rating = 5
+  store = "appstore"
+  flag = "🇨🇳"
+  lang = "zh"
+  date = "2026-11-08"
+  title = "功能强大"
+  text = "非常好的软件，为功能付费我也是支持的。"
+  text_en = "Powerful. Really good software, and I'm happy to pay for the features."
+  text_ko = "기능이 강력해요. 정말 좋은 앱이고, 기능에 돈을 내는 것도 찬성이에요."
+  text_ja = "機能が充実。とても良いソフトで、機能にお金を払うのも賛成です。"
+
+[[review]]
+  app = "joincut"
+  id = "ios:00000194-54c0-8b03-703a-8fd000000000"
+  rating = 5
+  store = "appstore"
+  flag = "🇨🇳"
+  lang = "zh"
+  date = "2026-11-08"
+  title = "好👍"
+  text = "大道至简"
+  text_en = "Good 👍 Simplicity is the best."
+  text_ko = "좋아요 👍 단순함이 최고예요."
+  text_ja = "いいね👍 シンプルこそ最高。"
+
+[[review]]
+  app = "joincut"
+  id = "play:f60d0dad-373b-4acd-a01b-4a918ab773da"
+  rating = 5
+  store = "googleplay"
+  lang = "ko"
+  date = "2026-10-08"
+  text = "2개 합칠일이 많은데 정말 간단하게 합쳐져요."
+  text_en = "I often need to join two clips, and it merges them really simply."
+  text_ja = "2本つなぐことが多いけど、本当に簡単につながります。"
+
+[[review]]
+  app = "joincut"
+  id = "play:1dd3e247-4034-4b06-acad-0f681322a783"
+  rating = 5
+  store = "googleplay"
+  lang = "ko"
+  date = "2026-10-07"
+  text = "간단히 영상편집 할때 너무 편하고 좋아요"
+  text_en = "Really handy and nice for quick video edits."
+  text_ja = "ちょっとした動画編集にすごく便利で良いです。"
+
+[[review]]
+  app = "joincut"
+  id = "ios:00000194-54c0-8b03-5f93-c7b300000000"
+  rating = 5
+  store = "appstore"
+  flag = "🇰🇷"
+  lang = "ko"
+  date = "2026-08-29"
+  title = "영상 합칠 때 너무 편해요"
+  text = "아이무비 쓰다 불편해서 블로그 보고 이거 설치해봤는데 진짜 빨라요 ㅋ 처음엔 안 합쳐진 줄 알았는데 사진함 가니 이미 합쳐져 있더라고요!"
+  text_en = "So easy for merging videos. iMovie was a hassle, so I installed this after reading a blog post, and it's really fast lol. At first I thought it hadn't merged, but when I opened Photos it was already there!"
+  text_ja = "動画をつなぐのがすごく楽。iMovieが不便で、ブログを見て入れてみたら本当に速い笑。最初はつながっていないと思ったけど、写真アプリを開いたらもうできていました！"

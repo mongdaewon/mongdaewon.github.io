@@ -1,0 +1,24 @@
+{{- /* 앱 페이지 「써 본 사람들」. data/reviews.toml 에서 이 앱 것이 3개 이상일 때만 그린다(1~2개면 오히려 적어 보인다).
+     페이지 언어가 원문과 다르면 번역을 크게, 원문을 작게 lang 을 달아 둔다. 파일 순서 = 화면 순서(최신 먼저). */ -}}
+{{- $rs := where (hugo.Data.reviews.review | default slice) "app" . -}}
+{{- if ge (len $rs) 3 -}}
+{{- $lang := site.Language.Lang -}}
+<section class="reviews">
+  <h2 class="sec-h">{{ T "reviews_h" }}</h2>
+  <ul class="rv-list">
+    {{- range $rs }}
+    {{- $tr := cond (eq .lang $lang) "" (index . (printf "text_%s" $lang) | default "") }}
+    <li class="rv">
+      <p class="rv-meta"><span class="rv-stars" role="img" aria-label="{{ .rating }}/5">{{ strings.Repeat .rating "★" }}</span>
+        {{ with .flag }}{{ . }} {{ end }}{{ cond (eq .store "appstore") "App Store" "Google Play" }} · {{ (time.AsTime .date).Format (T "date_format") }}</p>
+      {{- if $tr }}
+      <p class="rv-t">{{ $tr }} <span class="rv-tr">{{ T "reviews_tr" }}</span></p>
+      <p class="rv-orig" lang="{{ .lang }}">{{ with .title }}{{ . }} {{ end }}{{ .text }}</p>
+      {{- else }}
+      <p class="rv-t" lang="{{ .lang }}">{{ with .title }}<b>{{ . }}</b> {{ end }}{{ .text }}</p>
+      {{- end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end -}}

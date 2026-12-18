@@ -55,7 +55,14 @@ content/
 
 등록 앱 목록은 `data/apps.toml`이 정본이다(여기에 적으면 낡는다).
 
-**앱 상세 페이지 콘텐츠 구조:** 아이콘·이름·1줄 킬링멘트(`params.tagline`)·배지 줄 → 3줄 혜택(본문) → 사용법 카드 → "Posts about X"(그 언어에 그 앱 글이 있을 때만) → 하단 받기 → 문의·처리방침. 본문은 기능 나열이 아니라 "사용자가 얻는 혜택" 중심으로 작성.
+**앱 상세 페이지 콘텐츠 구조:** 아이콘·이름·1줄 킬링멘트(`params.tagline`)·배지 줄 → 3줄 혜택(본문) → 써 본 사람들(리뷰, 있을 때만) → 사용법 카드 → "Posts about X"(그 언어에 그 앱 글이 있을 때만) → 하단 받기 → 문의·처리방침. 본문은 기능 나열이 아니라 "사용자가 얻는 혜택" 중심으로 작성.
+
+**사용법 = 레시피 허브**(2026-12-18 사용자, JoinCut 부터): how-to 페이지 맨 위에 「무엇을 하고 싶으세요?」 카드 격자. front matter `recipes`(`id`·`title`·`desc`·`post`)를 `howto.html`이 그린다.
+- 카드 그림은 `assets/recipes/<slug>/<id>.svg`(viewBox 240×100, 글자 없음, 인라인). 색은 클래스(`rcp-ln`·`rcp-fl`·`rcp-fg`·`rcp-bgf`·`rcp-on` …)로 토큰을 따라 다크에서도 보인다 - SVG 안에 색을 박지 않는다. 그림만 보고 무슨 일인지 알게 그린다. 파일이 없으면 빌드가 멈춘다.
+- `post`(블로그 경로)는 영어 글이 없으면 빌드가 멈추고, 그 언어 번역이 없으면 카드가 같은 페이지의 `## 제목 {#id}` 절로 간다. 그래서 **id 는 세 언어 본문에 다 같은 앵커로 둔다.** 클릭은 `cta_click`(`recipe_post`·`recipe_step` + `cta_app`).
+- 레시피는 앱으로 할 수 있는 일 전부, 블로그 글은 그중 검색량 있는 것만(`/google-keyword`). 검색량 0인 레시피는 페이지 절로 끝낸다.
+
+**스토어 리뷰 칸(선택):** `data/reviews.toml`에 고른 리뷰가 **3개 이상**인 앱만 앱 페이지에 「써 본 사람들」이 뜬다(`partials/reviews.html`). 4~5점만, 원문은 고치지 않고, 작성자 이름은 옮기지 않고, 칭찬만 잘라 붙이지 않는다(비판이 섞인 리뷰는 통째로 넣거나 뺀다). 페이지 언어와 원문 언어가 다르면 `text_<언어>` 번역을 크게, 원문을 작게 보인다. 평균 별점·개수·리뷰 JSON-LD 는 넣지 않는다(구글 자사 리뷰 구조화 데이터 정책). 새 후보는 `scripts/reviews.py [slug]`(ASC·Play API 키가 이 맥에만 있어 sandbox 밖 로컬 실행, 받아서 커밋 - 빌드 때 받지 않는다)가 toml 에 없는 id 만 찍는다. Play API 는 최근 7일, hub 는 0개와 실패를 구분 못 해 「모름」으로 찍힌다.
 
 **동작 데모(선택):** 번들에 `demo-<lang>.gif`(예: `demo-ko.gif`)를 두면 혜택 본문 옆(모바일은 위)에
 자동으로 붙는다. **언어가 맞는 파일이 없으면 아무것도 안 나온다** — 한국어 사파리 화면을 영어
@@ -217,7 +224,7 @@ layouts/
 ├── _default/baseof.html      # 뼈대(헤더 탭 + 언어/테마, main, 푸터, GA4, 테마 토글 스크립트)
 ├── _default/single.html      # 처리방침 등 단일 페이지
 ├── _default/gallery.html     # Jumpbar 키워드 갤러리 (layout: "gallery")
-├── _default/howto.html       # 앱 사용법 (content/apps/<slug>/how-to/)
+├── _default/howto.html       # 앱 사용법 (content/apps/<slug>/how-to/, recipes 카드 격자)
 ├── blog/list.html            # /blog/ 글 목록
 ├── blog/single.html          # 블로그 글 (제목+날짜 → 본문 → app: 있으면 앱 카드 + 같은 앱 다른 글)
 ├── index.html                # 홈 = partials/hub.html
@@ -231,6 +238,7 @@ layouts/
     ├── postlist.html         # 글 목록 한 벌 (블로그 목록·홈·앱 상세·글 끝 공용)
     ├── dlfoot.html           # 「Get X / X 받기」 + 배지 (앱 상세·사용법 끝)
     ├── appcard.html          # 블로그 글 끝 앱 카드
+    ├── reviews.html          # 앱 페이지 「써 본 사람들」 (data/reviews.toml, 3개 이상일 때만)
     ├── storebadges.html      # 스토어 배지 (순서 강제, 위 규칙 참조)
     ├── galleryicon.html      # 3x3 아이콘 (갤러리 제목 + 앱 상세 링크 공용)
     └── filter.html           # 목록 거르기 칸 (홈 앱·블로그 목록·갤러리 제목 줄 오른쪽, 폰은 제목 밑. 거르는 JS 는 baseof, 첫 입력에 cta_click `list_filter` 한 번)
