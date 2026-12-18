@@ -54,7 +54,7 @@ Tasks carried over from today keep their order on the Tomorrow list. Reorder the
 
 You don't have to do anything. A task you didn't check off moves to the next day by itself, so you never rewrite yesterday's list.
 
-A badge like **+1d** shows how many days a task has waited. On iPhone, iPad and Mac the badge is red, and from three days on the task turns red too, a sign to do it or drop it. Turn this off with **Highlight carried-over tasks** in Settings.
+A badge like **+1d** shows how many days a task has waited. The badge is red, and from three days on the task turns red too, a sign to do it or drop it. Turn this off with **Highlight carried-over tasks** in Settings.
 
 To do a finished task again, press and hold it and choose **Do again tomorrow** or **Do again today**. This works on past days in the History tab too.
 

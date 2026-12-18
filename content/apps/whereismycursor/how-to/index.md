@@ -27,7 +27,7 @@ recipes:
 
 ## Highlight your mouse cursor on Mac {#halo}
 
-1. Click the app's icon in the menu bar and turn on **Mouse Halo**.
+1. **Mouse Halo** is on from the start. If it is off, click the app's icon in the menu bar and turn it on.
 2. A bright ring now follows your cursor everywhere.
 3. To change it, choose **Settings…** from the same menu. Pick a circle, square, or rounded square, then set the color, size, thickness, opacity, and glow to suit the screen you're on.
 
@@ -61,7 +61,7 @@ Hold **Control** and the screen darkens except for the area around your pointer.
 
 ## Play a sound on every click {#click-sound}
 
-Turn on **Click Sound** in the menu bar menu. In **Settings…**, choose one of six built-in macOS system sounds and set the volume. Handy in recordings, where viewers can't see your finger press the trackpad.
+**Click Sound** is on from the start; you can turn it off or on in the menu bar menu. In **Settings…**, choose one of six built-in macOS system sounds and set the volume. Handy in recordings, where viewers can't see your finger press the trackpad.
 
 ## Turn it on and off with a shortcut {#shortcut}
 

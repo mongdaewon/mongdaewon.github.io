@@ -59,11 +59,11 @@ Open **Settings** and pick 720p or 1080p under **Resolution**. RecNow offers onl
 
 Free recordings stop at 10 minutes, and the video up to that point is saved. There is no limit on how many recordings you make.
 
-To record past 10 minutes, tap **Get Plus** in **Settings**. RecNow Plus is a one-time purchase, not a subscription, and **Restore purchase** brings it back on a new phone.
+To record past 10 minutes, open **Settings**; the Plus offer is at the top. Tap the price button (**… · one-time**). RecNow Plus is a one-time purchase, not a subscription, and **Restore purchase** brings it back on a new phone.
 
 ## Share or delete a recording {#share}
 
-1. Tap **Recordings** at the top of the home screen.
+1. Tap the **Recordings** icon (a film library) at the top right of the home screen.
 2. Tap a recording to play it, or use its **Share** and **Delete** buttons.
 3. To delete several at once, touch and hold one, select the others, and delete them together.
 

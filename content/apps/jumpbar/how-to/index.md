@@ -61,7 +61,7 @@ One site of your own is free. More sites need Plus.
 
 Open a site and tap **Add another keyword**. Put Wikipedia on `w`, `wk` and `wiki`, or a Korean site on both a Hangul initial and a Latin one, so you never switch keyboards mid-search. Any script works.
 
-Built-in sites take extra keywords too. Tap a row under **Built-in keywords** and add your own, say `y` instead of `yt`. The first extra keyword on a built-in site is free. More than that, or several keywords on a site you added yourself, needs Plus.
+Built-in sites take extra keywords too. Tap a row under **Built-in keywords** and add your own, say `y` instead of `yt`. One extra keyword, across all built-in sites, is free. More than that, or several keywords on a site you added yourself, needs Plus.
 
 ## Add ready-made keywords from the gallery {#gallery}
 
@@ -82,7 +82,7 @@ Put the shortcut on the Action button, a widget, Siri, or an automation. Your si
 
 Tap the eyes icon next to **Built-in keywords** and turn off the ones you don't need. Turned off ones leave the list and stop working in the address bar. To drop a single site, open it and tap **Stop using this one**.
 
-The starter set follows your language and your region, because those are not the same thing. Wikipedia opens in your language and Amazon opens in your country's store. Korean devices also get Naver, Namuwiki and Coupang. Japanese ones get Rakuten and Yahoo Chiebukuro, German ones get Kleinanzeigen, and Indian ones get Flipkart.
+The starter set follows your language and your region, because those are not the same thing. Wikipedia opens in your language and Amazon opens in your country's store. A Korean-language device also gets Naver and Namuwiki, and the Korea region adds Coupang. Other regions add their own, such as Rakuten in Japan, Kleinanzeigen in Germany and Flipkart in India.
 
 ## Free and Plus
 

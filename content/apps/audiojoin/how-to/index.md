@@ -18,7 +18,7 @@ recipes:
     desc: "Two tracks play together, each with its own volume."
   - id: speed
     title: "Speed up or slow down a clip"
-    desc: "From 0.5x to 2x, and the voice keeps its pitch."
+    desc: "From 0.5× to 2×, and the voice keeps its pitch."
   - id: gap
     title: "Add a pause between clips"
     desc: "Set the silence before or after any clip."
@@ -51,7 +51,7 @@ For a quick trim, drag the yellow grips at either end of a clip on the timeline.
 For a precise cut:
 
 1. Tap the clip, then tap **Trim in Detail**.
-2. Drag the yellow handles to the first and last word you want to keep. Tap **2x**, **4x** or **8x** to zoom in.
+2. Drag the yellow handles to the first and last word you want to keep. Tap **2×**, **4×** or **8×** to zoom in.
 3. Tap **Done**.
 
 The original file is not changed. More in [how to trim a voice memo on iPhone](/blog/trim-voice-memo-iphone/).
@@ -75,8 +75,8 @@ To move a clip to another track, hold it and drag it up or down, or tap **Move**
 ## Speed up or slow down a clip {#speed}
 
 1. Tap the clip.
-2. Tap the speed button next to **Trim in Detail** (it shows the current speed, like 1.0x).
-3. Pick a speed from 0.75x to 2x, or slide down to 0.5x. The pitch stays the same, so a voice does not sound like a chipmunk.
+2. Tap the speed button next to **Trim in Detail** (it shows the current speed, like 1.0×).
+3. Pick a speed from 0.75× to 2×, or slide down to 0.5×. The pitch stays the same, so a voice does not sound like a chipmunk.
 
 The clip gets shorter or longer on the timeline, and the clips after it follow.
 
@@ -98,7 +98,7 @@ Anyone can see where the silences are. Shortening them comes with AudioJoin Plus
 ## Get the sound from a video {#video}
 
 1. Tap **Get Sound from Videos** on the start screen, or **+** on a track and then **Sound from Videos**.
-2. Pick a video from Photos or Files. Only the sound comes in, as a new clip.
+2. Pick a video from Photos. Only the sound comes in, as a new clip. A video in Files works too: pick it with **Choose audio**.
 3. Trim it if you like, then save.
 
 ## Save as MP3 or WAV {#mp3}
