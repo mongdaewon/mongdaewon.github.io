@@ -15,6 +15,32 @@
   </div>
 
   <h1>{{ .Title }}</h1>
+
+  {{/* 레시피 허브(2026-12-18): front matter recipes 가 있는 사용법만. 카드 = 도식(assets/recipes/<앱>/<id>.svg) + 제목 + 한 줄.
+       그 언어에 글(post)이 있으면 글로, 없으면 이 페이지의 같은 id 절(## 제목 {#id})로 간다. */}}
+  {{ with .Params.recipes }}
+    <p class="rcp-ask">{{ T "recipe_ask" }}</p>
+    <ul class="rcp-grid">
+      {{ range . }}
+        {{ $svg := resources.Get (printf "recipes/%s/%s.svg" $slug .id) }}
+        {{ if not $svg }}{{ errorf "recipe thumbnail missing: assets/recipes/%s/%s.svg" $slug .id }}{{ end }}
+        {{ $post := "" }}
+        {{ with .post }}
+          {{ $post = site.GetPage . }}
+          {{/* 영어(기본 언어)에는 글이 꼭 있어야 한다 - 슬러그 오타를 빌드에서 잡는다. 다른 언어는 번역이 없으면 절로. */}}
+          {{ if and (not $post) (eq site.Language.Lang (index hugo.Sites 0).Language.Lang) }}{{ errorf "recipe %q: post %q not found" $.File.Path . }}{{ end }}
+        {{ end }}
+        <li><a class="rcp" href="{{ if $post }}{{ $post.RelPermalink }}{{ else }}#{{ .id }}{{ end }}"
+               data-ev="{{ if $post }}recipe_post{{ else }}recipe_step{{ end }}" data-app="{{ $a.name }}">
+          <span class="rcp-th">{{ $svg.Content | safeHTML }}</span>
+          <span class="rcp-t">{{ .title }}</span>
+          <span class="rcp-d">{{ .desc }}</span>
+          <span class="rcp-go">{{ if $post }}{{ T "recipe_read" }} →{{ else }}{{ T "recipe_steps" }} ↓{{ end }}</span>
+        </a></li>
+      {{ end }}
+    </ul>
+  {{ end }}
+
   <div>{{ .Content }}</div>
 
   {{ partial "dlfoot.html" $a }}

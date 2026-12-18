@@ -216,6 +216,34 @@ svg.ico-grid { fill: currentColor; stroke: none; }
 .howto-card .hc-t { display: block; font-weight: 700; }
 .howto-card:hover .hc-t { color: var(--accent); }
 .howto-card .hc-d { display: block; margin-top: .25rem; color: var(--muted); font-size: var(--fs-sm); }
+/* 사용법 레시피 허브(2026-12-18): 하고 싶은 일마다 카드 하나. 도식은 글자 없는 인라인 SVG라
+   언어를 안 타고, 선·글자 색은 토큰을 따라 다크에서도 보인다. 좁은 폭에선 그림 왼쪽·글 오른쪽 한 줄. */
+.rcp-ask { font-weight: 700; font-size: var(--fs-lg); margin: 0 0 .75rem; }
+.rcp-grid { list-style: none; padding: 0; margin: 0 0 2.5rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.rcp { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--rule); border-radius: var(--r);
+       overflow: clip; text-decoration: none; color: inherit; }
+.rcp:hover { border-color: var(--accent); }
+.rcp-th { display: block; background: var(--soft); }
+.rcp-dg { display: block; width: 100%; height: auto; }
+.rcp-dg .rcp-ln { stroke: var(--muted); }
+.rcp-dg .rcp-fl { fill: var(--muted); }
+.rcp-dg .rcp-tx { fill: var(--muted); font-family: var(--font); }
+.rcp-dg .rcp-fg { fill: var(--fg); font-family: var(--font); }
+.rcp-dg .rcp-bgf { fill: var(--bg); }
+.rcp-dg .rcp-on { fill: #fff; font-family: var(--font); }
+.rcp-dg .rcp-gif { fill: #a970ff; font-family: var(--font); }
+.rcp-t { display: block; padding: .75rem .75rem 0; font-weight: 700; line-height: 1.4; }
+.rcp:hover .rcp-t { color: var(--accent); }
+.rcp-d { display: block; padding: .25rem .75rem 0; color: var(--muted); font-size: var(--fs-sm); line-height: 1.5; }
+.rcp-go { display: block; margin-top: auto; padding: .5rem .75rem .75rem; color: var(--accent); font-size: var(--fs-sm); }
+@media (max-width: 40rem) {
+  .rcp-grid { grid-template-columns: 1fr; gap: .5rem; }
+  .rcp { display: grid; grid-template-columns: 7.5rem 1fr; grid-template-rows: auto 1fr auto; }
+  .rcp-th { grid-row: 1 / 4; display: flex; align-items: center; }
+  .rcp-t { padding-top: .5rem; }
+  .rcp-d { display: none; }
+  .rcp-go { padding-bottom: .5rem; }
+}
 /* how-to 상단 앱 줄: 아이콘·이름 왼쪽, 배지 오른쪽. 좁으면 배지가 아래로 내려간다. */
 .howto-head { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
 .app-ico.ico-sm { width: 40px; height: 40px; border-radius: 10px; }

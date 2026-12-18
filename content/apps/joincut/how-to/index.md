@@ -1,48 +1,116 @@
 ---
 title: "How to Use JoinCut"
-description: "Split a video and keep the parts you want, join several videos, trim precisely, and export losslessly or as a GIF."
+description: "Everything you can do with JoinCut, one recipe at a time: cut out the middle of a video, keep only the parts you want, join whole videos or parts of several, merge dashcam clips, save parts separately, and export a GIF."
 layout: "howto"
+recipes:
+  - id: cut-middle
+    title: "Cut out the middle of a video"
+    desc: "Keep the part before and after, drop the bit in between."
+    post: /blog/trim-video-iphone
+  - id: keep-parts
+    title: "Keep only the parts you want"
+    desc: "Mark several parts of one video and join just those."
+  - id: merge-whole
+    title: "Join whole videos into one"
+    desc: "Back to back, in the order you pick."
+    post: /blog/merge-videos-iphone-without-losing-quality
+  - id: parts-from-several
+    title: "Join parts of several videos"
+    desc: "Pick a part from each video and make one clip."
+  - id: dashcam
+    title: "Merge dozens of dashcam clips in order"
+    desc: "Clips from Files line up by file name."
+  - id: mixed-formats
+    title: "Join videos in different formats"
+    desc: "Only the odd one is converted, the rest stay untouched."
+  - id: save-separately
+    title: "Save each part as its own file"
+    desc: "One video in, several clips out."
+  - id: gif
+    title: "Turn a video into a GIF"
+    desc: "Pick a size and speed, then save."
+    post: /blog/video-to-gif-iphone
+  - id: mkv
+    title: "Open and join MKV files"
+    desc: "Play them on iPhone without re-encoding."
+    post: /blog/open-mkv-files-on-iphone
 ---
 
-**JoinCut - Lossless Video Merge**
+**JoinCut - Lossless Video Merge** cuts and joins videos without re-encoding them, so what you save looks exactly like the original. Pick what you want to do above, or read the steps below.
 
-Cut one video into pieces, keep the ones you want, and join them back into a single video, without re-encoding.
+## Cut out the middle of a video {#cut-middle}
 
-## Keep only the parts you want
+1. Tap **Choose from Photos** and pick the video, then tap **Trim** (the scissors) next to it.
+2. Drag the yellow handles around the first part you want to keep.
+3. Tap **Add segment**, set the handles around the part after the bit you want to drop, and tap the check mark.
+4. Tap **Merge into one**. The two parts are joined and the middle is gone.
 
-Split a video into several sections and select the ones worth keeping. The sections you chose are joined, in the order you set, into one clean video.
+For a cut at the start or end only, the Photos app is enough. See [how to trim a video on iPhone](/blog/trim-video-iphone/).
 
-## Reorder and adjust sections
+## Keep only the parts you want {#keep-parts}
 
-Drag sections to reorder them, and add or remove them at any time. To move a whole selection without changing its length, press and hold it on the minimap and drag.
+Do the same as above, but tap **Add segment** once for every part you want to keep. The parts you chose are joined, in the order you set, into one clean video.
 
-## Fine-tune each cut
+- Drag a part's card to change the order. Add or remove parts at any time.
+- To move a whole part without changing its length, press and hold it on the minimap and drag.
+- Zoom the strip in when a cut has to land on a precise moment. Undo and redo go back up to 30 steps.
 
-The touch trimmer zooms in and comes with a minimap, so you can land the cut exactly where you want. Undo and redo any edit, up to 30 steps back.
+## Join whole videos into one {#merge-whole}
 
-## Join several whole videos
+1. Tap **Choose from Photos** and pick the videos in the order you want them. They are numbered as you pick.
+2. To change the order, touch and hold a video and drag it.
+3. Check for the green line **No re-encoding · original quality**, then tap **Merge into one**.
 
-Pick several videos instead of one and they are joined back to back, in the order you picked them. Formats that match are joined losslessly. When one differs, JoinCut usually converts only that video to match the largest one, and the rest keep their original quality.
+Step-by-step with pictures: [how to combine videos on iPhone without losing quality](/blog/merge-videos-iphone-without-losing-quality/), or [on Android](/blog/combine-videos-android/).
 
-A warning sign marks the videos that will be converted, and the line above the buttons says how many there are, so you can remove one before you save.
+## Join parts of several videos {#parts-from-several}
+
+1. Pick all the videos, as above.
+2. Tap **Trim** next to each video and keep only the part you want from it. Use **Add segment** to keep more than one part.
+3. Tap **Merge into one**. Only the parts you kept are joined, in the order of the list.
+
+## Merge dozens of dashcam clips in order {#dashcam}
+
+1. Copy the clips into the Files app, then tap **Choose from Files** and select all the clips from one trip.
+2. Videos from Files come in sorted by file name. Dashcam file names start with the recording time, so the list is already in the order they were recorded. If it is not, tap the sort button (the up and down arrows) and sort by name.
+3. Tap **Merge into one**.
+
+Clips from Photos keep the order you picked them in. The sort button also sorts by date created or length. More in [how to merge dashcam videos into one](/blog/merge-videos-iphone-without-losing-quality/).
+
+## Join videos in different formats {#mixed-formats}
+
+Videos whose formats match are joined losslessly. When one differs, JoinCut usually converts only that video to match the largest one, and the rest keep their original quality.
+
+A warning sign marks each video that will be converted, and the line above the buttons says how many there are. Remove one before you save if you would rather keep everything untouched.
+
+## Save each part as its own file {#save-separately}
+
+1. Set the parts you want with **Trim** and **Add segment**.
+2. Tap **...** next to **Merge into one** and choose **Save separately**. Each part is saved as its own video.
+
+Saving parts separately comes with JoinCut Plus.
+
+## Turn a video into a GIF {#gif}
+
+1. Pick the video and keep the part you want, as above.
+2. Tap **...** next to **Merge into one** and choose **Export GIF**.
+3. Pick a size and a speed, then save the GIF.
+
+Free GIFs carry a small watermark. See [how to turn a video into a GIF on iPhone](/blog/video-to-gif-iphone/).
+
+## Open and join MKV files {#mkv}
+
+MKV files open as well, not just MP4 and MOV. Pick one in the Files app the same way, and nothing is re-encoded.
+
+There is a rule. The video has to be H.264 or HEVC, and the audio has to be AAC, AC-3 or MP3. A file outside that rule is not opened at all, and JoinCut tells you which part to change. If only the audio is the problem, convert just the audio to AAC and leave the picture untouched. AVI is not supported. More in [how to play MKV files on iPhone](/blog/open-mkv-files-on-iphone/).
 
 ## Bring videos in and save them out
 
 Choose videos from Photos or from Files, or drag them in from Finder on a Mac or from Files on an iPad.
 
-On iPhone, iPad and Mac, videos from Files come in sorted by file name, so clips named by recording time, like dashcam clips, line up in the order they were recorded. Videos from Photos keep the order you picked them in. To reorder the whole list at once, tap the sort button (the up and down arrows) and sort by name, date created or length.
-
 You can also start from another app. On iPhone and iPad, share a video from the Files app and choose JoinCut. It takes one video at a time. On Android, share one or several videos to JoinCut.
 
-The first time you save, JoinCut asks where: Photos (the gallery on Android) or Files. Files lets you pick a folder each time. JoinCut remembers your choice, and you can change it in the **...** menu next to the save button. On a Mac, you always pick the folder. You can also export as a GIF.
-
-## Open MKV files too
-
-MKV files open as well, not just MP4 and MOV. Pick one in the Files app the same way, and nothing is re-encoded.
-
-There is a rule. The video has to be H.264 or HEVC, and the audio has to be AAC, AC-3 or MP3. A file outside that rule is not opened at all, and JoinCut tells you which part to change. If only the audio is the problem, convert just the audio to AAC and leave the picture untouched.
-
-AVI is not supported.
+The first time you save, JoinCut asks where: Photos (the gallery on Android) or Files. Files lets you pick a folder each time. JoinCut remembers your choice, and you can change it in the **...** menu next to the save button. On a Mac, you always pick the folder.
 
 ## Why lossless matters
 
