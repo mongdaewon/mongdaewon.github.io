@@ -9,8 +9,13 @@
 - [x] 앱 페이지 스토어 리뷰 칸 + 리뷰 받아 오는 스크립트
       `data/reviews.toml`(고른 4~5점, 번역 포함) + `scripts/reviews.py`(ASC·Play·hub 로 새 리뷰 후보 출력). 4~5점 3개 이상인 앱만.
 - [x] 빌드·화면(데스크톱·폰 폭, 라이트·다크) 확인
-- [ ] 다음 앱에 복사: JoinEdit(사진으로 영상 1,600) · JoinPhoto(나란히 880) · JoinPDF
-      12/18 검색량: JoinCut 새 레시피 3개는 0 → 페이지 절. 표는 이 세션 대화와 커밋 메시지.
+- [x] 나머지 앱 허브 (2026-12-18 사용자 "할 수 있는 건 다", 브랜치 feat/recipe-hubs)
+      할 일 4개 미만인 앱은 허브 없이 둔다. 앱마다 en·ko·ja, 버튼 이름은 앱 문자열 그대로, 도식은 assets/recipes/<slug>/.
+  - [x] 새 사용법 페이지: JoinEdit(사진으로 영상 1,600) · JoinPhoto(나란히 880) · JoinPDF · JoinSound
+  - [x] 있던 사용법을 허브로: AudioJoin · RecNow · Where Is My Cursor · WidPass · Ivy To Do · Deep Breath · Jumpbar
+  - [x] 빌드(0.163.2)·화면 확인 · 코드/UI 리뷰 반영
+- [ ] 배속 글 머지되면 JoinEdit 허브 speed 카드에 글 연결
+      `content/apps/joinedit/how-to/index.md` recipes 의 speed 에 `post: /blog/speed-up-video-iphone` (글이 main 에 없으면 빌드가 멈춘다).
 
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
