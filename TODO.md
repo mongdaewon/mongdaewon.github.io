@@ -15,6 +15,13 @@
   - [x] 있던 사용법을 허브로: AudioJoin · RecNow · Where Is My Cursor · WidPass · Ivy To Do · Deep Breath · Jumpbar
   - [x] 빌드(0.163.2)·화면 확인 · 코드/UI 리뷰 반영
 
+## JoinCut 사용법을 캡처 설명서로 (2026-12-18 사용자, 시범)
+레시피 절마다 단계별 앱 화면 + 빨간 박스·번호(일본 설명서 느낌), en·ko·ja. 한 달 뒤 월간 리뷰에서 recipe_step·store 클릭을 보고 다른 앱으로 넓힐지 정한다.
+- [x] 촬영 스크립트 `scripts/howto-shots/joincut.sh` (ios-joincut 데모 장면 + AXe, 언어별 라벨로 좌표)
+- [x] 장면별 표시 정의·annotate 로 그리기 (ja 는 히라기노 글꼴)
+- [x] 9개 절 본문에 figure 넣기 (en·ko·ja, 단계 번호 = 그림 번호)
+- [ ] 빌드·화면(폰 폭·다크) 확인, 리뷰, 배포 확인
+
 ## 블로그 새 글 (하루 1개, 2026-11-17 우버서제스트 미국 검색량)
 글 하나 = 그날 키워드로 `/google-keyword` 재확인 → 앱 레포 기능·스크린샷 대조 → 발행·색인·월간 리뷰 기준선.
 - [ ] 경쟁 앱 비교 글 후보 고르기 @12/1
