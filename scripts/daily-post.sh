@@ -15,29 +15,18 @@ S=$HOME/.cache/mongdaewon-daily-post; mkdir -p "$S"
 today=$(TZ=Asia/Seoul date +%F)
 report=$S/$today-report.txt
 
-# 「Paseo 에서 열기」 버튼 — 이 일정 세션으로 간다(텔레그램은 paseo:// 를 못 실어 https 중계 페이지, my-wiki ops/mac-remote.md).
-btn() {
-  local u="https://cdn.mongdaewon.com/pgo-1fc5d8bc54ef.html?p=mongdaewon"
-  [[ ${PASEO_WORKSPACE_ID:-} =~ ^wks_[0-9a-f]{16}$ ]] && u="https://cdn.mongdaewon.com/pgo-1fc5d8bc54ef.html?w=$PASEO_WORKSPACE_ID"
-  printf '{"inline_keyboard":[[{"text":"Paseo에서 이 세션 열기","url":"%s"}]]}' "$u"
-}
-tg() {  # 텔레그램 한 통(키체인 retro-telegram, 개인 자동화와 같은 봇). $2 = reply_markup(선택)
-  curl -s -o /dev/null "https://api.telegram.org/bot$(security find-generic-password -s retro-telegram -a token -w)/sendMessage" \
-    --data-urlencode "chat_id=$(security find-generic-password -s retro-telegram -a chat -w)" --data-urlencode "text=$1" \
-    ${2:+--data-urlencode "reply_markup=$2"}
-}
+tg() { "$HOME/.agents/scripts/telegram.sh" "$@" >/dev/null; }   # 텔레그램 한 통. 앞에 --button 을 주면 이 일정 세션을 여는 버튼이 붙는다
 
 if [[ "${1:-}" == --post ]]; then
   if [[ -n "$(git -C "$W" log origin/main..HEAD --oneline 2>/dev/null)" ]]; then
     echo "$today" > "$S/done"
-    tg "📝 블로그 초안 ($(git -C "$W" branch --show-current))
+    tg --button "📝 블로그 초안 ($(git -C "$W" branch --show-current))
 $(cat "$report" 2>/dev/null || echo '(보고 파일 없음)')
 
-배포: 버튼으로 이 세션을 열고 「오늘 글 배포」" "$(btn)"
-    echo "ok: 텔레그램 보냄"
+배포: 버튼으로 이 세션을 열고 「오늘 글 배포」" && echo "ok: 텔레그램 보냄" || echo "ok: 초안 커밋됨, 텔레그램은 못 보냄"
   else
-    tg "블로그 초안 실패: 커밋 없음 (시도 $(rg -c "^$today$" "$S/tries" 2>/dev/null)/2)
-$(tail -c 600 "$report" 2>/dev/null)" "$(btn)"
+    tg --button "블로그 초안 실패: 커밋 없음 (시도 $(rg -c "^$today$" "$S/tries" 2>/dev/null)/2)
+$(tail -c 600 "$report" 2>/dev/null)"
     echo "fail: 커밋 없음 — 실패 알림 보냄"; exit 1
   fi
   exit 0
@@ -48,8 +37,9 @@ if [[ "${2:-}" != --force ]]; then
   [[ "$(cat "$S/done" 2>/dev/null)" == "$today" ]] && { echo "SKIP: 오늘 이미 끝남"; exit 0; }
   tries=$(rg -c "^$today$" "$S/tries" 2>/dev/null || echo 0)
   if (( tries >= 2 )); then
-    [[ -f "$S/failed-$today" ]] || { touch "$S/failed-$today"; tg "블로그 초안 오늘 두 번 실패 — 내일로. 세션 기록은 Paseo 목록에" "$(btn)"; }
-    echo "SKIP: 오늘 두 번 실패"; exit 0
+    echo "SKIP: 오늘 두 번 실패"
+    [[ -f "$S/failed-$today" ]] || { touch "$S/failed-$today"; tg --button "블로그 초안 오늘 두 번 실패 — 내일로. 세션 기록은 Paseo 목록에"; }
+    exit 0
   fi
 fi
 echo "$today" >> "$S/tries"; rm -f "$report"
