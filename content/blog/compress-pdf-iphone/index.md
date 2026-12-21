@@ -64,3 +64,5 @@ Compress is free, with no ads and no sign-in. Saving a PDF of up to 5 pages is f
 No. Online PDF compressors upload your file to their server. JoinPDF compresses it on your iPhone, and the PDF goes only where you save or share it.
 
 Need to put several PDFs into one before you send it? See [how to combine PDF files on iPhone](/blog/combine-pdf-files-iphone/).
+
+Need to sign it first? See [how to sign a PDF on iPhone](/blog/sign-pdf-iphone/).
