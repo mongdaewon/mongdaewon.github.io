@@ -1,17 +1,17 @@
 ---
-title: "How to Make a Slideshow on iPhone (With Music, Saved as a Video)"
-description: "How to make a slideshow on iPhone: select photos in the Photos app, tap More, then Start Slideshow, and save it as a video from Share. To set the order, the time for each photo and the music, use JoinEdit."
+title: "How to Make a Slideshow on iPhone (and Save It as a Video)"
+description: "How to make a slideshow on iPhone: select photos in the Photos app, tap More, then Start Slideshow, and save it as a video from Share. To set the order and the time for each photo and add music, use a video editor like JoinEdit."
 date: 2026-12-23
 app: joinedit
 ---
 
-To make a slideshow on iPhone, open the Photos app, tap **Select**, pick your photos, tap the More button (**...**) and tap **Start Slideshow**. You can add a song, change the seconds per photo, and save the slideshow as a video, all without installing anything.
+To make a slideshow on iPhone, open the Photos app, tap **Select**, pick your photos, tap the More button (**...**) and tap **Start Slideshow**. You can change the seconds per photo, play a song with it, and save the slideshow as a video from the Share menu. There is nothing to install.
 
 If you want to choose the order, show some photos longer than others, or make a wide video for a TV or YouTube, use a video editor. Both ways are below.
 
 ## How to make a slideshow in the Photos app
 
-These steps are from iOS 27. Button names can differ on older versions.
+These steps are from iOS 27. On an older version, the menu may look different or be missing.
 
 1. Open Photos, tap **Library**, tap **Select** and tap each photo you want.
 2. Tap the More button (**...**) at the top, then **Start Slideshow**. It starts playing right away.
@@ -28,7 +28,7 @@ These steps are from iOS 27. Button names can differ on older versions.
 
 To make a slideshow from an album, open the album, tap the More button and tap **Start Slideshow**.
 
-When we tried it, the photos played in library order, not in the order we tapped them, and the saved video was vertical with the phone held upright. We saved ours without a song.
+When we tried it, the photos played in library order, not in the order we tapped them, and the saved video was vertical with the phone held upright. We saved ours without a song, so if you add one, play the saved video to check that the music is in it.
 
 ## How to make a video with pictures and music on iPhone
 
@@ -39,6 +39,8 @@ We make [JoinEdit](/apps/joinedit/), a video editor that also takes photos. Each
 3. Tap the small transition button between two photos, pick **Dissolve**, then tap **Between all clips** to use it for the whole slideshow.
 4. Tap **Music** in the bottom toolbar (swipe it to the left if you don't see it). Tap ▶ to listen, then **Use**.
 5. Tap **Export** at the top right. The slideshow is saved to Photos as a video.
+
+The pictures below show a wide (16:9) project. A new project starts out vertical, and you can change that at any time.
 
 <div class="shots">
 <figure><img src="joinedit-pick.jpg" alt="Photo picker with five photos numbered in order and the check mark button marked 1 in red" width="600" height="612" loading="lazy"><figcaption>1. Tap photos in order, then the check mark</figcaption></figure>
@@ -73,6 +75,6 @@ For a quick slideshow to play at home, use Photos. JoinEdit is worth it when the
 
 ## Is it free?
 
-The Photos app comes with your iPhone, so its slideshows cost nothing. JoinEdit has no ads and no watermark, and free saves videos up to 1 minute long. At 3 seconds each, that is about 20 photos. A longer slideshow asks whether to export the first minute only or get JoinEdit Plus, a yearly plan or a one-time lifetime purchase.
+The Photos app comes with your iPhone, so its slideshows cost nothing. JoinEdit has no ads and no watermark, and free keeps one project and saves videos up to 1 minute long. At 3 seconds each, that is about 20 photos. A longer slideshow asks whether to export the first minute only or get JoinEdit Plus, a yearly plan or a one-time lifetime purchase.
 
 JoinEdit is on iPhone and Android. If you want all the photos in one still picture instead of a video, see [how to combine photos on iPhone](/blog/combine-photos-iphone/).
