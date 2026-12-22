@@ -15,7 +15,7 @@ S=$HOME/.cache/mongdaewon-daily-post; mkdir -p "$S"
 today=$(TZ=Asia/Seoul date +%F)
 report=$S/$today-report.txt
 
-tg() { "$HOME/.agents/scripts/telegram.sh" "$@" >/dev/null; }   # 텔레그램 한 통. 앞에 --button 을 주면 이 일정 세션을 여는 버튼이 붙는다
+tg() { "$HOME/.agents/scripts/telegram.sh" --report mint "$@" >/dev/null; }   # 보고는 mint 보고함으로(일일 보고가 묶어 보냄, 2026-12-22). 급한 호출은 telegram.sh 를 바로 부른다
 
 if [[ "${1:-}" == --post ]]; then
   if [[ -n "$(git -C "$W" log origin/main..HEAD --oneline 2>/dev/null)" ]]; then
