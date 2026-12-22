@@ -1,11 +1,11 @@
 #!/bin/bash
-# 월·수·금 한 편 블로그 새 글 초안을 Paseo 일정 에이전트가 쓰고 텔레그램으로 알린다. push(=배포)는 하지 않는다.
-# Paseo 일정 「mongdaewon 블로그 초안」(월수금 9시 KST, cwd = 초안 worktree)이 에이전트를 띄우면, 에이전트가
+# 월·수·금 한 편 블로그 새 글 초안을 Paseo 일정 에이전트가 쓰고 mint 보고함으로 알린다. push(=배포)는 하지 않는다.
+# Paseo 일정 「mongdaewon 블로그 초안」(월수금 7시 KST, cwd = 초안 worktree)이 에이전트를 띄우면, 에이전트가
 #   1) scripts/daily-post.sh --prompt   앞 단계(worktree 를 오늘 브랜치로) + 지시문 출력. 오늘 할 일이 없으면 SKIP 한 줄
 #   2) 지시대로 초안을 쓰고
-#   3) scripts/daily-post.sh --post     결과 확인·텔레그램(이 세션으로 가는 Paseo 버튼)
-# 하루 한 번 돈다(SKIP 세션도 목록에 남아 재시도 회차를 두지 않았다). 실패하면 그 세션을 열어 이어서 시키거나 --prompt --force 로 다시.
-# 세션은 Paseo 목록에 남는다(일정 --no-archive-on-finish) — 이어서 「오늘 글 배포」 같은 걸 시킨다. 이전 방식(launchd + claude -p)은 2026-12-02 에 옮겼다.
+#   3) scripts/daily-post.sh --post     결과 확인·mint 보고함
+# 하루 한 번 돈다. 실패하면 이 레포에 새 세션을 띄워 --prompt --force 로 다시.
+# 세션은 끝나면 보관된다(2026-12-22). 배포·수정은 mint 에서 답하면 mint 가 이 레포에 새 세션을 띄운다(mint/AGENTS.md 「결재함」). 이전 방식(launchd + claude -p)은 2026-12-02 에 옮겼다.
 #   scripts/daily-post.sh --prompt [--force]   --force 는 오늘 이미 했어도 다시
 set -uo pipefail
 export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/local/bin:$PATH"
@@ -23,7 +23,7 @@ if [[ "${1:-}" == --post ]]; then
     tg --button "📝 블로그 초안 ($(git -C "$W" branch --show-current))
 $(cat "$report" 2>/dev/null || echo '(보고 파일 없음)')
 
-배포: 버튼으로 이 세션을 열고 「오늘 글 배포」" && echo "ok: 텔레그램 보냄" || echo "ok: 초안 커밋됨, 텔레그램은 못 보냄"
+결재: mint 에서 「배포」 또는 고칠 곳" && echo "ok: mint 보고함에 씀" || echo "ok: 초안 커밋됨, 보고함에는 못 씀"
   else
     tg --button "블로그 초안 실패: 커밋 없음 (시도 $(rg -c "^$today$" "$S/tries" 2>/dev/null)/2)
 $(tail -c 600 "$report" 2>/dev/null)"
@@ -38,7 +38,7 @@ if [[ "${2:-}" != --force ]]; then
   tries=$(rg -c "^$today$" "$S/tries" 2>/dev/null || echo 0)
   if (( tries >= 2 )); then
     echo "SKIP: 오늘 두 번 실패"
-    [[ -f "$S/failed-$today" ]] || { touch "$S/failed-$today"; tg --button "블로그 초안 오늘 두 번 실패 — 내일로. 세션 기록은 Paseo 목록에"; }
+    [[ -f "$S/failed-$today" ]] || { touch "$S/failed-$today"; tg --button "블로그 초안 오늘 두 번 실패 — 내일로"; }
     exit 0
   fi
 fi
@@ -66,6 +66,6 @@ ${drafts:-   (없음)}
    첫 문장에서 답하기, 옆 글과 서로 링크, front matter date: $today. 독자용 글이므로 content-style README 를 먼저 읽는다.
 3. hugo --gc --minify 로 빌드가 되는지 본다.
 4. TODO.md 는 건드리지 않는다(항목은 배포할 때 지운다 - 안 머지된 초안끼리 같은 줄을 지워 충돌하지 않게). 바뀐 파일만 골라 커밋한다.
-5. 한국어 5줄 이내(제목 / 경로(/blog/<slug>/) / 그림 수 / 사람이 확인할 점)를 $report 에 쓴다. 텔레그램으로 그대로 간다.
+5. 한국어 5줄 이내(제목 / 경로(/blog/<slug>/) / 그림 수 / 사람이 확인할 점)를 $report 에 쓴다. mint 보고함으로 그대로 간다.
 6. 마지막으로 bash $R/scripts/daily-post.sh --post 를 실행하고 그 출력 한 줄을 답 끝에 붙인다.
 EOF

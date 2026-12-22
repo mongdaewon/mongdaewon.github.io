@@ -65,8 +65,8 @@ en 은 루트, ko `/ko/`, ja `/ja/`(`defaultContentLanguageInSubdir = false`). �
 - 성과는 GA4: 페이지뷰 `page_location`, 설치 클릭 `cta_click`(`store_ios`·`store_android` + `cta_app`). 블로그로 들어가는 클릭은 `nav_blog` + `home_blog`(2026-10-02 전 `nav_blog` 와 비교할 땐 둘을 더한다).
 - RSS 는 꺼져 있다(`disableKinds`). 열려면 블로그 섹션에만 `outputs` 를 준다.
 
-**월·수·금 자동 초안**: Paseo 일정 「mongdaewon 블로그 초안」(월수금 9시)이 `scripts/daily-post.sh --prompt`(sandbox 밖) → 지시대로 worktree `../mongdaewon-daily` 의 `post/<날짜>` 브랜치에 TODO 「블로그 새 글」의 오늘 이하 가장 이른 항목을 써서 커밋 → `--post` 가 텔레그램(이 세션으로 가는 Paseo 버튼)을 보낸다. push 는 하지 않는다. 동작·다시 돌리기(`--force`)는 스크립트 머리 주석.
-- **배포는 사람이** 「오늘 글 배포」로: 그 브랜치를 main 에 머지 → 그 글의 TODO 항목을 main 에서 지움 → push. 초안은 TODO 를 건드리지 않는다(안 머지된 초안 둘이 같은 줄을 지워 충돌한다). 안 머지된 `post/*` 가 여럿이면 다 보여 주고 묻는다.
+**월·수·금 자동 초안**: Paseo 일정 「mongdaewon 블로그 초안」(월수금 7시)이 `scripts/daily-post.sh --prompt`(sandbox 밖) → 지시대로 worktree `../mongdaewon-daily` 의 `post/<날짜>` 브랜치에 TODO 「블로그 새 글」의 오늘 이하 가장 이른 항목을 써서 커밋 → `--post` 가 mint 보고함에 쓴다(세션은 보관된다). push 는 하지 않는다. 동작·다시 돌리기(`--force`)는 스크립트 머리 주석.
+- **배포는 사람이** mint 결재함(또는 이 레포 세션)에서 「배포」로. mint 가 새 세션을 띄워 맡긴다: 그 브랜치를 main 에 머지 → 그 글의 TODO 항목을 main 에서 지움 → push. 초안은 TODO 를 건드리지 않는다(안 머지된 초안 둘이 같은 줄을 지워 충돌한다). 안 머지된 `post/*` 가 여럿이면 다 보여 주고 묻는다.
 - 색인이 병목이라 월수금으로 줄여 두었다. GSC 「노출 있고 클릭 0」 글감은 `scripts/gsc-zero-click.sh`.
 - 색인 요청은 `gsc-index.mjs --enqueue <url>` 로 공용 대기열에 넣는다(`/index-request`).
 
