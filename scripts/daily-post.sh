@@ -24,6 +24,11 @@ if [[ "${1:-}" == --post ]]; then
 $(cat "$report" 2>/dev/null || echo '(보고 파일 없음)')
 
 결재: mint 에서 「배포」 또는 고칠 곳" && echo "ok: mint 보고함에 씀" || echo "ok: 초안 커밋됨, 보고함에는 못 씀"
+  elif head -1 "$report" 2>/dev/null | rg -q '^거름'; then   # 최종 판단을 통과한 주제가 없는 날은 실패가 아니다
+    echo "$today" > "$S/done"
+    tg "블로그 초안 없음 ($today)
+$(cat "$report")"
+    echo "ok: 거른 이유만 보고"
   else
     tg --button "블로그 초안 실패: 커밋 없음 (시도 $(rg -c "^$today$" "$S/tries" 2>/dev/null)/2)
 $(tail -c 600 "$report" 2>/dev/null)"
@@ -64,6 +69,8 @@ cat <<EOF
 ${drafts:-   (없음)}
    남은 항목이 없으면 $R/scripts/gsc-zero-click.sh 로 노출 있고 클릭 0 인 검색어를 보고, 그것도 마땅치 않으면
    /google-keyword 로 우리 앱이 답하는 새 질문 하나를 고른다(기존 글과 의도가 겹치면 안 된다).
+   고른 주제는 ~/repository/marketing/team/지식/README.md 「최종 판단」으로 거른다. 걸리면 다음 주제로 바꾸고, 맞는 주제가 없으면
+   글을 쓰지 않고 $report 첫 줄을 「거름: 주제와 이유」로 적은 뒤 6번으로 간다. 앱과 웹 중 무엇을 앞에 둘지도 거기 소득 기준을 따른다.
 2. AGENTS.md 블로그 절 규칙대로 쓴다: 키워드 확인, 앱 레포로 사실·무료 범위 확인, 단계마다 빨간 박스 캡처(공용 시뮬레이터 잠금),
    첫 문장에서 답하기, 옆 글과 서로 링크, front matter date: $today. 독자용 글이므로 content-style README 를 먼저 읽는다.
 3. hugo --gc --minify 로 빌드가 되는지 본다.
