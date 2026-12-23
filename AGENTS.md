@@ -60,7 +60,7 @@ en 은 루트, ko `/ko/`, ja `/ja/`(`defaultContentLanguageInSubdir = false`). �
 - 검색 의도 하나 = 글 하나. 같은 의도의 키워드는 기존 글이 맡고, 반대로 한 글이 모든 키워드를 잡으려 하거나 분량을 일부러 늘리지 않는다. 첫 1~2문장이 제목의 질문에 바로 답한다. 제목·소제목은 자동완성에 실제로 나오는 질문. FAQ 는 자동완성에 나오고 앱 레포로 확인한 것만.
 - 같은 앱·옆 질문 글끼리 본문에서 링크한다(새 글에서 2개 안팎, 옆 글에서 1개 이상).
 - ⚠️ 앱 기능은 앱 레포(`app-listing.md`·`AGENTS.md`)와 대조하고 없는 사양은 지어내지 않는다 - how-to 는 앱 릴리스보다 늦어 낡아 있을 수 있다(보이면 같이 고친다). 가격·무료 한도는 앱 `PurchaseManager` 상수로 보고 `rg -n -i 'plus|free|lifetime' content/blog content/apps/<slug>` 로 다른 글도 맞춘다.
-- **한국어판**은 네이버 블로그 발행 글(`marketing/blog.naver.com.*/발행한 글`)과 주제가 안 겹치고 `/google-keyword` 한국어(ko·2410)에 수요가 있을 때만. 겹치는 글은 구글에서 서로 경쟁한다. 직역 말고 제목·소제목·FAQ 를 한국어 검색어로, 한국 사정에 맞게, 앱 화면은 한국어로, 존댓말. 네이버 글 문장을 옮기지 않는다. 화면 파일은 `이름.ko.jpg`.
+- **한국어판**은 네이버 블로그 발행 글(`marketing/channels/blog.naver.com.*/발행한 글`)과 주제가 안 겹치고 `/google-keyword` 한국어(ko·2410)에 수요가 있을 때만. 겹치는 글은 구글에서 서로 경쟁한다. 직역 말고 제목·소제목·FAQ 를 한국어 검색어로, 한국 사정에 맞게, 앱 화면은 한국어로, 존댓말. 네이버 글 문장을 옮기지 않는다. 화면 파일은 `이름.ko.jpg`.
 - **일본어판**은 `/google-keyword` 일본(ja·2392)으로 구성을 다시 짠다(영어 의도가 일본에선 0일 수 있다). annotate 글꼴은 `ヒラギノ角ゴシック W6.ttc`.
 - 성과는 GA4: 페이지뷰 `page_location`, 설치 클릭 `cta_click`(`store_ios`·`store_android` + `cta_app`). 블로그로 들어가는 클릭은 `nav_blog` + `home_blog`(2026-10-02 전 `nav_blog` 와 비교할 땐 둘을 더한다).
 - RSS 는 꺼져 있다(`disableKinds`). 열려면 블로그 섹션에만 `outputs` 를 준다.
