@@ -69,4 +69,4 @@ Combining up to 3 photos into one image is free, with every layout, caption and 
 
 No. Both the shortcut and JoinPhoto combine the photos on your iPhone. JoinPhoto also leaves the location stored in your photos out of the combined picture. Online collage sites are the ones that upload your pictures.
 
-JoinPhoto runs on iPhone and iPad. For joining videos the same way, see [how to combine videos on iPhone without losing quality](/blog/merge-videos-iphone-without-losing-quality/).
+JoinPhoto runs on iPhone and iPad. To play your photos one after another with music instead, see [how to make a slideshow on iPhone](/blog/make-slideshow-iphone/). For joining videos the same way, see [how to combine videos on iPhone without losing quality](/blog/merge-videos-iphone-without-losing-quality/).
