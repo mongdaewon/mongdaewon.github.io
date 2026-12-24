@@ -41,7 +41,7 @@ Your iPhone still keeps the original, though, and two share options can pass it 
 This is for a video with one bad moment: someone says a name, a phone rings, the wind hits the microphone. We make [JoinEdit](/apps/joinedit/), a video editor that sets the sound for each piece of a video on its own. Open your video in it, then:
 
 1. Move the timeline until the white line is where the sound should stop, and tap **Split**. Don't tap the clip first.
-2. Move to where the sound should come back and tap **Split** again.
+2. Move to where the sound should come back and tap **Split** again. If nothing happens, tap the clip under the white line first.
 3. Tap the piece in between, then tap **Adjust**.
 4. Tap **Sound 100%**, then tap the small speaker so it says **Off**. Tap **Done** on the panel, then **Done** at the top right.
 5. A small red speaker marks the muted piece. Tap **Export** (the round button at the top right) to save the video to Photos as a new copy.
@@ -68,7 +68,7 @@ This silences everything in that piece. It can't take out the wind and leave the
 
 ## Can you get the sound back?
 
-In Photos, yes. Open the video, tap **Edit**, tap the red **Revert** button at the top right, then **Revert to Original**. This removes your other edits to that video as well.
+In Photos, yes. Open the video, tap **Edit**, tap the speaker again so the line goes away, then tap **Done**. The sound comes back and your other edits stay. The red **Revert** button at the top right also brings it back, but it removes every edit you made to that video.
 
 A muted copy you already sent or saved elsewhere stays silent. If you want to keep the sound as its own file, [extract the audio from the video](/blog/extract-audio-from-video-iphone/).
 
