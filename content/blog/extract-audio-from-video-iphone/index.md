@@ -76,6 +76,6 @@ On iPhone, Plus is a weekly or yearly plan, or a one-time lifetime purchase. On 
 
 ## Is my video uploaded?
 
-Not with JoinSound. There is no account, and the sound is taken out on your iPhone. The video in your Photos library stays as it was. To shorten the video itself, see [how to trim a video on iPhone](/blog/trim-video-iphone/). To put that sound or a song under another video, see [how to add music to a video on iPhone](/blog/add-music-to-video-iphone/).
+Not with JoinSound. There is no account, and the sound is taken out on your iPhone. The video in your Photos library stays as it was, with its sound. To get a silent video instead, see [how to take sound off a video on iPhone](/blog/take-sound-off-video-iphone/). To shorten the video itself, see [how to trim a video on iPhone](/blog/trim-video-iphone/). To put that sound or a song under another video, see [how to add music to a video on iPhone](/blog/add-music-to-video-iphone/).
 
 Have several clips? Add them all and JoinSound joins their sound into one file, the same way it [merges voice memos](/blog/merge-voice-memos-iphone/).
