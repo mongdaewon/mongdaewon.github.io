@@ -14,8 +14,6 @@
 ## 일본어 사이트 추가 (2026-11-30 사용자)
 다음 언어 순서 ja → zh-Hans → es(매출·설치 기준). 일본·중국은 거의 JoinCut 하나라 JoinCut 부터 옮긴다.
 일본어 글은 세션에서 직접 만든다(자동 초안은 영어만). 검색어는 우버서제스트 일본(loc 2392).
-- [ ] 일본어: 아이폰 영상 자르기 (trim-video-iphone) @12/1
-      動画 切り取り iphone 1000 · 動画 トリミング iphone 880 · iphone 動画 カット 480
 - [ ] 일본어: PDF 용량 줄이기 (compress-pdf-iphone) @12/2
       pdf 圧縮 iphone 1300
 - [ ] 일본어: 음성 메모 자르기 (trim-voice-memo-iphone) @12/3
