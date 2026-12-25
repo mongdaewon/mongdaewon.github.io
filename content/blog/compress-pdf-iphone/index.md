@@ -1,11 +1,13 @@
 ---
 title: "How to Compress a PDF on iPhone (Reduce PDF File Size)"
-description: "The Files app has no button that makes a PDF smaller. Here is how to compress a PDF on iPhone so it fits an email or an upload limit, and why the big ones are almost always scans and photos."
+description: "How to compress a PDF on iPhone for free with the Preview app, why Optimize File Size barely changes a scan, and how to get a PDF even smaller to fit an email or an upload limit."
 date: 2026-11-26
 app: joinpdf
 ---
 
-To compress a PDF on iPhone, you need an app or a shortcut: the Files app can't make a PDF smaller on its own. In [JoinPDF](/apps/joinpdf/) you open the PDF, tap **Save**, turn on **Compress**, and the sheet shows the size before and after. In our test a 5-page scan went from 4.9 MB to 973 KB.
+To compress a PDF on iPhone, open it in Apple's Preview app, tap the file name, tap **Export**, and turn on **Optimize Images for Screen**. It is free and already on your iPhone. In our test a 5-page scan went from 6.3 MB to 3.2 MB.
+
+If that is still too big, [JoinPDF](/apps/joinpdf/) makes it smaller: the same PDF came out at 835 KB.
 
 ## Why is my PDF so big?
 
@@ -15,18 +17,25 @@ So compressing a PDF really means making the pictures inside it smaller. Text an
 
 ## Can you reduce PDF size on iPhone without an app?
 
-Not well.
+Yes, with Preview. These steps are from iOS 27. Preview came with iOS 26, so an iPhone on iOS 18 or older doesn't have it.
 
-- **Files › Compress** makes a ZIP file. A PDF is already packed, so the ZIP is barely smaller, and the person you send it to has to unzip it.
-- **Shortcuts** has an **Optimize File Size of PDF** action. Users report it often leaves the file almost the same size, because it keeps the pictures at full resolution.
+1. Tap the PDF in the Files app. It opens in Preview.
+2. Tap the file name at the top, then **Export**.
+3. Choose **PDF** and turn on **Optimize Images for Screen**. **Estimated file size** shows what you will get.
+4. Tap the check mark at the top right, then save.
 
-If the file has to get under a real limit, like 2 MB on an upload form, you need something that shrinks the pictures.
+Two other buttons look right but barely help with scans and photos:
 
-## How to compress a PDF on iPhone
+- **Compress**, when you hold a PDF in Files, makes a ZIP file. Our 6.3 MB scan became a 6.2 MB ZIP, and the person you send it to has to unzip it.
+- **Quick Actions › Optimize File Size** left the same scan at 6.3 MB, because it keeps the pictures at full resolution.
+
+If the file has to get under a tighter limit, like 2 MB on an upload form, shrink the pictures further with the steps below.
+
+## How to make a PDF even smaller with JoinPDF
 
 1. Open JoinPDF and tap **Choose PDF or files**, then pick the PDF. You can add more than one, and photos too.
 2. Every page appears on the board. Tap **Save** at the top right.
-3. Turn on **Compress**. The **Size** line changes to before → after, here 4.9 MB → 973 KB.
+3. Turn on **Compress**. The **Size** line changes to before → after, here 4.9 MB → 973 KB for another 5-page scan.
 4. Tap **Save to Files**. **Share…** sends it straight to Mail or a chat instead.
 
 <div class="shots">
