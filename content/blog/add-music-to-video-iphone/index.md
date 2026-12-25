@@ -26,7 +26,7 @@ We make [JoinEdit](/apps/joinedit/) for this. Open your video in it, then:
 <figure><img src="joinedit-export.jpg" alt="JoinEdit editor with the Export button at the top right marked 5 in red" width="600" height="623" loading="lazy"><figcaption>5. Export</figcaption></figure>
 </div>
 
-If the song is longer than the video, it stops at the end of the video and fades out over the last 2 seconds. If it is shorter, it starts again from the top until the video ends. The video's own sound stays and plays under the music.
+If the song is longer than the video, it stops at the end of the video and fades out over the last 2 seconds. If it is shorter, it starts again from the top until the video ends. The video's own sound stays and plays under the music. To hear only the music, [take the sound off the video](/blog/take-sound-off-video-iphone/) first.
 
 To shorten the song or start it later, drag the yellow handles at either end of the music bar. **Trim start** and **Trim end** cut it at the playhead. Titles and captions go on the same way: see [how to add text to a video on iPhone](/blog/add-text-to-video-iphone/).
 

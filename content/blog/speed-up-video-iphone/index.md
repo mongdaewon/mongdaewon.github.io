@@ -35,7 +35,7 @@ Split the video first, then change the speed of one piece only:
 
 1. Tap the clip and move the timeline to where the fast part should start.
 2. Tap **Split**. The clip becomes two clips.
-3. If the fast part should end before the video does, move to that point and tap **Split** again.
+3. If the fast part should end before the video does, move to that point, tap the clip under the white line and tap **Split** again.
 4. Tap the piece you want faster, tap **Speed** and pick a speed. The other pieces keep playing at normal speed.
 
 <div class="shots one">
