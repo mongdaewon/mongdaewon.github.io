@@ -20,11 +20,15 @@ These steps are from iOS 27. The buttons may sit in a different place on an olde
 5. Tap **Done** (the check mark at the top right).
 
 <div class="shots">
+<figure><img src="photos-edit.jpg" alt="iPhone Photos app with the Edit button marked 1 in red" width="600" height="623" loading="lazy"><figcaption>1. Edit</figcaption></figure>
 <figure><img src="photos-speed.jpg" alt="iPhone Photos edit screen with the Playback Speed button at the top right marked 2 in red" width="600" height="623" loading="lazy"><figcaption>2. Playback Speed</figcaption></figure>
+</div>
+<div class="shots">
 <figure><img src="photos-half.jpg" alt="Playback Speed menu in iPhone Photos with 50%, 30 fps marked 3 in red" width="600" height="623" loading="lazy"><figcaption>3. Pick 50%</figcaption></figure>
+<figure><img src="photos-range.jpg" alt="iPhone Photos video strip with the slow part between two tall marks, marked 4 in red" width="600" height="609" loading="lazy"><figcaption>4. Drag the marks to choose the slow part</figcaption></figure>
 </div>
 <div class="shots one">
-<figure><img src="photos-range.jpg" alt="iPhone Photos video strip with the slow part between two tall marks, marked 4 in red" width="600" height="609" loading="lazy"><figcaption>4. Drag the marks to choose the slow part</figcaption></figure>
+<figure><img src="photos-done.jpg" alt="iPhone Photos edit screen with the Done check mark marked 5 in red" width="600" height="623" loading="lazy"><figcaption>5. Done</figcaption></figure>
 </div>
 
 At first only the middle of the video is slow, so check step 4 even if you want all of it. With the marks dragged almost to the ends, our 12-second test video became 23 seconds long.
@@ -82,7 +86,7 @@ In JoinEdit, split the video first:
 <figure><img src="joinedit-part.jpg" alt="JoinEdit timeline with only the middle piece slowed to 0.5x, marked in red" width="600" height="623" loading="lazy"><figcaption>The middle piece has a small 0.5× tag</figcaption></figure>
 </div>
 
-## What happens to the sound?
+## What happens to the sound in an editor?
 
 JoinEdit keeps voices at their normal pitch, so people talk slowly but don't sound deeper. iMovie does the same unless you turn on **Speed changes pitch** in the project settings. Slowed background noise can still sound odd. If it does, [take the sound off the video](/blog/take-sound-off-video-iphone/) or put music over it.
 
