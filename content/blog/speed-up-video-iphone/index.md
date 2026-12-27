@@ -50,7 +50,7 @@ Not reliably. In Photos (iOS 18 or later), Apple's guide says the playback speed
 
 iMovie, Apple's free editor, can speed up any clip: tap the clip, tap the speed button and drag the slider to the right. It also keeps the pitch by default and lets you split a clip to speed up one part. It takes more steps to start a project and export it.
 
-To slow a video down instead, follow the same steps and pick **0.5×**, the slowest speed in JoinEdit.
+To slow a video down instead, follow the same steps and pick **0.5×**, the slowest speed in JoinEdit. A video shot at 60 frames per second or more can be slowed down in Photos for free: see [how to slow down a video on iPhone](/blog/slow-down-video-iphone/).
 
 ## Is it free?
 
