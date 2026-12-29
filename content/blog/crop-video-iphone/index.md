@@ -33,7 +33,7 @@ Dragging a corner in is also how you zoom in on a video you already recorded.
 
 ## How to crop a video to 9:16 for Reels, Shorts or TikTok
 
-There is no 9:16 in the list at first. You pick **16:9**, then turn it upright:
+For a wide video, the list shows 16:9 but not 9:16. You pick **16:9**, then turn it upright:
 
 1. In the Crop screen, tap the **Aspect Ratio** button at the top right.
 2. Swipe the row of ratios to the left and tap **16:9**.
@@ -119,7 +119,7 @@ JoinEdit has no ads and no watermark. Free saves videos up to 1 minute long and 
 
 If you cropped it in Photos, open the video, tap **Edit** and tap the red **Revert** button at the top right. The full picture comes back, but every other edit to that video goes too. To undo only the crop, tap **Crop**, then **Reset**, then **Done**.
 
-This works on your own iPhone, because Photos keeps the original. It can't bring back the edges of a cropped video someone sent you.
+This works because Photos keeps the original. If you cropped something private out, check how you share the video: **All Photos Data** (under **Options**) and **Export Unmodified Original** can pass the full picture on. See [what those two options send](/blog/take-sound-off-video-iphone/).
 
 To keep both versions, tap **•••** and **Duplicate** before you crop.
 
