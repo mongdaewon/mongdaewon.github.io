@@ -7,6 +7,8 @@ app: joincut
 
 To trim a video on iPhone, open it in Photos, tap **Edit** and drag the ends of the frame strip. That cuts a slow start or a shaky end. Cutting out a few seconds in the middle needs one more step.
 
+Want to cut off the edges of the picture instead? See [how to crop a video on iPhone](/blog/crop-video-iphone/).
+
 ## How to trim a video on iPhone with the Photos app
 
 1. Open the video in **Photos** and tap **Edit** (the sliders icon at the bottom).
