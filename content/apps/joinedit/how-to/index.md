@@ -1,6 +1,6 @@
 ---
 title: "How to Use JoinEdit"
-description: "Everything you can do with JoinEdit, one recipe at a time: join clips into one video, cut out what you don't need, add text and music, record a voice-over, blur faces, change the speed, resize for Shorts or YouTube, and put a video on top of another."
+description: "Everything you can do with JoinEdit, one recipe at a time: join clips into one video, cut out what you don't need, add text and music, record a voice-over, blur faces, change the speed, resize for Shorts or YouTube, crop, and put a video on top of another."
 layout: "howto"
 recipes:
   - id: join-clips
@@ -31,6 +31,10 @@ recipes:
   - id: aspect-ratio
     title: "Resize a video for Shorts, Reels or YouTube"
     desc: "9:16, 1:1 or 16:9."
+  - id: crop
+    title: "Crop a video"
+    desc: "Fill the frame and choose the part you keep."
+    post: /blog/crop-video-iphone
   - id: pip
     title: "Put a video on top of another"
     desc: "Picture-in-picture you can move and resize."
@@ -98,7 +102,17 @@ Voices keep their pitch at any speed. The speed applies to the whole clip, so sp
 1. Scroll the timeline all the way to the start, and tap the ratio button (**9:16**) at the left end of the clip row.
 2. Pick **9:16** for Shorts and Reels, **1:1** for a feed, or **16:9** for YouTube.
 
-Clips in a different shape are not cropped. The empty space is filled with a blurred copy of the same video. New projects start at 9:16.
+Clips in a different shape are not cropped. The empty space is filled with a blurred copy of the same video. New projects start at 9:16. To fill the frame instead, [crop the video](#crop).
+
+## Crop a video {#crop}
+
+1. Tap the clip, tap **Adjust**, then **Frame**.
+2. Tap **Fill**. The video fills the frame and the parts outside it are cut off.
+3. Drag the preview to choose the part you keep, or pinch with two fingers to zoom in. Swipe the panel down and tap **Done**.
+
+On Android, **Fill** is on the panel that **Adjust** opens. Tap **Adjust by hand in preview** there before you drag or pinch.
+
+**Fit** brings the whole picture back. The crop applies to the whole clip, so split the clip first to crop each part differently. Step-by-step with pictures: [how to crop a video on iPhone](/blog/crop-video-iphone/).
 
 ## Put a video on top of another {#pip}
 
