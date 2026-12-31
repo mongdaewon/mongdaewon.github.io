@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path.home() / 'repository/tools/automation'))
 import inbox  # asc_reviews()·play_reviews() 를 같이 쓴다(키 경로도 거기서)
 
-HUB = 'https://hub.everwise.kr/api/store/reviews'
+HUB = 'https://hub.mongdaewon.com/api/store/reviews'
 
 apps = tomllib.loads((ROOT / 'data/apps.toml').read_text())['app']
 have = {r['id'] for r in tomllib.loads((ROOT / 'data/reviews.toml').read_text()).get('review', [])}
